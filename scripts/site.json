@@ -1,0 +1,85 @@
+{
+  "key": "deuteronomy",
+  "title": "Deuteronomy Study",
+  "domain": "deuteronomy.mybibleexplorer.com",
+  "totalVerses": 959,
+  "totalChapters": 34,
+  "books": [
+    {
+      "slug": "deuteronomy",
+      "name": "Deuteronomy",
+      "verseCounts": [
+        46,
+        37,
+        29,
+        49,
+        33,
+        25,
+        26,
+        20,
+        29,
+        22,
+        32,
+        32,
+        18,
+        29,
+        23,
+        22,
+        20,
+        22,
+        21,
+        20,
+        23,
+        30,
+        25,
+        22,
+        19,
+        19,
+        26,
+        68,
+        29,
+        20,
+        30,
+        52,
+        29,
+        12
+      ]
+    }
+  ],
+  "backgroundSections": [
+    [
+      "mosaic-authorship",
+      "Mosaic Authorship"
+    ],
+    [
+      "date-and-setting",
+      "Date and Setting"
+    ],
+    [
+      "deuteronomy-as-covenant",
+      "Deuteronomy as Covenant"
+    ],
+    [
+      "the-structure-of-deuteronomy",
+      "The Structure of Deuteronomy"
+    ],
+    [
+      "moses-final-days",
+      "Moses's Final Days"
+    ],
+    [
+      "the-law-and-the-heart",
+      "The Law and the Heart"
+    ],
+    [
+      "deuteronomy-in-the-new-testament",
+      "Deuteronomy in the New Testament"
+    ],
+    [
+      "the-book-at-a-glance",
+      "The Book at a Glance"
+    ]
+  ],
+  "timelineSection": "moses-final-days",
+  "finalSection": "the-book-at-a-glance"
+}

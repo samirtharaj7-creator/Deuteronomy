@@ -1,0 +1,2575 @@
+{
+  "chapterNumber": 1,
+  "title": "Eleven Days, Forty Years",
+  "summary": "On the plains of Moab Moses recalls the command to leave Horeb, the appointment of judges, and the unbelief at Kadesh-barnea that cost a generation the land.",
+  "historicalContext": "Deuteronomy is dated to the fortieth year after the Exodus, at the start of its eleventh month. Israel is camped east of the Jordan in the plains of Moab, opposite Jericho, with only weeks remaining before the crossing (Joshua 4:19). Miriam and Aaron have died that year (Numbers 20:1, 28; 33:38), and the Amorite kings Sihon and Og have fallen, giving Israel its first territory (Numbers 21:21-35). Nearly every adult who stood at Sinai is now dead, so Moses addresses their children. The events he recalls in this chapter span the departure from Horeb in the second year (Numbers 10:11-13), the appointment of judges first prompted by Jethro (Exodus 18:13-26), and the disaster at Kadesh-barnea, where the people refused to enter the land after the spies returned and then attempted an invasion God had forbidden (Numbers 13-14). Moses himself knows he will not cross the river.",
+  "literaryContext": "Verses 1-5 form the heading of the whole book, naming the speaker, audience, place, date, and the nature of what follows: Moses explaining the Lord’s instruction. The first address then runs from 1:6 to 4:40, beginning with a review of the journey from Horeb to the border. Chapter 1 tells the story of failure; chapters 2-3 tell of renewed progress under the new generation; chapter 4 draws the lessons. The retelling differs in emphasis from Exodus and Numbers. Moses compresses events, speaks to the children as though they had been present, and stresses what the earlier accounts leave implicit: the people’s initiative in sending spies, their charge that the Lord hated them, his fatherly care through the wilderness, and the reversal of the Exodus when they were sent back toward the Red Sea. Recurring words — go up, possess, fear not, the land the LORD gives — bind the chapter together and prepare for the book’s call to trust and obey.",
+  "themes": [
+    "The Lord keeps his oath to the fathers",
+    "Faithful leadership and impartial justice",
+    "Unbelief as rebellion against God’s word",
+    "The Lord as warrior, guide, and carrying Father",
+    "Presumption is not repentance",
+    "A new generation offered the promise"
+  ],
+  "outline": [
+    {
+      "range": "1:1-5",
+      "title": "The Setting of Moses’ Words",
+      "summary": "The heading identifies the speaker, place, and date of the book and presents Moses as the one who explains the Lord’s instruction to Israel."
+    },
+    {
+      "range": "1:6-8",
+      "title": "The Command to Leave Horeb",
+      "summary": "Moses recalls the Lord’s order to break camp at the mountain and go in to possess the land sworn to Abraham, Isaac, and Jacob."
+    },
+    {
+      "range": "1:9-18",
+      "title": "Judges for a Multiplied People",
+      "summary": "Because God had made Israel as numerous as the stars, Moses shared his burden with wise leaders and charged them to judge impartially, since judgment belongs to God."
+    },
+    {
+      "range": "1:19-33",
+      "title": "Refusal at Kadesh-barnea",
+      "summary": "At the border the people sent spies, heard of a good land, and still refused to go up, accusing the Lord of hatred despite his proven care."
+    },
+    {
+      "range": "1:34-46",
+      "title": "The Oath of Judgment and a Presumptuous Defeat",
+      "summary": "The Lord swore that the unbelieving generation would not see the land, spared Caleb, Joshua, and the children, and let Israel be routed when it attacked without him."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Deuteronomy 1:1",
+      "bibleText": "These be the words which Moses spake unto all Israel on this side Jordan in the wilderness, in the plain over against the Red sea, between Paran, and Tophel, and Laban, and Hazeroth, and Dizahab.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:44-46",
+        "Numbers 33:16-18",
+        "Deuteronomy 18:15",
+        "Matthew 4:4",
+        "Acts 7:37-38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“These be the words” are the book’s opening Hebrew words and its traditional Jewish title. The phrase marks what follows as speech. Deuteronomy is chiefly the address of a pastor to his people, given on the eve of his death, and the reader is placed in the crowd to hear it. The same formula later introduces the books of the prophets (Jeremiah 1:1; Amos 1:1), and Moses speaks here as the prophet through whom God made himself known to Israel (Deuteronomy 18:15; 34:10).\n\nThe audience is “all Israel,” a phrase that recurs through the book and treats the nation as one covenant community. The crowd was vast, and the message may have been relayed through leaders stationed among the people, but Moses addresses them as a single “you.” The place is “on this side Jordan,” which in the Hebrew means across the river from the land of promise. The phrase is written from the vantage point of Canaan, yet verse 5 shows the speaker standing east of the river in Moab.\n\nThe list of names that follows is difficult. “The plain” is the Arabah, the deep rift running from the Jordan valley south through the Dead Sea to the Gulf of Aqaba. “Red sea” translates the single word suph, “reeds,” and may name a local site. Paran and Hazeroth belong to the route from Sinai northward (Numbers 10:12; 11:35), while Tophel, Laban, and Dizahab are otherwise unknown. Taken together, the names seem to trace the wilderness stages behind Israel. Moses speaks at the end of the road, and the itinerary reminds the hearers where that road had led.\n\nThe careful setting matters. These sermons were not timeless maxims; they arose in a particular place among people with a particular history of grace and failure. That rootedness is one reason Jesus could answer the tempter with Deuteronomy’s words (Matthew 4:4, 7, 10). Truth spoken to a people on a real border remains God’s word to every later generation standing at its own threshold.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵלֶּה הַדְּבָרִים (’elleh haddevarim) — these be the words",
+          "explanation": "Devarim, “words,” is the ordinary plural of davar, word or matter, and became the Hebrew name of the book. The phrase reappears to mark the covenant words in Moab (29:1, Hebrew 28:69) and frames the book as spoken address. The Greek translation later gave the title Deuteronomion, “second law,” drawn from 17:18, though the Hebrew there means a copy of the law rather than a different law.",
+          "scriptureReferences": [
+            "Deuteronomy 29:1",
+            "Deuteronomy 17:18"
+          ]
+        },
+        {
+          "term": "בַּעֲרָבָה (ba‘aravah) — in the plain",
+          "explanation": "The Arabah is the long, dry depression from the Sea of Galilee south to the Gulf of Aqaba. The Dead Sea is called “the sea of the plain” (Joshua 3:16). Israel’s final camp lay in the “plains of Moab,” the Arabah north-east of the Dead Sea (Numbers 22:1), the setting for every speech in the book.",
+          "scriptureReferences": [
+            "Joshua 3:16",
+            "Numbers 22:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:2",
+      "bibleText": "(There are eleven days' journey from Horeb by the way of mount Seir unto Kadesh-barnea.)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 10:11-12",
+        "Numbers 13:26",
+        "Deuteronomy 2:14",
+        "Hebrews 3:19",
+        "1 Corinthians 10:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The parenthesis is short and devastating. From Horeb to Kadesh-barnea, by the road that skirted the hill country of Seir, was a journey of eleven days. Kadesh-barnea, a cluster of springs on the southern edge of Canaan, was the gateway to the land. Israel reached it from Sinai in a matter of weeks (Numbers 10:11; 13:26). The hearers know how long it actually took to arrive where they now stand: thirty-eight more years (2:14).\n\nMoses does not yet explain the gap. He lets the distance and the date of verse 3 sit side by side, and the contrast forms the thesis of the chapter. Nothing in the terrain, the enemy, or the supply of food and water accounts for the delay. The Lord had led them by fire and cloud, and the road was short. What lengthened it was unbelief, as verses 26-46 will make plain.\n\nThe New Testament draws the same lesson from the same history. The writer to the Hebrews quotes Psalm 95 and observes that those who left Egypt could not enter God’s rest “because of unbelief” (Hebrews 3:19). Paul says these things happened as examples for believers on whom the ends of the ages have come (1 Corinthians 10:11). The gap between eleven days and forty years measures how costly it is to distrust a God who has already proven himself.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֵשׁ בַּרְנֵעַ (Qadesh Barnea‘) — Kadesh-barnea",
+          "explanation": "Qadesh is related to the word for holiness, though as a place name it simply identifies a site, probably once regarded as sacred. It lay on the southern border of the land (Numbers 34:4) in the wilderness of Zin and Paran. Israel camped there when the spies were sent (Numbers 13:26) and again near the end of the wanderings when Miriam died (Numbers 20:1).",
+          "scriptureReferences": [
+            "Numbers 34:4",
+            "Numbers 13:26",
+            "Numbers 20:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:3",
+      "bibleText": "And it came to pass in the fortieth year, in the eleventh month, on the first day of the month, that Moses spake unto the children of Israel, according unto all that the LORD had given him in commandment unto them;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:33-34",
+        "Numbers 33:38",
+        "Joshua 4:19",
+        "John 12:49-50",
+        "2 Peter 1:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The date is exact: the fortieth year, the eleventh month, the first day. Counting from the Exodus, it places these sermons about two months before Israel crossed the Jordan on the tenth day of the first month (Joshua 4:19). Miriam had died in the first month of this year, Aaron in the fifth (Numbers 20:1; 33:38). Moses himself will soon follow. The whole of Deuteronomy belongs to these final weeks.\n\nForty years carries its own weight. It was the sentence pronounced at Kadesh, a year for each day the spies had searched the land (Numbers 14:33-34), and it measures a generation. The number tells the hearers that the sentence has run its course. Those who refused the land are gone; their children now hear the word their parents rejected.\n\nThe verse also defines the authority of what follows. Moses spoke “according unto all that the LORD had given him in commandment unto them.” The sermons are his, marked by his memories and his pleading voice, yet their content comes from God. Here Scripture shows the pattern of inspiration in plain terms: a human messenger, fully himself, speaks what the Lord has commanded (2 Peter 1:21). Jesus would later describe his own words in similar terms, saying that he spoke what the Father had given him (John 12:49). Israel was to receive the words of Moses as the Lord’s words, and so is every later reader.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דִּבֶּר מֹשֶׁה (dibber Mosheh) — Moses spake",
+          "explanation": "The intensive form of the verb “to speak” is common for formal or authoritative speech, and Deuteronomy uses it repeatedly for both Moses and God (5:4, 22). Here the verb is tied to what the LORD “commanded” (tsivvah), so that Moses’ speaking is presented as faithful delivery of a divine charge, the role later promised to the prophet like him (18:18).",
+          "scriptureReferences": [
+            "Deuteronomy 5:22",
+            "Deuteronomy 18:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:4",
+      "bibleText": "After he had slain Sihon the king of the Amorites, which dwelt in Heshbon, and Og the king of Bashan, which dwelt at Astaroth in Edrei:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:21-35",
+        "Deuteronomy 2:32-33",
+        "Deuteronomy 3:1-11",
+        "Psalm 136:17-22",
+        "Joshua 2:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A second marker of time follows the calendar date: Moses spoke after the defeat of Sihon and Og. Sihon, “king of the Amorites,” ruled from Heshbon and refused Israel peaceful passage; Og ruled the high plateau of Bashan from Ashtaroth and fought Israel at Edrei (Numbers 21:21-35). Both campaigns came in the fortieth year, and both were won by the new generation.\n\nThe reference is deliberate. Chapter 1 recounts how the fathers quailed before Amorites in the hill country of Canaan (vv. 20, 27, 44). Their children have just conquered Amorite kings east of the Jordan, one of them a giant whose iron bedstead became proverbial (3:11). The victories are visible proof that the Lord fights for those who trust him, and they answer the fear that had paralysed the previous generation. Moses will tell these battles in full in 2:24-3:11. Here he mentions them so that the hearers listen to the story of Kadesh with the evidence of God’s faithfulness fresh before their eyes.\n\nLater Israel sang of these kings as signs of the Lord’s enduring mercy (Psalm 136:17-22). God does not ask his people to trust him in a vacuum; he fills their memory with deeds that make trust reasonable.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָאֱמֹרִי (ha’emori) — the Amorite",
+          "explanation": "A broad name for the inhabitants of the hill country of Canaan and parts of the land east of the Jordan. In Genesis 15:16 the Amorites stand for the peoples whose iniquity was not yet full, and Deuteronomy uses the name both for the kings Sihon and Og and for the highland people who repelled Israel at Hormah (Deuteronomy 1:44).",
+          "scriptureReferences": [
+            "Genesis 15:16",
+            "Deuteronomy 1:44",
+            "Joshua 24:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:5",
+      "bibleText": "On this side Jordan, in the land of Moab, began Moses to declare this law, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:44",
+        "Deuteronomy 27:8",
+        "Psalm 1:2",
+        "Matthew 5:17",
+        "Hebrews 8:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The heading closes by repeating the setting, “on this side Jordan, in the land of Moab,” and by naming what Moses is doing: he “began … to declare this law.” The verb translated “began” describes a man who resolves to undertake a task, taking it upon himself. The next verb, “declare,” means to make plain or explain. Moses does not merely repeat the statutes of Sinai; he sets out to expound them, to make their meaning clear to a generation that did not hear the thunder at the mountain.\n\n“This law” renders torah, which means instruction or teaching. It certainly includes commandments and statutes, and the Ten Commandments stand at the centre of the book (5:6-21). But the torah Moses expounds is broader than legislation. It includes history, promises, warnings, songs, and pleas, all aimed at forming a people who love the Lord and walk in his ways. Psalm 1 can call the righteous man one who delights in the torah of the Lord because it is God’s gracious instruction for life.\n\nThat word “saying” at the end of the verse introduces speech. What follows is not a law code but a sermon that begins with the story of God’s dealings with Israel. Moses grounds obedience in grace: before he tells them what to do, he reminds them what the Lord has done. This order will hold throughout the book, as the Decalogue itself begins with redemption from Egypt (5:6).\n\nThe New Testament presents Jesus as the One who fulfils and expounds the law with an authority greater than Moses (Matthew 5:17; John 1:17). Moses explained the torah on the border of Canaan; Christ embodies the grace and truth to which the torah pointed and writes its principles on believing hearts (Hebrews 8:10).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הוֹאִיל מֹשֶׁה בֵּאֵר (ho’il Mosheh be’er) — began Moses to declare",
+          "explanation": "Ho’il means to undertake or determine to do something (Genesis 18:27, “I have taken upon me”). Be’er, “to make plain,” appears elsewhere only for writing the law “very plainly” on stones (Deuteronomy 27:8) and for writing a vision plainly on tablets (Habakkuk 2:2). Together they portray Moses resolving to explain the law clearly.",
+          "scriptureReferences": [
+            "Genesis 18:27",
+            "Deuteronomy 27:8",
+            "Habakkuk 2:2"
+          ]
+        },
+        {
+          "term": "הַתּוֹרָה הַזֹּאת (hattorah hazzo’t) — this law",
+          "explanation": "Torah is instruction or teaching, used of a parent’s guidance (Proverbs 1:8) and of God’s revealed will. In Deuteronomy “this torah” describes Moses’ explanation of the covenant, later written in a book and placed beside the ark (31:9, 26), while the Ten Commandments were placed within it (10:1-5).",
+          "scriptureReferences": [
+            "Proverbs 1:8",
+            "Deuteronomy 31:9",
+            "Deuteronomy 10:1-5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:6",
+      "bibleText": "The LORD our God spake unto us in Horeb, saying, Ye have dwelt long enough in this mount:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:1",
+        "Numbers 10:11-13",
+        "Deuteronomy 5:2-3",
+        "Exodus 3:8",
+        "Deuteronomy 2:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses begins the history with God’s voice. “The LORD our God spake unto us in Horeb.” Horeb is Deuteronomy’s usual name for Sinai, the mountain where the covenant was made and the Ten Commandments spoken (5:2-4). Israel camped there almost a year, from the third month after the Exodus to the twentieth day of the second month of the second year (Exodus 19:1; Numbers 10:11). In that year they received the law, the tabernacle was built, the priesthood consecrated, and the tribes organized for the march.\n\n“Ye have dwelt long enough in this mount” is not a rebuke. The work of the mountain was done. The Lord had not brought Israel out of Egypt to keep them at Sinai indefinitely but to bring them into the land he had promised (Exodus 3:8; 6:8). The covenant was a beginning, and the people were to carry what they had received into the inheritance ahead.\n\nThe pronoun “us” is telling. Moses speaks to the children as though they had been present, for in covenant terms they were (5:3). The word spoken at Horeb belongs to every generation of God’s people. Christian faith has its own mountain moments of revelation, but they too are meant to send believers onward, as the disciples were sent down from the mount of transfiguration to the needy crowd below (Mark 9:2-9, 14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רַב־לָכֶם שֶׁבֶת (rav-lakhem shevet) — ye have dwelt long enough",
+          "explanation": "Literally “much to you, dwelling,” an idiom meaning “enough!” The same expression reappears when the Lord ends the wandering around Seir: “Ye have compassed this mountain long enough” (2:3). The two sayings frame the story of chapters 1-2, one launching the journey from Sinai and the other ending the years of judgment.",
+          "scriptureReferences": [
+            "Deuteronomy 2:3",
+            "Deuteronomy 3:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:7",
+      "bibleText": "Turn you, and take your journey, and go to the mount of the Amorites, and unto all the places nigh thereunto, in the plain, in the hills, and in the vale, and in the south, and by the sea side, to the land of the Canaanites, and unto Lebanon, unto the great river, the river Euphrates.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18-21",
+        "Exodus 23:31",
+        "Joshua 1:4",
+        "1 Kings 4:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The command has two verbs, “Turn you, and take your journey,” words that will mark each stage of the march in chapters 1-3. The destination is first named as “the mount of the Amorites,” the central hill country, and then widened region by region: the Arabah of the Jordan valley, the hills, the low foothills (the Shephelah) between the highlands and the coast, the dry Negeb in the south, the coastal plain, the land of the Canaanites, Lebanon, and finally the Euphrates.\n\nThe boundaries are those promised to Abraham (Genesis 15:18) and describe the ideal extent of the gift. Israel held territory approaching these limits only briefly under David and Solomon (1 Kings 4:21). The breadth of the description shows the generosity of God’s intent. He was offering more than a foothold; he was giving a homeland whose dimensions matched his promise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַשְּׁפֵלָה (hashshefelah) — the vale",
+          "explanation": "From a root meaning “low,” the Shephelah is the band of rolling foothills between the Judean highlands and the coastal plain. It was the contested border with Philistia and the setting of David’s battle with Goliath in the valley of Elah (1 Samuel 17:2). The KJV’s “vale” refers to this region rather than to a single valley.",
+          "scriptureReferences": [
+            "Joshua 10:40",
+            "1 Samuel 17:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:8",
+      "bibleText": "Behold, I have set the land before you: go in and possess the land which the LORD sware unto your fathers, Abraham, Isaac, and Jacob, to give unto them and to their seed after them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18",
+        "Genesis 26:3",
+        "Genesis 28:13",
+        "Hebrews 11:13-16",
+        "Romans 4:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Behold, I have set the land before you.” The verb is literally “I have given.” In Hebrew the perfect form speaks of a gift already granted, even though Israel has not yet set foot in it. The land lies before them like an estate whose deed has been signed. What remains is for Israel to “go in and possess.” Throughout Deuteronomy the two verbs stand together: the Lord gives, and his people take possession. The gift does not depend on Israel’s strength, but it must be received by obedient action.\n\nThe ground of the gift is the oath sworn “unto your fathers, Abraham, Isaac, and Jacob.” The Lord bound himself to Abraham with covenant ritual (Genesis 15:7-21), renewed the promise to Isaac (26:3), and confirmed it to Jacob at Bethel (28:13). When Moses names all three he roots the conquest in centuries of divine faithfulness. Israel was not taking the land by right of conquest; the God who owns the earth was keeping his word.\n\nThe phrase “to their seed after them” extends the promise forward. The patriarchs themselves lived in Canaan as strangers, owning only a burial plot (Genesis 23:17-20; Acts 7:5). The writer of Hebrews notes that they died without receiving the promises and looked for a better country, a heavenly one, and a city with foundations (Hebrews 11:13-16). The land of Canaan was a real inheritance for Israel, and also a pledge of something larger.\n\nThe New Testament opens that horizon fully. Abraham was promised that he would be “heir of the world” (Romans 4:13), and Jesus says the meek shall inherit the earth (Matthew 5:5). The gift set before Israel at Horeb points to the earth made new, which all who belong to Christ, Abraham’s seed, will possess at his return (Galatians 3:29; Revelation 21:1-3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רְאֵה נָתַתִּי (re’eh natatti) — behold, I have set",
+          "explanation": "Natan, “to give,” in the perfect form expresses a completed grant. Ancient land grants used similar wording when a king assigned territory to a loyal servant. The Lord speaks as sovereign owner of the land (Leviticus 25:23), and the same declaration is repeated at Kadesh in verse 21 and again before Jericho (Joshua 6:2).",
+          "scriptureReferences": [
+            "Leviticus 25:23",
+            "Joshua 6:2"
+          ]
+        },
+        {
+          "term": "וּרְשׁוּ (urshu) — and possess",
+          "explanation": "From yarash, to take possession or inherit, often by dispossessing a previous occupant. The verb is one of Deuteronomy’s key words, used dozens of times for Israel’s entry into the land. Psalm 37 applies it to the meek who will “inherit the earth,” a line Jesus echoes in the Beatitudes.",
+          "scriptureReferences": [
+            "Psalm 37:11",
+            "Matthew 5:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:9",
+      "bibleText": "And I spake unto you at that time, saying, I am not able to bear you myself alone:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:17-18",
+        "Numbers 11:14",
+        "Acts 6:2-4",
+        "Isaiah 46:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Before telling of the march from Horeb, Moses steps back to an arrangement made “at that time,” while Israel was still at the mountain. He had said, “I am not able to bear you myself alone.” Exodus 18 records how Jethro, watching Moses sit from morning to evening hearing cases, warned him that he would wear himself out, and counselled him to appoint capable men over the people. Numbers 11:14 preserves a later cry in almost the same words, when the complaints about manna drove Moses to plead with God for help.\n\nThe retelling in Deuteronomy does not mention Jethro. Moses gathers the episode into his own address and highlights a different angle: the burden was his, the decision to share it was announced to the people, and the people agreed. Neither account claims to be complete, and they fit together without strain. Jethro proposed the plan, God approved it (Exodus 18:23), and Moses put it to the nation.\n\nThe admission is humbling. The greatest leader in Israel’s history confesses that he cannot carry God’s people by himself. Leadership in the community of faith was never designed for one person. The pattern reappears when the apostles, overwhelmed by the daily distribution in Jerusalem, asked the church to choose seven men of good report (Acts 6:2-4). Only the Lord can bear his people without limit, and verse 31 will say that he did so.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְבַדִּי שְׂאֵת (levaddi se’et) — to bear … myself alone",
+          "explanation": "Nasa’, “to lift, carry,” is the ordinary verb for bearing a load, and it runs through this chapter. Moses cannot carry the people alone (v. 9, 12), yet the Lord carried Israel as a man carries his son (v. 31). The contrast between the limits of a human leader and the strength of God is built into the vocabulary.",
+          "scriptureReferences": [
+            "Numbers 11:17",
+            "Deuteronomy 1:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:10",
+      "bibleText": "The LORD your God hath multiplied you, and, behold, ye are this day as the stars of heaven for multitude.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:5",
+        "Genesis 22:17",
+        "Exodus 32:13",
+        "Genesis 46:27",
+        "Hebrews 11:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The reason for the burden is a blessing. “The LORD your God hath multiplied you, and, behold, ye are this day as the stars of heaven for multitude.” Moses quotes the words God spoke to Abraham when he led him out under the night sky and told him to count the stars (Genesis 15:5; 22:17). The promise was renewed to Isaac (26:4), and Moses himself had pleaded it at Sinai after the golden calf (Exodus 32:13).\n\nThe comparison is a figure of speech, since the fighting men had been numbered (Numbers 1:46). Its purpose is theological. The family of seventy that went down to Egypt (Genesis 46:27) had become a nation, and Moses sees in that growth the hand of a faithful God. The phrase “this day” sets the fulfilment before the eyes of the present generation.\n\nThere is gentle irony here. The very faithfulness of God created the pressure on Moses. Blessings bring responsibilities, and growth in the community of faith calls for new structures of care. The church in Acts faced the same tension when the number of disciples multiplied (Acts 6:1).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב (kekhokhvei hashshamayim larov) — as the stars of heaven for multitude",
+          "explanation": "The phrase recurs in Deuteronomy as a mark of the promise fulfilled (10:22; 28:62). In 28:62 the same image becomes a warning: a people as many as the stars could be left few in number if they refused to obey. Hebrews 11:12 recalls the stars to show what God brought from Abraham, a man “as good as dead.”",
+          "scriptureReferences": [
+            "Deuteronomy 10:22",
+            "Deuteronomy 28:62",
+            "Hebrews 11:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:11",
+      "bibleText": "(The LORD God of your fathers make you a thousand times so many more as ye are, and bless you, as he hath promised you!)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:2",
+        "Exodus 32:32",
+        "Deuteronomy 7:13",
+        "Numbers 6:24-26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses interrupts his own explanation with a prayer of blessing: “The LORD God of your fathers make you a thousand times so many more as ye are.” The burden of the people has not soured him toward them. He does not wish them fewer so that his task might be lighter; he asks God to multiply them a thousandfold.\n\nThe prayer shows that the problem was never their number. Verse 12 will locate the weight in their quarrels and complaints. Moses’ heart toward Israel is the heart of an intercessor who once asked to be blotted out of God’s book rather than see them destroyed (Exodus 32:32). The phrase “as he hath promised you” ties his wish to the covenant word, so the blessing is less a sentiment than a prayer that God keep doing what he has pledged to do.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶלֶף פְּעָמִים (’elef pe‘amim) — a thousand times",
+          "explanation": "A thousand is often used in Hebrew for an immeasurably large number rather than an exact count (Deuteronomy 7:9; Psalm 90:4). The wish is hyperbole that expresses how far Moses’ goodwill reaches. Compare David’s prayer that the Lord would add to the people “an hundred times so many” (2 Samuel 24:3).",
+          "scriptureReferences": [
+            "Deuteronomy 7:9",
+            "2 Samuel 24:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:12",
+      "bibleText": "How can I myself alone bear your cumbrance, and your burden, and your strife?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:13-16",
+        "Numbers 11:11-12",
+        "Isaiah 1:14",
+        "2 Corinthians 11:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“How can I myself alone bear your cumbrance, and your burden, and your strife?” Three nouns describe the load. The first is a rare word for something wearisome; Isaiah uses it when God says Israel’s hollow feasts have become a trouble to him (Isaiah 1:14). The second is the ordinary word for a burden lifted and carried. The third, strife, means quarrels and lawsuits, the disputes that brought people to Moses from morning to evening (Exodus 18:13-16).\n\nThe list moves from the general to the specific and from weariness to conflict. The people were not merely numerous; they were contentious. Strife is also the word used of Israel’s quarrelling with Moses at Massah and Meribah (Exodus 17:7). Moses has in mind both private disputes needing a judge and the collective complaints that tried his patience throughout the journey.\n\nPastoral work still includes all three. Every shepherd of God’s people knows the weariness of routine needs, the weight of responsibility, and the drain of conflict. Paul spoke of “the care of all the churches” pressing on him daily (2 Corinthians 11:28). The remedy Moses chose was not to withdraw from the people but to share the work with others whom God had gifted.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טָרְחֲכֶם וּמַשַּׂאֲכֶם וְרִיבְכֶם (torchakhem umassa’akhem verivkhem) — your cumbrance, and your burden, and your strife",
+          "explanation": "Torach occurs only here and in Isaiah 1:14 (“trouble”), and denotes something that wears a person down. Massa’ comes from nasa’, to carry. Riv is a dispute or legal case and can describe a formal complaint; Deuteronomy uses it for controversies brought before judges (19:17; 25:1).",
+          "scriptureReferences": [
+            "Isaiah 1:14",
+            "Deuteronomy 19:17",
+            "Deuteronomy 25:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:13",
+      "bibleText": "Take you wise men, and understanding, and known among your tribes, and I will make them rulers over you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:21",
+        "1 Kings 3:9",
+        "Acts 6:3",
+        "1 Timothy 3:7-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses proposes a solution and gives the people a part in it: “Take you wise men, and understanding, and known among your tribes.” The tribes are to put forward candidates, and Moses will install them. The appointment comes from above, but the selection begins with those who know the candidates best.\n\nThe three qualities form a set. Wisdom is skill in living and judging, gained by experience and the fear of the Lord. Understanding is the ability to discern, to distinguish right from wrong in a tangled case, the gift Solomon asked for when he prayed for an understanding heart to judge God’s people (1 Kings 3:9). “Known” describes men of recognized standing whose character and competence had been proven among their own tribes. Jethro’s list in Exodus 18:21 stressed moral qualities, men who feared God, loved truth, and hated covetousness; Moses’ list stresses ability and reputation. The two lists together describe what God looks for in leaders: integrity and competence alike.\n\nThe principle carried into the church. When the apostles needed help, they asked the believers to “look ye out among you seven men of honest report, full of the Holy Ghost and wisdom” (Acts 6:3). Paul’s lists of qualifications for elders and deacons likewise ask that leaders be tested, respected, and of good report even among outsiders (1 Timothy 3:1-10). God’s people are not to choose leaders by charm or ambition but by proven wisdom and character.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲכָמִים וּנְבֹנִים וִידֻעִים (chakhamim unevonim viydu‘im) — wise men, and understanding, and known",
+          "explanation": "Chakham describes practical skill and sound judgment; navon, from bin, “to discern,” marks the ability to see into a matter; yadua‘, a passive form of “to know,” means recognized or experienced. Joseph was commended to Pharaoh as a man “discreet and wise” using the first two terms (Genesis 41:33), and Ecclesiastes 9:11 groups wisdom, understanding, and skill in a similar way.",
+          "scriptureReferences": [
+            "Genesis 41:33",
+            "Ecclesiastes 9:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:14",
+      "bibleText": "And ye answered me, and said, The thing which thou hast spoken is good for us to do.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:8",
+        "Exodus 24:7",
+        "Deuteronomy 5:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And ye answered me, and said, The thing which thou hast spoken is good for us to do.” This detail is not found in Exodus 18, and Moses includes it on purpose. The people agreed to the plan. The structure of leadership was not imposed against their will; it was accepted as good.\n\nThe remembered agreement carries a quiet warning for what follows. The same people who said “good” at Horeb would soon refuse the counsel of Moses at Kadesh. A ready yes in calm moments does not guarantee faithfulness when fear arises. The response also echoes the later pledge at Sinai, “All that the LORD hath spoken we will do” (Exodus 19:8), words sincerely spoken and quickly broken.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טוֹב־הַדָּבָר (tov-haddavar) — the thing … is good",
+          "explanation": "The adjective tov, “good,” is a key word in this chapter. The people call Moses’ plan good here, the spies call the land good (v. 25), and the Lord calls it “that good land” (v. 35). Yet the people who could recognize a good thing still refused to act on the best one.",
+          "scriptureReferences": [
+            "Deuteronomy 1:25",
+            "Deuteronomy 1:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:15",
+      "bibleText": "So I took the chief of your tribes, wise men, and known, and made them heads over you, captains over thousands, and captains over hundreds, and captains over fifties, and captains over tens, and officers among your tribes.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:25-26",
+        "Exodus 12:41",
+        "Deuteronomy 16:18",
+        "1 Corinthians 14:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses took “the chief of your tribes,” men already recognized as heads, and set them over the people in ranks: captains over thousands, hundreds, fifties, and tens, together with “officers among your tribes.” The arrangement follows the units of a military camp. Israel had marched out of Egypt as “the hosts of the LORD” (Exodus 12:41), and on the march to Canaan the people were organized as an army as well as a community.\n\nThe captains handled both military and judicial duties, as verse 16 makes clear by calling them judges. The officers appear to have been record keepers and administrators; later in Deuteronomy they muster troops and announce exemptions before battle (20:5-9), and they serve beside judges in every town (16:18). The structure gave every Israelite access to a leader near at hand, with harder matters rising through the ranks.\n\nOrder in the camp served the people. God is not the author of confusion (1 Corinthians 14:33), and the careful structure guarded against both exhaustion at the top and neglect at the bottom.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֹׁטְרִים (shoterim) — officers",
+          "explanation": "A related word in other Semitic languages means “to write,” and the Hebrew term probably first described scribes or record keepers. In Egypt the shoterim were Israelite foremen answerable for the brick quotas (Exodus 5:14), and in Joshua they carry orders through the camp (Joshua 1:10).",
+          "scriptureReferences": [
+            "Exodus 5:14",
+            "Joshua 1:10",
+            "Deuteronomy 20:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:16",
+      "bibleText": "And I charged your judges at that time, saying, Hear the causes between your brethren, and judge righteously between every man and his brother, and the stranger that is with him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 19:15",
+        "Deuteronomy 10:18-19",
+        "Deuteronomy 24:17",
+        "John 7:24",
+        "Proverbs 18:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now recalls the charge he laid on the new leaders, here called “judges.” Their first duty was to “hear the causes between your brethren.” Justice begins with listening. A judge who decides before hearing both sides has already failed (Proverbs 18:13, 17). The cases are described as disputes between brothers, a reminder that Israel was one family under God and that conflicts were to be resolved in a way that preserved the community.\n\nThe standard is righteousness: “judge righteously between every man and his brother.” The Hebrew word tsedeq describes what conforms to the right standard, and for Israel that standard was God’s own character and revealed will. Righteous judgment means declaring the innocent innocent and the guilty guilty (25:1), whatever their status.\n\nThe charge then reaches beyond Israel’s own people to include “the stranger that is with him.” The resident foreigner had no tribe and no land, and could easily be wronged by those who did. Moses insists that the courts must be as open to him as to the native-born. Deuteronomy will return again and again to the stranger, the fatherless, and the widow, grounding Israel’s care for them in God’s own love for the stranger and in Israel’s memory of being strangers in Egypt (10:18-19; 24:17-18).\n\nJesus confronted the opposite spirit when he warned against judging “according to the appearance” and called for “righteous judgment” (John 7:24). James likewise reminds believers that a church which honours the rich and slights the poor has become a court of evil thoughts (James 2:1-4). The God who charged Israel’s judges still requires justice that is fair to the outsider.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּשְׁפַטְתֶּם צֶדֶק (ushfattem tsedeq) — judge righteously",
+          "explanation": "Shafat, to judge, covers the whole work of governing and deciding disputes. Tsedeq is rightness measured by a true standard, used of just weights and balances (Leviticus 19:36) and of God’s own justice. Deuteronomy 16:20 intensifies it: “That which is altogether just [tsedeq tsedeq] shalt thou follow.”",
+          "scriptureReferences": [
+            "Leviticus 19:36",
+            "Deuteronomy 16:20"
+          ]
+        },
+        {
+          "term": "גֵּרוֹ (gero) — the stranger that is with him",
+          "explanation": "A ger was a resident foreigner living among Israel without inherited land. Israel itself had been a ger in Egypt (Exodus 22:21), and the law repeatedly guards such people from oppression. Here the possessive, “his stranger,” describes the foreigner attached to an Israelite household or community.",
+          "scriptureReferences": [
+            "Exodus 22:21",
+            "Leviticus 19:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:17",
+      "bibleText": "Ye shall not respect persons in judgment; but ye shall hear the small as well as the great; ye shall not be afraid of the face of man; for the judgment is God's: and the cause that is too hard for you, bring it unto me, and I will hear it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 19:15",
+        "Deuteronomy 10:17",
+        "Deuteronomy 17:8-11",
+        "Psalm 82:1-4",
+        "1 Peter 1:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Four instructions complete the charge. First, “Ye shall not respect persons in judgment.” The Hebrew idiom is literally “you shall not recognize faces.” A judge must not let the identity of the litigant, whether rich or poor, kin or stranger, powerful or obscure, tilt the decision. Leviticus 19:15 forbids favouring the poor as well as deferring to the great; the scale must be level both ways.\n\nSecond, “ye shall hear the small as well as the great.” The humble case deserves the same attention as the important one. In practice the poor are easily hurried and the influential lingered over, and Moses forbids both.\n\nThird, “ye shall not be afraid of the face of man.” Partiality often springs from fear: of powerful families, of retaliation, of losing standing. The judge is freed from that fear by a greater reality: “for the judgment is God’s.” The verdict a judge renders is ultimately God’s verdict, given on his behalf and answerable to him. The judges stood in God’s place, which is why Psalm 82 can call them “gods” and still warn them that they will die like men if they judge unjustly. Fear of God casts out fear of man (Proverbs 29:25).\n\nFourth, “the cause that is too hard for you, bring it unto me.” Judges were not expected to know everything. Difficult cases went to Moses, who would seek the Lord’s mind, as he did over blasphemy, the second Passover, and the daughters of Zelophehad (Leviticus 24:12; Numbers 9:8; 27:5). Later Deuteronomy establishes a central court at the sanctuary for hard cases (17:8-11).\n\nThese principles reflect the character of God, who “regardeth not persons, nor taketh reward” (10:17). The New Testament affirms the same of the Father who judges every man’s work without partiality (1 Peter 1:17) and calls believers to live as those who will stand before his judgment seat (Romans 14:10-12). Every Christian who holds authority, in the church, the home, or the workplace, is bound by this charge.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־תַכִּירוּ פָנִים (lo’-takkiru fanim) — ye shall not respect persons",
+          "explanation": "Literally “you shall not recognize faces,” that is, give weight to who a person is rather than to the merits of the case. The same idiom recurs in 16:19 and Proverbs 24:23. The Greek New Testament expresses the idea with prosōpolēmpsia, “receiving of face,” denying it of God (Acts 10:34) and forbidding it among believers (James 2:1).",
+          "scriptureReferences": [
+            "Deuteronomy 16:19",
+            "Proverbs 24:23",
+            "Acts 10:34"
+          ]
+        },
+        {
+          "term": "כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (ki hammishpat le’lohim hu’) — for the judgment is God’s",
+          "explanation": "Mishpat means both the act of judging and the just verdict. The clause places every human court under divine authority. Jehoshaphat repeated the principle when he appointed judges: “ye judge not for man, but for the LORD” (2 Chronicles 19:6). In Exodus 22:8-9 cases brought “unto the judges” are literally brought “to God” (ha’elohim).",
+          "scriptureReferences": [
+            "2 Chronicles 19:6-7",
+            "Exodus 22:8-9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:18",
+      "bibleText": "And I commanded you at that time all the things which ye should do.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:5",
+        "Exodus 24:3",
+        "2 Peter 1:3",
+        "Acts 20:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And I commanded you at that time all the things which ye should do.” The verse closes the section on leadership with the same phrase, “at that time,” that opened it in verse 9. It also points back to the whole revelation at Horeb. Before Israel left the mountain, Moses had given them everything they needed: the commandments, the statutes, the ordering of the camp, and the charge to the judges.\n\nThe summary prepares for the story that follows. Israel did not set out unprepared. They had God’s word, God’s presence, and a structure of leadership. The failure at Kadesh cannot be blamed on a lack of instruction. In the same way, Peter says that God’s divine power has given believers “all things that pertain unto life and godliness” (2 Peter 1:3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּעֵת הַהִוא (ba‘et hahi’) — at that time",
+          "explanation": "A marker that recurs often in Moses’ review of the journey, appearing three times in this chapter alone and repeatedly in chapters 2-4. It anchors his teaching in specific moments of Israel’s history and frames the section on leaders (vv. 9-18). It recalls what was said or done in an earlier setting so that it can be applied to the present one.",
+          "scriptureReferences": [
+            "Deuteronomy 3:21",
+            "Deuteronomy 4:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:19",
+      "bibleText": "And when we departed from Horeb, we went through all that great and terrible wilderness, which ye saw by the way of the mountain of the Amorites, as the LORD our God commanded us; and we came to Kadesh-barnea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 10:33-36",
+        "Deuteronomy 8:15",
+        "Jeremiah 2:6",
+        "Numbers 13:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The journey from Horeb is told in a single sentence. Numbers 10-12 records the departure, the complaints at Taberah, the quail at Kibroth-hattaavah, and the challenge of Miriam and Aaron at Hazeroth. Moses passes over all of it. What he wants his hearers to remember is the character of the road and the hand that led them along it.\n\nThe wilderness was “great and terrible,” vast and dreadful. Later Moses fills in the picture: a land of “fiery serpents, and scorpions, and drought, where there was no water” (8:15). It was no place for a nation of men, women, children, and flocks to cross by its own resources. Yet the hearers had seen it — “which ye saw by the way” — and they had seen how the Lord brought them through it. The appeal to their eyes will return in verses 30-31. Faith in this chapter is never a leap in the dark; it rests on what God has visibly done.\n\nThe march was undertaken “as the LORD our God commanded us.” Israel did not wander toward Kadesh by its own choosing. The cloud lifted, the ark went before them, and they followed (Numbers 10:33-36). Their arrival at Kadesh-barnea was an act of obedience, and they stood at the border exactly where God intended them to be.\n\nThe verse sets up the tragedy. Everything had gone according to God’s plan up to this point. The people had been organized, led, fed, and protected. Nothing outside them stood in the way. The scene is a reminder that the most dangerous moment of a spiritual journey may come not in the wilderness but at the threshold of the promise, when what God asks requires a fresh act of trust.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַמִּדְבָּר הַגָּדוֹל וְהַנּוֹרָא (hammidbar haggadol vehannora’) — that great and terrible wilderness",
+          "explanation": "Nora’, from yare’, “to fear,” means awe-inspiring or dreadful. The same adjective is used of God himself, “a great God and a terrible” (7:21; 10:17). The wilderness was fearsome, but the God who led Israel through it was more fearsome still, and he was on their side.",
+          "scriptureReferences": [
+            "Deuteronomy 7:21",
+            "Deuteronomy 8:15",
+            "Deuteronomy 10:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:20",
+      "bibleText": "And I said unto you, Ye are come unto the mountain of the Amorites, which the LORD our God doth give unto us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:7",
+        "Numbers 13:17",
+        "Joshua 1:2-3",
+        "Hebrews 4:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At Kadesh Moses announced that the goal was reached: “Ye are come unto the mountain of the Amorites.” The command of verse 7 had been to go to this very hill country, and now it lay before them. Moses describes it as land “which the LORD our God doth give unto us.” The verb is a participle in Hebrew, expressing action in progress. The giving was happening; Israel had only to receive.\n\nMoses includes himself — “our God,” “unto us.” He stands with the people as one who also expects to enter. That makes the later exclusion of verse 37 all the more poignant.\n\nThe announcement also shows how much the Lord had already done. The march of verse 19 had covered the whole distance; the nation was intact, organized, and supplied. There was no further wilderness to cross before the promise. Kadesh was the place where the journey of faith was meant to become the possession of faith. Hebrews describes believers as standing at a similar threshold, with a promise of entering God’s rest still left to them (Hebrews 4:1). The rest is offered as a gift; the only question is whether it will be received.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֹתֵן לָנוּ (noten lanu) — doth give unto us",
+          "explanation": "The participle of natan describes ongoing or imminent action: “is giving us.” Deuteronomy uses this form constantly for the land (e.g., 1:25; 2:29; 4:1), so that Israel would always regard its home as a gift in the act of being bestowed, never as a possession earned by its own strength (8:17-18).",
+          "scriptureReferences": [
+            "Deuteronomy 4:1",
+            "Deuteronomy 8:17-18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:21",
+      "bibleText": "Behold, the LORD thy God hath set the land before thee: go up and possess it, as the LORD God of thy fathers hath said unto thee; fear not, neither be discouraged.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:9",
+        "Deuteronomy 31:8",
+        "Isaiah 41:10",
+        "John 14:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses repeats the Lord’s gift-language of verse 8 and adds a direct appeal. Note the shift to the singular: “the LORD thy God hath set the land before thee.” Moses addresses the nation as one person, each Israelite included. Then come three verbs: “go up,” “possess,” and “fear not, neither be discouraged.”\n\nThe first two summarize the task; the third names the danger. Moses foresees that fear, not lack of resources, will be the decisive obstacle. His words anticipate the problem before it surfaces in the people’s response. The assurance is grounded in what God “hath said”: the land was promised by “the LORD God of thy fathers,” and the One who promised is the One who now gives.\n\n“Fear not” is the most frequent command in Scripture. God spoke it to Abram in the night (Genesis 15:1), to Israel at the Red Sea (Exodus 14:13), to Joshua at the Jordan (Joshua 1:9), and through Isaiah to exiles (Isaiah 41:10). It is never mere encouragement to feel brave. It always rests on a reason outside the hearer: God’s presence, his promise, his power. Here the reason is the oath to the fathers and the gift already granted.\n\nThe pairing “fear not, neither be discouraged” recurs at decisive moments: Moses to Joshua (31:8), the Lord to Joshua before Ai (Joshua 8:1), David to Solomon at the building of the temple (1 Chronicles 28:20). Jesus spoke the same reassurance to his disciples on the night before his death: “Let not your heart be troubled, neither let it be afraid” (John 14:27). The peace he gives is grounded, like Moses’ appeal, in a promise that cannot fail.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַל־תִּירָא וְאַל־תֵּחָת (’al-tira’ ve’al-techat) — fear not, neither be discouraged",
+          "explanation": "Yare’ is the ordinary verb for fear. Chatat means to be shattered or dismayed, a fear that breaks a person’s resolve; it is used of a broken bow and of terrified warriors (Jeremiah 51:56; Isaiah 31:9). The pair forms a fixed phrase for divine encouragement before conflict (Joshua 8:1; 10:25).",
+          "scriptureReferences": [
+            "Joshua 8:1",
+            "Joshua 10:25",
+            "Jeremiah 51:56"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:22",
+      "bibleText": "And ye came near unto me every one of you, and said, We will send men before us, and they shall search us out the land, and bring us word again by what way we must go up, and into what cities we shall come.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:1-3",
+        "Numbers 10:33",
+        "Joshua 2:1",
+        "Proverbs 3:5-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses’ appeal was met with a proposal: “We will send men before us, and they shall search us out the land.” In Numbers 13:1-2 the Lord tells Moses to send the spies. Deuteronomy adds what Numbers leaves unsaid: the idea began with the people. The two accounts complement each other. The people asked, Moses approved, and the Lord permitted the mission and directed its details. Neither account claims to give the whole story.\n\nThe request sounds prudent. Reconnaissance was ordinary military practice, and Joshua himself later sent spies to Jericho and Ai (Joshua 2:1; 7:2). The people wanted to know “by what way we must go up, and into what cities we shall come.” On its face the question is practical and the motive is sensible.\n\nYet the timing is revealing. Moses had just told them that the Lord had given the land and that they should go up without fear. Their answer was to ask for more information first. The cloud had led them every step from Sinai, and Numbers 10:33 says the ark went before them “to search out a resting place for them.” God himself had been their scout. Verse 33 of this chapter will make the point explicit: the Lord went before them “to search you out a place to pitch your tents in.” The people’s plan placed human intelligence alongside, and finally above, divine guidance.\n\nPlanning is not unbelief. The problem at Kadesh was not that the people gathered information but that they made their obedience depend on it. When the facts seemed daunting, they set God’s word aside. Believers still face that temptation: to treat God’s commands as provisional until circumstances confirm them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיַחְפְּרוּ (veyachperu) — and they shall search out",
+          "explanation": "Chafar ordinarily means to dig, as in digging a well (Genesis 26:18), and then to search or explore, as in Job 39:29 where the eagle “seeketh the prey.” The image is of probing beneath the surface. Numbers uses a different verb, tur, for the spies’ mission (Numbers 13:2), the same verb Moses applies to the Lord in verse 33.",
+          "scriptureReferences": [
+            "Genesis 26:18",
+            "Job 39:29",
+            "Numbers 13:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:23",
+      "bibleText": "And the saying pleased me well: and I took twelve men of you, one of a tribe:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:4-16",
+        "Numbers 13:2",
+        "Joshua 14:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the saying pleased me well.” Moses does not hide that he approved the plan. He chose twelve men, one from each tribe, so that the whole nation would be represented and the report would carry the weight of every tribe. Numbers 13:4-16 lists their names; all were leaders in their tribes, including Caleb of Judah and Hoshea of Ephraim, whom Moses renamed Joshua.\n\nThe admission is candid. Looking back across thirty-eight years, Moses tells the story in a way that does not exonerate himself. A request that seemed reasonable at the time opened the door to disaster. Good leaders can approve plans that later prove unwise, and part of faithful leadership is to tell the truth about such moments.\n\nThe number twelve tied the mission to the twelve tribes of Jacob, and the representative character of the spies helps explain why their report swayed the entire nation. When ten of the twelve gave an evil report, it seemed that most of Israel had spoken.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּיטַב בְּעֵינַי הַדָּבָר (vayyitav be‘einai haddavar) — the saying pleased me well",
+          "explanation": "Literally “the matter was good in my eyes.” The idiom describes approval and is used when Pharaoh approved Joseph’s plan (Genesis 41:37). The phrase is neutral rather than a moral verdict; it records Moses’ judgment at the time, which the outcome would test.",
+          "scriptureReferences": [
+            "Genesis 41:37",
+            "Joshua 22:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:24",
+      "bibleText": "And they turned and went up into the mountain, and came unto the valley of Eshcol, and searched it out.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:21-24",
+        "Genesis 23:19",
+        "Joshua 14:13-15",
+        "Numbers 32:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The twelve “turned and went up into the mountain, and came unto the valley of Eshcol, and searched it out.” Numbers 13:21-25 traces their route the full length of the land, from the wilderness of Zin to Rehob near the entrance of Hamath, over forty days. Moses mentions only one place: Eshcol, near Hebron.\n\nThe choice is pointed. Eshcol means “cluster,” and the valley took its name from the great cluster of grapes the spies cut there and carried between two men on a pole (Numbers 13:23-24). Hebron, close by, was the burial place of Abraham, Sarah, Isaac, Rebekah, Leah, and Jacob (Genesis 23:19; 49:31). The spies walked over the very ground where the fathers lay buried in hope of the promise. It was also home to the descendants of Anak, whose stature would terrify them.\n\nThe word “searched” also anticipates verse 33, where the Lord is the one who searched out the way before them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחַל אֶשְׁכֹּל (nachal ’eshkol) — the valley of Eshcol",
+          "explanation": "Nachal is a wadi or stream valley that may run with water in the rainy season. ’Eshkol means a cluster of grapes or blossoms (Song of Solomon 1:14; Isaiah 65:8). Numbers 13:24 explains that the place was named for the cluster the Israelites cut there. Moses recalls it again when he warns the eastern tribes not to repeat the discouragement (Numbers 32:9).",
+          "scriptureReferences": [
+            "Numbers 13:24",
+            "Isaiah 65:8",
+            "Numbers 32:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:25",
+      "bibleText": "And they took of the fruit of the land in their hands, and brought it down unto us, and brought us word again, and said, It is a good land which the LORD our God doth give us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:23",
+        "Numbers 13:27",
+        "Numbers 14:7-8",
+        "Exodus 3:8",
+        "Ephesians 1:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The spies came back with evidence in their hands: “they took of the fruit of the land in their hands, and brought it down unto us.” Numbers 13:23 mentions grapes, pomegranates, and figs. The land promised “flowing with milk and honey” (Exodus 3:8) was not a fable. The fruit was tangible proof that God’s description of the land was true.\n\nTheir verbal report agreed: “It is a good land which the LORD our God doth give us.” Moses quotes only the favourable part of the spies’ report. Numbers records that ten of them went on to describe giants and walled cities, and finally to spread an “evil report” (Numbers 13:27-33). By selecting the good report here, Moses highlights the irony of what followed. The spies confirmed every word God had spoken about the land, and they even repeated his language, “which the LORD our God doth give us.” Their testimony should have settled the matter.\n\nThe verse shows that information was never Israel’s real problem. They had the facts, the fruit, and the confession on their own lips. What they lacked was trust that the God who gave the land could also overcome its inhabitants. It is possible to affirm the goodness of God’s gifts with the mouth while refusing them in the heart.\n\nThe fruit of Eshcol became a picture for later believers of the foretaste of the promise. Paul speaks of the Holy Spirit as the “earnest of our inheritance” (Ephesians 1:14), a pledge and sample of what is to come. Like the grapes carried back to Kadesh, the Spirit’s present work in believers assures them that the full inheritance is real. The question is whether they will press on to receive it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טוֹבָה הָאָרֶץ (tovah ha’arets) — it is a good land",
+          "explanation": "The predicate adjective stands first for emphasis: “Good is the land!” The phrase echoes God’s own description when he called Moses (Exodus 3:8) and anticipates Moses’ lyrical portrait in 8:7-10. Joshua and Caleb used the strengthened form, “an exceeding good land” (Numbers 14:7).",
+          "scriptureReferences": [
+            "Exodus 3:8",
+            "Deuteronomy 8:7-10",
+            "Numbers 14:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:26",
+      "bibleText": "Notwithstanding ye would not go up, but rebelled against the commandment of the LORD your God:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:1-4",
+        "Deuteronomy 9:23-24",
+        "Psalm 106:24-25",
+        "Hebrews 3:16-19",
+        "Hebrews 4:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Notwithstanding ye would not go up.” The Hebrew conjunction sets the refusal directly against the good report: the land was good, the Lord was giving it, and yet they were unwilling. The verb describes a settled will, a stubborn refusal rather than a moment of hesitation. Numbers 14:1-4 shows how far it went: the whole congregation wept through the night, wished they had died in Egypt, and proposed to choose a captain and go back.\n\nMoses calls the refusal by its true name: “ye … rebelled against the commandment of the LORD your God.” Literally, they “defied the mouth of the LORD.” The command to go up and possess had come from God’s own mouth, and refusing it was not caution but revolt. The same charge returns in verse 43 and is summarized later in Moses’ review of Israel’s history: “Ye have been rebellious against the LORD from the day that I knew you” (9:23-24).\n\nNotice the pronoun “ye.” Moses addresses the children of the rebels as though they had rebelled themselves. Many of the hearers had been children or youths at Kadesh, and some had not yet been born. Yet the nation is one across its generations, and the new generation must own the history in order not to repeat it. Confession of the fathers’ sin was part of Israel’s worship in later times (Nehemiah 9:16-17; Psalm 106:24-25).\n\nUnbelief and disobedience are bound together here. The people did not first believe and then fail to act; their refusal to act revealed that they did not believe. Hebrews draws the same connection, using two words almost interchangeably: the Israelites could not enter because of “unbelief” (Hebrews 3:19), and they did not enter because of “disobedience” (Hebrews 4:6). Faith that refuses to obey is not faith at all.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְלֹא אֲבִיתֶם (velo’ ’avitem) — ye would not",
+          "explanation": "’Avah means to be willing or consent. With the negative it describes deliberate refusal, as when Israel “would none of me” (Psalm 81:11) and when Jerusalem “would not” be gathered under the Saviour’s wings, expressed in Greek with the same idea of refusing will (Matthew 23:37).",
+          "scriptureReferences": [
+            "Psalm 81:11",
+            "Isaiah 30:15",
+            "Matthew 23:37"
+          ]
+        },
+        {
+          "term": "וַתַּמְרוּ אֶת־פִּי יְהוָה (vattamru ’et-pi YHWH) — ye rebelled against the commandment of the LORD",
+          "explanation": "Marah means to be contentious or defiant, especially against authority. “The mouth of the LORD” is a vivid way of saying his spoken command. The verb describes a stubborn and rebellious son (21:18) and Moses’ own failure at Meribah (Numbers 20:24), where the same phrase is used.",
+          "scriptureReferences": [
+            "Deuteronomy 21:18",
+            "Numbers 20:24",
+            "Deuteronomy 9:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:27",
+      "bibleText": "And ye murmured in your tents, and said, Because the LORD hated us, he hath brought us forth out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 106:24-25",
+        "Deuteronomy 7:7-8",
+        "Numbers 14:2-3",
+        "Genesis 3:4-5",
+        "Romans 8:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people’s rebellion took the form of muttering “in your tents.” The complaint was not voiced openly before Moses at first; it festered in private, family by family, until it became the mood of the whole camp. Psalm 106:25 recalls the same scene: they “murmured in their tents, and hearkened not unto the voice of the LORD.” Discontent nursed in private soon becomes public revolt.\n\nWhat they said reveals how far unbelief can twist the truth. “Because the LORD hated us, he hath brought us forth out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us.” This account of their history appears only in Deuteronomy, and it is the darkest thing the people say in the chapter. The Exodus was the supreme act of God’s love for Israel. Deuteronomy will later explain that the Lord brought them out because he loved them and kept the oath to their fathers (7:8). At Kadesh the people turned that redemption into a plot. They read God’s greatest act of love as a scheme of hatred, as though he had saved them from Pharaoh only to kill them by the Amorites.\n\nThis is the logic of unbelief. When people refuse to trust God, they must find another explanation for his dealings, and the explanation is often an accusation. The serpent in Eden first suggested that God was withholding good from Adam and Eve (Genesis 3:4-5). At Kadesh the same suspicion of God’s character surfaces in the mouths of the redeemed. The great controversy between Christ and Satan has always centred on this question: is God love, and can he be trusted?\n\nThe New Testament gives the decisive answer. “God so loved the world, that he gave his only begotten Son” (John 3:16), and he “spared not his own Son, but delivered him up for us all” (Romans 8:32). The cross refutes forever the charge that God brings his people out only to destroy them. Whatever giants loom on the horizon, the believer can reason as Paul does: if God gave his Son, how shall he not with him also freely give us all things?",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתֵּרָגְנוּ (vatteragenu) — and ye murmured",
+          "explanation": "Ragan means to grumble or whisper discontent. It appears only a handful of times, in Psalm 106:25 recalling this event and in Proverbs for the whisperer who separates friends (Proverbs 16:28). Numbers uses a different verb, lun, for Israel’s complaints. Paul warns believers not to murmur as Israel did (1 Corinthians 10:10).",
+          "scriptureReferences": [
+            "Psalm 106:25",
+            "Proverbs 16:28",
+            "1 Corinthians 10:10"
+          ]
+        },
+        {
+          "term": "בְּשִׂנְאַת יְהוָה אֹתָנוּ (besin’at YHWH ’otanu) — because the LORD hated us",
+          "explanation": "Sin’ah is hatred, the opposite of ’ahavah, love. Deuteronomy repeatedly roots Israel’s election in God’s love (4:37; 7:8; 10:15). The people’s charge inverts that confession. Moses answers the same slander when he intercedes, warning that the nations would say the Lord “hated them” (9:28).",
+          "scriptureReferences": [
+            "Deuteronomy 7:8",
+            "Deuteronomy 9:28",
+            "Malachi 1:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:28",
+      "bibleText": "Whither shall we go up? our brethren have discouraged our heart, saying, The people is greater and taller than we; the cities are great and walled up to heaven; and moreover we have seen the sons of the Anakims there.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:28-33",
+        "Numbers 14:9",
+        "Deuteronomy 9:1-3",
+        "Joshua 15:14",
+        "1 Samuel 17:45-47"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Whither shall we go up?” The question is a cry of despair rather than a request for directions. The people see no way forward. Then they blame the spies: “our brethren have discouraged our heart.” The verb means to make the heart melt like wax, a vivid picture of courage dissolving. Numbers 13:31-33 shows the ten spies exaggerating the danger until they described the land as one that “eateth up the inhabitants thereof.”\n\nThree reasons for despair follow. First, “the people is greater and taller than we.” Second, “the cities are great and walled up to heaven,” a hyperbole for fortifications that seemed impregnable. The phrase echoes the tower of Babel, whose builders sought a top reaching heaven (Genesis 11:4). Third, “we have seen the sons of the Anakims there.” The Anakim were a people of remarkable size in the region of Hebron (Joshua 11:21-22), and they became in Israel’s memory a byword for an invincible enemy (9:2).\n\nEverything the spies reported was, in a sense, accurate. The cities were fortified and the Anakim were tall. What was false was the conclusion. The spies measured the enemy against themselves and forgot to measure the enemy against God. Caleb and Joshua saw the same giants and drew the opposite conclusion: “their defence is departed from them, and the LORD is with us: fear them not” (Numbers 14:9).\n\nThe new generation would see the very things their fathers feared overthrown. Caleb himself, at eighty-five, drove the sons of Anak from Hebron (Joshua 15:14). David, a youth, faced a giant of Gath with the confidence that the battle was the Lord’s (1 Samuel 17:45-47). Fear magnifies obstacles until they eclipse God. Faith sees them in proportion, under the sovereignty of the One who made heaven and earth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֵמַסּוּ אֶת־לְבָבֵנוּ (hemassu ’et-levavenu) — have discouraged our heart",
+          "explanation": "Masas means to melt or dissolve, used of wax before fire (Psalm 68:2) and of manna melting in the sun (Exodus 16:21). A melting heart is courage drained away (Joshua 2:11; 7:5). Deuteronomy 20:8 sends the fearful man home from battle “lest his brethren’s heart faint [yimmas] as well as his heart.”",
+          "scriptureReferences": [
+            "Joshua 2:11",
+            "Deuteronomy 20:8",
+            "Psalm 68:2"
+          ]
+        },
+        {
+          "term": "בְּנֵי עֲנָקִים (benei ‘anaqim) — the sons of the Anakims",
+          "explanation": "The Anakim were descendants of Anak, linked with Hebron (Joshua 14:15) and said by the frightened spies to be related to the Nephilim of old (Numbers 13:33). The name may be connected with a word for neck, perhaps meaning “long-necked.” The KJV’s “Anakims” adds an English plural to a Hebrew plural.",
+          "scriptureReferences": [
+            "Numbers 13:33",
+            "Joshua 14:15",
+            "Deuteronomy 2:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:29",
+      "bibleText": "Then I said unto you, Dread not, neither be afraid of them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:5-9",
+        "Deuteronomy 7:21",
+        "Deuteronomy 31:6",
+        "Isaiah 8:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answered at once: “Dread not, neither be afraid of them.” He does not dispute the facts of the report. He disputes the conclusion. The two verbs strengthen each other: the first describes the shuddering terror that a powerful enemy inspires, the second the ordinary fear of danger.\n\nThis is the second time Moses has said “fear not” at Kadesh (v. 21). The repetition shows a pastor pressing his point in the face of mounting panic. Numbers 14:5-9 adds that Moses and Aaron fell on their faces before the assembly while Joshua and Caleb tore their clothes and pleaded with the people. The leaders did everything they could to turn Israel from its course.\n\nMoses’ words were later given to Joshua as a charter for the conquest (Deuteronomy 31:6; Joshua 1:9). What the fathers refused to hear became the watchword of the sons.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־תַעַרְצוּן (lo’-ta‘artsun) — dread not",
+          "explanation": "‘Arats means to tremble in terror, or in the active sense to cause terror. Isaiah uses it in a striking turn: Israel is not to dread what the nations dread, but to let the LORD of hosts be their fear and their dread (Isaiah 8:12-13). Deuteronomy 7:21 grounds the same command in the presence of “a mighty God and terrible” among them.",
+          "scriptureReferences": [
+            "Isaiah 8:12-13",
+            "Deuteronomy 7:21",
+            "Joshua 1:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:30",
+      "bibleText": "The LORD your God which goeth before you, he shall fight for you, according to all that he did for you in Egypt before your eyes;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:14",
+        "Exodus 15:3",
+        "Deuteronomy 3:22",
+        "Joshua 23:10",
+        "2 Corinthians 10:3-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives the reason they need not fear: “The LORD your God which goeth before you, he shall fight for you.” The emphasis falls on the pronoun “he.” Israel’s safety did not depend on the size of its army or the skill of its commanders. The Lord who had been walking before them in the cloud would also lead them in battle.\n\nThe argument rests on memory: “according to all that he did for you in Egypt before your eyes.” The plagues broke the power of the greatest empire of the age. At the Red Sea Moses had said, “The LORD shall fight for you, and ye shall hold your peace” (Exodus 14:14), and the people saw Pharaoh’s chariots swallowed by the sea. The Amorites were formidable, but they were not more formidable than Egypt. If God could defeat Pharaoh, he could defeat the sons of Anak.\n\nThe image of God as warrior runs throughout Israel’s history. Moses’ song celebrated the Lord as “a man of war” (Exodus 15:3), and Joshua would later say that the Lord fought for Israel in the conquest (Joshua 10:14, 42; 23:10). These wars belonged to a particular moment in the history of redemption, when God acted as judge of nations whose iniquity had become full (Genesis 15:16) and directed Israel as his theocratic instrument. They offer no warrant for violence by believers today. The principle that endures is that the battle belongs to the Lord. Paul calls Christians to a warfare whose weapons are not carnal (2 Corinthians 10:3-5) and whose enemies are not flesh and blood (Ephesians 6:12).\n\nChrist is the warrior who fought the decisive battle. Through his death he destroyed “him that had the power of death, that is, the devil” (Hebrews 2:14), and in his victory believers find the same assurance Moses offered at Kadesh: the One who goes before us has already won.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַהֹלֵךְ לִפְנֵיכֶם הוּא יִלָּחֵם לָכֶם (hahholekh lifneikhem hu’ yillachem lakhem) — which goeth before you, he shall fight for you",
+          "explanation": "The participle “going before you” describes the Lord’s continual leading in the pillar of cloud and fire (Exodus 13:21). Lacham, “to fight,” with the preposition “for you” makes God Israel’s champion. Deuteronomy 31:8 repeats the first phrase to Joshua: “The LORD, he it is that doth go before thee.”",
+          "scriptureReferences": [
+            "Exodus 13:21",
+            "Deuteronomy 31:8",
+            "Exodus 14:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:31",
+      "bibleText": "And in the wilderness, where thou hast seen how that the LORD thy God bare thee, as a man doth bear his son, in all the way that ye went, until ye came into this place.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:4",
+        "Deuteronomy 32:10-12",
+        "Hosea 11:1-3",
+        "Isaiah 63:9",
+        "Isaiah 46:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Alongside the image of the warrior Moses sets the image of a father. “In the wilderness … thou hast seen how that the LORD thy God bare thee, as a man doth bear his son, in all the way that ye went, until ye came into this place.” The language is tender. A father lifts his small child when the path is too rough or the distance too long, carrying him the whole way home. The Lord had done that for Israel.\n\nThe wilderness years illustrate it. God gave manna every morning, water from the rock, and quail in the evening. Their clothes did not wear out and their feet did not swell (8:4). The cloud shaded them by day, and the fire gave light by night. Israel had not walked through the great and terrible wilderness on its own strength; it had been carried.\n\nThe shift from “you” plural to “thee” singular in this verse personalizes the image. The nation as a whole is the son, as the Lord had told Pharaoh: “Israel is my son, even my firstborn” (Exodus 4:22). Hosea develops the picture: “When Israel was a child, then I loved him … I taught Ephraim also to go, taking them by their arms” (Hosea 11:1-3). In the Song of Moses the figure becomes an eagle bearing its young on its wings (32:11; cf. Exodus 19:4).\n\nThe image presses the people’s unbelief into sharp relief. A son carried safely through the desert has every reason to trust his father when the next stretch of road looks hard. Israel’s refusal at Kadesh was the refusal of a child who, set down at the edge of a stream, accuses the father who carried him of wanting him to drown.\n\nIsaiah gathers the memory into one of Scripture’s most moving lines: “In all their affliction he was afflicted, and the angel of his presence saved them: in his love and in his pity he redeemed them; and he bare them, and carried them all the days of old” (Isaiah 63:9). Paul, preaching in Antioch of Pisidia, recalled the forty years in the wilderness in language that some ancient copies render “he carried them as a nurse” (Acts 13:18). Christ came as the Good Shepherd who lays the lost sheep on his shoulders and carries it home rejoicing (Luke 15:5). The God of Deuteronomy still carries his people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשָׂאֲךָ … כַּאֲשֶׁר יִשָּׂא־אִישׁ אֶת־בְּנוֹ (nesa’akha … ka’asher yissa’-’ish ’et-beno) — bare thee, as a man doth bear his son",
+          "explanation": "The verb nasa’ is the one Moses used for his own inability to carry the people (vv. 9, 12). What Moses could not do, the Lord did. Numbers 11:12 records Moses asking whether he must carry the people “as a nursing father beareth the sucking child.” The Lord answers that complaint here: he himself had carried them.",
+          "scriptureReferences": [
+            "Numbers 11:12",
+            "Isaiah 46:4"
+          ]
+        },
+        {
+          "term": "τροφοφορέω (trophophoreō) — to carry as a nurse (Greek Old Testament)",
+          "explanation": "The Greek translation of this verse uses a rare verb meaning to carry or nurture as a nurse does a child. In Acts 13:18 the manuscripts are divided between this word and a similar one meaning “he put up with them.” Either reading fits the story: God both bore with Israel’s ways and bore Israel through the desert.",
+          "scriptureReferences": [
+            "Acts 13:18",
+            "Luke 15:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:32",
+      "bibleText": "Yet in this thing ye did not believe the LORD your God,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:6",
+        "Psalm 78:22",
+        "Psalm 106:24",
+        "Hebrews 3:12",
+        "Hebrews 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Yet in this thing ye did not believe the LORD your God.” The Hebrew is emphatic: “In this matter you were not trusting.” The phrase “in this thing” points back to everything Moses had just said: the Lord’s presence, his fighting for them, his carrying them like a son. In spite of all this evidence they refused to trust.\n\nThe verb is the one used of Abraham in Genesis 15:6, where he “believed in the LORD; and he counted it to him for righteousness.” Abraham, with no son and no land, trusted God’s bare word. His descendants, with the land before them and a lifetime of miracles behind them, would not. The contrast could hardly be sharper. Faith in Scripture is not credulity; it is reliance on a God whose word and deeds have proven him trustworthy. Israel had every reason to rely on him and refused.\n\nIt is worth noticing that the people believed in God’s existence and power. They knew he had brought them out of Egypt; they even accused him of doing it to destroy them (v. 27). What they lacked was trust in his goodness and his promise. James observes that the devils also believe that God is one, and tremble (James 2:19). Saving faith is personal confidence in God that leads to obedience.\n\nThe writer of Hebrews gives this verse its lasting application. Quoting Psalm 95 he warns: “Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God” (Hebrews 3:12). He concludes: “So we see that they could not enter in because of unbelief” (3:19). The rest that Israel forfeited at Kadesh points to the rest God offers in Christ, and it is still entered by faith.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵינְכֶם מַאֲמִינִם (’einkhem ma’aminim) — ye did not believe",
+          "explanation": "’Aman in the causative stem means to consider reliable, to trust or lean upon. The participle describes an ongoing condition: “you were not trusting.” Isaiah plays on the root in his warning to Ahaz, “If ye will not believe, surely ye shall not be established” (Isaiah 7:9). The same verb describes Israel’s unbelief at Kadesh in Numbers 14:11 and in Moses’ later review (Deuteronomy 9:23).",
+          "scriptureReferences": [
+            "Isaiah 7:9",
+            "Numbers 14:11",
+            "Deuteronomy 9:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:33",
+      "bibleText": "Who went in the way before you, to search you out a place to pitch your tents in, in fire by night, to shew you by what way ye should go, and in a cloud by day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:21-22",
+        "Numbers 9:15-23",
+        "Numbers 10:33",
+        "Nehemiah 9:12",
+        "John 8:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses describes the God they would not trust: he “went in the way before you, to search you out a place to pitch your tents in, in fire by night, to shew you by what way ye should go, and in a cloud by day.” Every phrase answers the people’s request in verse 22. They had wanted men to go before them, search out the land, and tell them by what way to go up. God had been doing exactly that since they left Egypt.\n\nThe verb “to search you out” is the same verb Numbers uses for the spies’ mission (Numbers 13:2, 16). The Lord was the true scout of Israel. Numbers 10:33 says the ark went before them three days’ journey “to search out a resting place for them.” Each time the cloud moved, it chose their next campsite; each time it settled, they knew where to stop (Numbers 9:15-23). They did not need human spies to find the way, because they had a divine guide who never erred.\n\nThe order “fire by night … cloud by day” is unusual; elsewhere it is “by day … by night” (Exodus 13:21). Numbers 14:1 records that the people wept through the night after the spies’ report, and Moses may be recalling the pillar of fire glowing over the camp at the very hour they were murmuring in their tents. The visible sign of God’s presence stood over them while they accused him of hatred.\n\nThe guiding presence of God continued in a new form when Christ promised that the Holy Spirit would guide his disciples into all truth (John 16:13). Jesus himself said, “I am the light of the world: he that followeth me shall not walk in darkness” (John 8:12). The way ahead may be unknown, but the Guide is not.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לָתוּר לָכֶם מָקוֹם (latur lakhem maqom) — to search you out a place",
+          "explanation": "Tur means to explore or scout. It is the key verb of Numbers 13-14 for the spies’ work (Numbers 13:2, 17; 14:7). By using it of the Lord, Moses shows that the people’s mission duplicated what God was already doing. Ezekiel 20:6 uses the same verb for the land God had “espied” for Israel.",
+          "scriptureReferences": [
+            "Numbers 13:2",
+            "Numbers 10:33",
+            "Ezekiel 20:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:34",
+      "bibleText": "And the LORD heard the voice of your words, and was wroth, and sware, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:26-30",
+        "Numbers 14:11-20",
+        "Psalm 95:10-11",
+        "Hebrews 3:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD heard the voice of your words.” The murmuring in the tents had not been private after all. Every complaint whispered in the darkness reached the ears of God. Numbers 14:27-28 makes the point with stinging irony: the Lord tells Moses that he has heard the murmurings, and that what the people have spoken in his ears he will do to them. They had wished to die in the wilderness, and in the wilderness they would die.\n\nThe Lord “was wroth, and sware.” Moses compresses into a few words a scene that Numbers tells at length. There the glory of the Lord appeared at the tabernacle, God threatened to disinherit the nation and make of Moses a greater people, and Moses interceded, pleading the Lord’s reputation among the nations and his self-revelation as “longsuffering, and of great mercy, forgiving iniquity” (Numbers 14:10-19). God pardoned the nation, sparing it from destruction, and then pronounced the sentence on that generation (14:20-23). Deuteronomy omits the intercession and moves straight to the oath, keeping the hearers’ attention on the consequence of unbelief.\n\nGod’s anger in Scripture is not the uncontrolled temper of a wounded deity. It is his settled, holy opposition to the evil that destroys what he loves. Here it answers a people who had called his love hatred and rejected his gift. His oath matches the oath he had sworn to the fathers (v. 8): the God who swore to give the land now swears that the faithless will not receive it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּקְצֹף וַיִּשָּׁבַע (vayyiqtsof vayyishshava‘) — and was wroth, and sware",
+          "explanation": "Qatsaf describes anger that breaks out, sometimes in a sudden display (Numbers 16:22). Shava‘, to swear, is the verb used throughout Deuteronomy for God’s oath to the fathers. Psalm 95:11 echoes this verse: “Unto whom I sware in my wrath that they should not enter into my rest,” a line quoted three times in Hebrews.",
+          "scriptureReferences": [
+            "Psalm 95:11",
+            "Hebrews 4:3",
+            "Deuteronomy 9:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:35",
+      "bibleText": "Surely there shall not one of these men of this evil generation see that good land, which I sware to give unto your fathers,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:22-23",
+        "Numbers 14:29",
+        "Numbers 32:11",
+        "Matthew 12:39",
+        "Acts 2:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The oath begins with a solemn formula: “Surely there shall not one of these men of this evil generation see that good land.” In Hebrew it is phrased as a self-curse, the way an oath was taken: “If one of these men shall see …,” with the implied consequence left unspoken. The Lord stakes his own name on the sentence.\n\n“These men” refers to the adults who had been numbered at Sinai, those twenty years old and upward (Numbers 14:29). They had seen the plagues, crossed the sea, heard the voice at Horeb, and still refused. The description “this evil generation” brands their unbelief as wickedness. Their refusal was not a mistake of judgment; it was rebellion against a covenant they had sworn to keep.\n\nThe phrase “that good land, which I sware to give unto your fathers” holds together the goodness of the gift and the faithfulness of the Giver. The land remained good, and the oath to the fathers remained firm. What changed was who would receive it. God’s promise did not fail at Kadesh; the generation that refused it simply excluded itself from it.\n\nJesus used similar language for his own contemporaries: “An evil and adulterous generation seeketh after a sign” (Matthew 12:39). Those who had seen his miracles and heard his teaching, like those who had seen the wonders of the Exodus, were responsible for what they had witnessed. Privilege increases accountability. Peter called his hearers at Pentecost to “save yourselves from this untoward generation” (Acts 2:40), echoing the same note of warning and invitation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אִם־יִרְאֶה (’im-yir’eh) — surely there shall not … see",
+          "explanation": "Hebrew oaths often begin with ’im, “if,” followed by an unstated curse: “If they shall see … [may I be judged].” The construction therefore means a strong denial. The same oath form appears in Numbers 14:23 and is reflected in Psalm 95:11, which Hebrews 3:11 renders literally, “If they shall enter into my rest.”",
+          "scriptureReferences": [
+            "Numbers 14:23",
+            "Hebrews 3:11"
+          ]
+        },
+        {
+          "term": "הַדּוֹר הָרָע הַזֶּה (haddor hara‘ hazzeh) — this evil generation",
+          "explanation": "Dor is a generation, the people living at one time. Ra‘ is the broad Hebrew word for evil, harmful, or displeasing. The phrase marks the moral character of the Exodus generation. Deuteronomy 32:5 and 20 speak of “a perverse and crooked generation” and “a very froward generation, children in whom is no faith.”",
+          "scriptureReferences": [
+            "Deuteronomy 32:5",
+            "Deuteronomy 32:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:36",
+      "bibleText": "Save Caleb the son of Jephunneh; he shall see it, and to him will I give the land that he hath trodden upon, and to his children, because he hath wholly followed the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:30",
+        "Numbers 14:24",
+        "Numbers 32:12",
+        "Joshua 14:6-14",
+        "Joshua 15:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "One man stands out against the whole generation: “Save Caleb the son of Jephunneh; he shall see it.” Caleb was the spy from Judah who had silenced the people before Moses and said, “Let us go up at once, and possess it; for we are well able to overcome it” (Numbers 13:30). With Joshua he had pleaded with the crowd when they talked of stoning their leaders (14:6-10).\n\nThe promise to Caleb is specific: “to him will I give the land that he hath trodden upon, and to his children.” Caleb had walked the hill country around Hebron as a spy, and that very ground would become his inheritance. Forty-five years later, at the age of eighty-five, he reminded Joshua of this word, asked for the mountain of Hebron where the Anakim still lived, and drove them out (Joshua 14:6-14; 15:13-14). The man who had not feared giants as a young spy faced them as an old warrior and won.\n\nThe reason given is that “he hath wholly followed the LORD.” Literally, “he filled up after the LORD,” meaning he followed fully, without reservation. Numbers 14:24 adds that Caleb had “another spirit with him.” He was not braver by temperament than the others; he saw the same walls and the same giants. The difference lay in his loyalty to the Lord and his confidence in God’s word. Whole-hearted faith does not deny difficulties; it refuses to let them overrule God.\n\nCaleb’s name is often linked with a Hebrew word for “dog,” and Numbers 32:12 calls him a Kenizzite, suggesting that his family may have joined Israel from outside. If so, the one Israelite singled out for faithfulness had roots among the nations, an early sign that the promise is received by faith, not by lineage. Paul would argue the same of Abraham’s true children (Galatians 3:7). Caleb remains a model for every believer of a faith that persists across decades and claims the promise in old age.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִלֵּא אַחֲרֵי יְהוָה (millé’ ’acharei YHWH) — he hath wholly followed the LORD",
+          "explanation": "Literally “he filled after the LORD,” an idiom for complete, undivided loyalty. It is used of Caleb and Joshua (Numbers 32:12; Joshua 14:8-9, 14) and negatively of Solomon, who “went not fully after the LORD” (1 Kings 11:6). The phrase describes a whole life aligned with God, not a single act of courage.",
+          "scriptureReferences": [
+            "Numbers 32:12",
+            "Joshua 14:8-9",
+            "1 Kings 11:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:37",
+      "bibleText": "Also the LORD was angry with me for your sakes, saying, Thou also shalt not go in thither.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:7-13",
+        "Psalm 106:32-33",
+        "Deuteronomy 3:23-27",
+        "Deuteronomy 32:51",
+        "Luke 9:30-31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now includes himself in the sentence: “Also the LORD was angry with me for your sakes, saying, Thou also shalt not go in thither.” The verse is surprising in its place. Numbers records no exclusion of Moses at the time of the spies; there God offered to make a great nation of him (Numbers 14:12). Moses’ own exclusion was pronounced decades later, after he struck the rock at Meribah in anger and did not sanctify the Lord before the people (Numbers 20:7-13; Deuteronomy 32:51).\n\nThe two accounts are not in conflict. In this chapter Moses is not narrating events in strict sequence; he is gathering together everyone who would not enter the land and explaining why. The rebellion at Kadesh had set in motion the long years of wandering. The second crisis at Meribah, which also took place at Kadesh near the end of the wanderings (Numbers 20:1), arose from the same spirit of complaint in the same people. Exhausted and provoked, Moses spoke rashly and struck the rock twice. “They angered him also at the waters of strife, so that it went ill with Moses for their sakes: because they provoked his spirit, so that he spake unadvisedly with his lips” (Psalm 106:32-33). The phrase “for your sakes” therefore states a real connection. Moses’ failure was his own, and he never denies it (32:51), but it was provoked by the people’s persistent rebellion.\n\nMoses mentions his exclusion three times in his opening address (1:37; 3:26; 4:21). Each time the phrase “for your sakes” is present, and each time it carries the grief of a man who had spent forty years leading a people toward a land he would only see from a mountaintop. His exclusion shows that no one, not even the greatest of the prophets, stands above God’s word. Those who lead are held to a higher standard because their actions represent God before others (James 3:1).\n\nYet God’s dealings with Moses did not end in the wilderness. The Lord himself buried him (34:5-6), and Moses appears again in the promised land on the mount of transfiguration, speaking with Jesus about his coming death in Jerusalem (Luke 9:30-31). Jude refers to a dispute over the body of Moses (Jude 1:9), which points to his resurrection. The man barred from Canaan for his sin was not barred from the eternal inheritance. Where human failure closed one door, grace opened a greater one.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִתְאַנַּף יְהוָה בִּגְלַלְכֶם (hit’annaf YHWH biglalkhem) — the LORD was angry with me for your sakes",
+          "explanation": "’Anaf, “to be angry,” is related to ’af, “nose,” picturing anger as hard breathing through flared nostrils. The reflexive stem used here appears mainly in Deuteronomy and Kings for God’s anger. Biglal means “on account of” and states the occasion, not necessarily the whole cause. The same phrase recurs in 3:26 and 4:21.",
+          "scriptureReferences": [
+            "Deuteronomy 3:26",
+            "Deuteronomy 4:21",
+            "1 Kings 11:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:38",
+      "bibleText": "But Joshua the son of Nun, which standeth before thee, he shall go in thither: encourage him: for he shall cause Israel to inherit it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:9-14",
+        "Exodus 24:13",
+        "Numbers 27:18-23",
+        "Deuteronomy 31:7-8",
+        "Hebrews 4:8-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But Joshua the son of Nun, which standeth before thee, he shall go in thither.” The phrase “which standeth before thee” describes Joshua as Moses’ attendant and servant. He had been at Moses’ side since the battle with Amalek (Exodus 17:9-14), went partway up Sinai with him (Exodus 24:13), and kept watch at the tent of meeting (Exodus 33:11). Joshua had served long before he led.\n\nWith Caleb, Joshua had been one of the two faithful spies (Numbers 14:6-9, 30). Now he is named as the one who “shall cause Israel to inherit it.” Moses would bring the people to the border; Joshua would bring them in. The transition from one leader to the next is not an afterthought. Already at Kadesh, God had named the man who would complete the work.\n\nThe command “encourage him” is addressed to Moses. He is to strengthen the hands of the man who will succeed him. Moses would do this publicly before all Israel (31:7-8), and the Lord would add his own charge (31:23). After Moses’ death the Lord said the same to Joshua: “Be strong and of a good courage” (Joshua 1:6). Leaders in God’s work are called to build up their successors rather than cling to their own positions.\n\nThe name Joshua, “the LORD saves,” is the Hebrew form of the name Jesus (Matthew 1:21). Hebrews 4:8 draws the connection: Joshua brought Israel into Canaan, yet that did not give them the final rest, which remains for God’s people. Joshua led Israel into an earthly inheritance; the greater Joshua leads his people into the eternal one.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָעֹמֵד לְפָנֶיךָ (ha‘omed lefaneikha) — which standeth before thee",
+          "explanation": "To “stand before” someone is to attend upon him as a servant. The phrase is used of David before Saul (1 Samuel 16:21-22) and of Elijah before the Lord (1 Kings 17:1). Joshua is elsewhere called Moses’ minister, mesharet (Exodus 24:13; Joshua 1:1).",
+          "scriptureReferences": [
+            "1 Samuel 16:22",
+            "1 Kings 17:1",
+            "Joshua 1:1"
+          ]
+        },
+        {
+          "term": "אֹתוֹ חַזֵּק (’oto chazzeq) — encourage him",
+          "explanation": "Chazaq means to be firm or strong; in this form, to make strong. The word becomes the keynote of Joshua’s commissioning (3:28; 31:7, 23; Joshua 1:6-9). Paul’s charge to Timothy, “be strong in the grace that is in Christ Jesus,” reflects the same idea of strength received for service (2 Timothy 2:1).",
+          "scriptureReferences": [
+            "Deuteronomy 3:28",
+            "Joshua 1:6",
+            "2 Timothy 2:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:39",
+      "bibleText": "Moreover your little ones, which ye said should be a prey, and your children, which in that day had no knowledge between good and evil, they shall go in thither, and unto them will I give it, and they shall possess it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:3",
+        "Numbers 14:29-31",
+        "Isaiah 7:15-16",
+        "Ezekiel 18:20",
+        "Deuteronomy 24:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The final clause of the oath overturns the people’s fears. “Your little ones, which ye said should be a prey … they shall go in thither, and unto them will I give it, and they shall possess it.” At Kadesh the parents had used their children as an argument against obedience: “Wherefore hath the LORD brought us unto this land … that our wives and our children should be a prey?” (Numbers 14:3). The Lord turns their words back on them. The children they claimed to be protecting would enter the land; the parents who refused it for their sake would die in the wilderness (Numbers 14:31).\n\nThe children are described as those “which in that day had no knowledge between good and evil.” The phrase refers to those too young to bear moral responsibility for the decision at Kadesh. Numbers 14:29 sets the line at twenty years of age, the age of those who were numbered as fighting men. Those below that line were not held accountable for the rebellion and were not included in the sentence. The idiom “knowing good and evil” describes moral discernment and maturity (2 Samuel 19:35; Isaiah 7:15-16).\n\nThe verse reveals the justice of God. Each generation was judged for its own response, not for the sins of another. The children shared the consequences of their parents’ choice, for they wandered forty years in the wilderness, but they were not condemned for it. Ezekiel later affirmed the principle: “The son shall not bear the iniquity of the father” (Ezekiel 18:20). This does not mean that the children were sinless or that children in general stand outside the need of grace. It means that God does not hold anyone accountable for a decision he was too young to make.\n\nThe verse also reveals God’s mercy. The very generation the parents had written off became the heirs of the promise. When human beings despair of the future, God is already preparing it. These were the hearers Moses now addressed on the plains of Moab: the “little ones” of Kadesh, grown to adulthood and standing at the border their fathers had refused to cross.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טַפְּכֶם … לָבַז (tappekhem … lavaz) — your little ones … a prey",
+          "explanation": "Taf describes small children, those who walk with short steps, often grouped with wives in lists of noncombatants (Numbers 14:3; Deuteronomy 3:19). Baz is plunder, what a conqueror carries off. The parents feared their children would become spoil; God made them heirs.",
+          "scriptureReferences": [
+            "Numbers 14:3",
+            "Numbers 14:31",
+            "Deuteronomy 3:19"
+          ]
+        },
+        {
+          "term": "לֹא־יָדְעוּ הַיּוֹם טוֹב וָרָע (lo’-yade‘u hayyom tov vara‘) — had no knowledge between good and evil",
+          "explanation": "The expression describes the age before moral discernment. Isaiah uses it of a child who does not yet know to refuse the evil and choose the good (Isaiah 7:15-16), and the aged Barzillai uses it of the loss of discernment in old age (2 Samuel 19:35). It does not carry the sense of Genesis 2-3, where the knowledge of good and evil involves grasping at moral autonomy.",
+          "scriptureReferences": [
+            "Isaiah 7:15-16",
+            "2 Samuel 19:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:40",
+      "bibleText": "But as for you, turn you, and take your journey into the wilderness by the way of the Red sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:25",
+        "Deuteronomy 2:1",
+        "Numbers 21:4",
+        "Deuteronomy 8:2-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But as for you, turn you, and take your journey into the wilderness by the way of the Red sea.” The words “turn you, and take your journey” repeat the command of verse 7 almost exactly. At Horeb the same verbs had sent Israel forward toward the land. Now they send Israel backward, away from the land and toward the sea through which God had brought them out of Egypt.\n\nThe reversal is stark. The road “by the way of the Red sea” led southward toward the Gulf of Aqaba, back into the wilderness. In a sense the Exodus was being undone. The generation that had accused God of bringing them out to destroy them would now turn back toward the waters of their deliverance and spend their remaining years in the desert. Numbers 14:25 gives the same command with the instruction “to morrow turn you.”\n\nThe sentence was also a mercy. The Amorites and Canaanites were in the valley ahead (Numbers 14:25), and without the Lord’s presence the people could not stand against them. Turning away preserved the nation, so that the children could inherit what the parents had refused. The wilderness years became, as Moses will explain, a school in which God humbled, tested, and fed his people (8:2-5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ יַם־סוּף (derekh yam-suf) — by the way of the Red sea",
+          "explanation": "Yam suf means “sea of reeds.” It names the sea crossed at the Exodus (Exodus 15:4) and also the Gulf of Aqaba (1 Kings 9:26). Here “the way of yam suf” is a road leading toward the gulf. The name nonetheless recalls the place of deliverance, sharpening the sense of a journey reversed.",
+          "scriptureReferences": [
+            "Exodus 15:4",
+            "1 Kings 9:26",
+            "Deuteronomy 2:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:41",
+      "bibleText": "Then ye answered and said unto me, We have sinned against the LORD, we will go up and fight, according to all that the LORD our God commanded us. And when ye had girded on every man his weapons of war, ye were ready to go up into the hill.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:39-40",
+        "1 Samuel 15:24-30",
+        "2 Corinthians 7:10",
+        "Hebrews 12:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sentence provoked a sudden change of heart, or so it seemed. “We have sinned against the LORD, we will go up and fight, according to all that the LORD our God commanded us.” The words sound like everything Moses had hoped to hear: confession, resolve, and an appeal to God’s command. Numbers 14:39-40 records that the people “mourned greatly” and rose early in the morning to go up to the top of the mountain.\n\nYet the confession was hollow. God had just commanded them to turn back toward the wilderness (v. 40). The order to go up and possess belonged to the day before; it had been withdrawn when they refused it. To go up now was not obedience to the Lord’s command but defiance of it, dressed in the language of obedience. They quoted what God had said yesterday in order to resist what he was saying today. Their “we have sinned” was a bid to escape the consequences, not a surrender to God’s will. True repentance accepts God’s verdict; this repentance tried to overturn it.\n\nMoses adds a telling detail: “when ye had girded on every man his weapons of war, ye were ready to go up into the hill.” The verb translated “were ready” appears only here in the Hebrew Bible, and its sense is debated. It seems to mean that they considered the venture easy or treated it lightly. The same people who a day earlier thought the Amorites invincible now thought them easy prey. Despair had swung to overconfidence, and both rested on the same foundation: their own estimate of themselves rather than trust in God.\n\nThe scene warns against a counterfeit repentance that uses the right words while keeping control of the outcome. Paul distinguishes “godly sorrow” that “worketh repentance to salvation” from “the sorrow of the world” that “worketh death” (2 Corinthians 7:10). Saul said “I have sinned” to Samuel while still seeking honour before the people (1 Samuel 15:24-30). Genuine repentance is a turning to God that accepts his terms, even when they include consequences we would rather avoid.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָטָאנוּ לַיהוָה (chata’nu laYHWH) — we have sinned against the LORD",
+          "explanation": "Chata’, to miss the mark or sin, appears in confessions throughout Scripture. The same words are spoken by Pharaoh (Exodus 9:27; 10:16), Saul (1 Samuel 15:24), and David (2 Samuel 12:13). The confession is only as true as the turning that follows it; David’s led to brokenness before God (Psalm 51:4), Pharaoh’s to renewed hardness.",
+          "scriptureReferences": [
+            "Exodus 10:16",
+            "2 Samuel 12:13",
+            "Psalm 51:4"
+          ]
+        },
+        {
+          "term": "וַתָּהִינוּ (vattahinu) — ye were ready",
+          "explanation": "The verb hun occurs only here, and its meaning must be inferred. Ancient and modern translators have rendered it “you thought it easy” or “you made light of it,” connecting it with a root meaning “to be easy.” Either sense depicts careless self-confidence rather than prepared obedience.",
+          "scriptureReferences": [
+            "Numbers 14:40",
+            "Numbers 14:44"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:42",
+      "bibleText": "And the LORD said unto me, Say unto them, Go not up, neither fight; for I am not among you; lest ye be smitten before your enemies.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:41-43",
+        "Exodus 33:15",
+        "1 Samuel 4:3-11",
+        "John 15:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God answered the people’s resolve with a clear prohibition: “Say unto them, Go not up, neither fight; for I am not among you; lest ye be smitten before your enemies.” The same God who had urged them to go up now forbade it. The command changed because the situation had changed. The opportunity offered at Kadesh had been refused, and the judgment had been pronounced. To go up now would be to go without him.\n\nThe reason is decisive: “I am not among you.” Israel’s strength had never been its own. Every assurance Moses had given at Kadesh rested on the Lord’s presence: he goes before you, he fights for you, he carries you (vv. 30-31). Without that presence the army was simply a crowd of former slaves facing fortified cities. Numbers 14:44 adds that “the ark of the covenant of the LORD, and Moses, departed not out of the camp.” The symbol of God’s throne stayed behind.\n\nThe warning was itself an act of mercy. God did not silently let them walk into disaster. He sent Moses to tell them plainly what would happen. In the same way God warned Cain before he sinned (Genesis 4:6-7) and pleaded with Israel through the prophets to turn before judgment fell (Jeremiah 7:13).\n\nThe principle runs throughout Scripture. When the presence of God departed from the tabernacle at Shiloh, the ark was captured (1 Samuel 4:3-11). Moses had earlier refused to leave Sinai without the Lord: “If thy presence go not with me, carry us not up hence” (Exodus 33:15). Jesus told his disciples, “Without me ye can do nothing” (John 15:5). Religious activity carried out without God’s presence and against his word cannot succeed, however sincere its zeal.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּי אֵינֶנִּי בְּקִרְבְּכֶם (ki ’enenni beqirbekhem) — for I am not among you",
+          "explanation": "Qerev means the inner part or midst. The Lord’s dwelling “in the midst” of Israel was the heart of the covenant (Exodus 25:8; 29:45). After the golden calf God threatened not to go up “in the midst” of the people (Exodus 33:3). Here his absence means certain defeat. Deuteronomy 31:17 uses similar wording to explain future disasters.",
+          "scriptureReferences": [
+            "Exodus 33:3",
+            "Exodus 29:45",
+            "Deuteronomy 31:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:43",
+      "bibleText": "So I spake unto you; and ye would not hear, but rebelled against the commandment of the LORD, and went presumptuously up into the hill.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:44",
+        "Numbers 15:30-31",
+        "Deuteronomy 17:12-13",
+        "Psalm 19:13",
+        "Matthew 4:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“So I spake unto you; and ye would not hear.” Moses delivered the warning faithfully, and the people ignored it. For the second time in a few days they “rebelled against the commandment of the LORD.” The very phrase Moses used in verse 26 now describes the opposite action. Then they rebelled by refusing to go up; now they rebel by insisting on going up. Rebellion is not tied to any particular direction. It is the refusal to submit to what God says at the time he says it.\n\nMoses names the attitude behind the attack: they “went presumptuously up into the hill.” The verb describes arrogant, insolent behaviour, acting on one’s own authority in defiance of a higher one. In the law, a sin done “presumptuously” stands in contrast to sins of ignorance or weakness (Numbers 15:30). It is the sin of one who knows God’s will and sets it aside. Deuteronomy 18:22 uses the same root for a prophet who speaks “presumptuously” in God’s name without being sent.\n\nThe irony is that the presumption looked like faith. The people marched up with weapons and confidence, apparently ready to trust God for victory. But faith listens to God’s word and acts on it; presumption acts on its own word and expects God to support it. When Satan tempted Jesus to throw himself from the temple, quoting a promise of angelic protection, Jesus answered from Deuteronomy: “Thou shalt not tempt the Lord thy God” (Matthew 4:7; Deuteronomy 6:16). To demand God’s help for a course he has forbidden is not trust but testing him.\n\nPsalm 19:13 offers the right prayer: “Keep back thy servant also from presumptuous sins; let them not have dominion over me.” The believer’s safety lies not in bold action alone, but in bold action that follows God’s leading.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתָּזִדוּ (vattazidu) — and went presumptuously",
+          "explanation": "Zid means to act proudly or insolently; its related noun zadon is arrogance (Proverbs 11:2; 13:10). The image of something boiling over appears in Genesis 25:29, where the same root describes Jacob boiling pottage. Pride overflows its proper bounds. Deuteronomy 17:12-13 prescribes severe judgment for one who acts presumptuously against the priest or judge.",
+          "scriptureReferences": [
+            "Proverbs 13:10",
+            "Deuteronomy 17:12-13",
+            "Deuteronomy 18:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:44",
+      "bibleText": "And the Amorites, which dwelt in that mountain, came out against you, and chased you, as bees do, and destroyed you in Seir, even unto Hormah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:45",
+        "Numbers 21:1-3",
+        "Psalm 118:12",
+        "Joshua 7:4-5",
+        "Judges 1:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The outcome was swift. “The Amorites, which dwelt in that mountain, came out against you, and chased you, as bees do.” Numbers 14:45 names both Amalekites and Canaanites in the attack; Moses uses “Amorites” as the general name for the hill people, as in verses 7, 19, and 20. The people who had imagined the Amorites as giants they could not face, and then as easy prey, met them as they really were: a fierce, organized defence on its own ground.\n\nThe simile of bees captures the scene. An angry swarm pours out of its hive, attacks from every direction, and pursues relentlessly. Psalm 118:12 uses the same picture for hostile nations: “They compassed me about like bees.” The land “flowing with milk and honey” had its stinging bees, and without the Lord’s presence Israel had no defence against them.\n\nThe Israelites were “destroyed in Seir, even unto Hormah.” Hormah lay in the Negeb near Arad; its name is connected with the Hebrew root for devoting something to destruction. Decades later Israel would defeat the Canaanite king of Arad and name the place Hormah after their victory (Numbers 21:1-3). The site of Israel’s rout under the faithless generation became the site of victory under the faithful one.\n\nThe defeat demonstrated what Moses had said in verse 42. It was not that the Amorites were stronger than God, but that God was not with Israel. When the Lord fought for Israel, the walls of Jericho fell (Joshua 6:20). When Israel fought on its own, a hill people drove them like a swarm of bees.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַדְּבֹרִים (haddevorim) — bees",
+          "explanation": "Devorah is the honey bee, also the name of the prophetess Deborah (Judges 4:4). Bees in Scripture can be a picture of hostile armies swarming over a land (Isaiah 7:18) or of overwhelming enemies (Psalm 118:12). Samson found a swarm of bees and honey in a lion’s carcass (Judges 14:8), linking strength, danger, and sweetness.",
+          "scriptureReferences": [
+            "Isaiah 7:18",
+            "Psalm 118:12",
+            "Judges 14:8"
+          ]
+        },
+        {
+          "term": "חָרְמָה (Chormah) — Hormah",
+          "explanation": "The name comes from charam, to devote to destruction, the root of the “ban” (cherem) by which God consigned certain cities to judgment. Numbers 21:3 explains it after Israel’s later victory there; Judges 1:17 records a further campaign by Judah and Simeon. The name may be used here in anticipation.",
+          "scriptureReferences": [
+            "Numbers 21:3",
+            "Judges 1:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:45",
+      "bibleText": "And ye returned and wept before the LORD; but the LORD would not hearken to your voice, nor give ear unto you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:1",
+        "Numbers 14:20-23",
+        "Hebrews 12:17",
+        "Psalm 51:17",
+        "Hebrews 3:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Defeated and humiliated, the people “returned and wept before the LORD.” The phrase “before the LORD” suggests they gathered at the tabernacle, the place of his presence. They had wept once already, through the night after the spies’ report (Numbers 14:1). Now they wept again. But this time, Moses says, “the LORD would not hearken to your voice, nor give ear unto you.”\n\nThe verse is one of the most sobering in the chapter, and it needs careful reading. It does not teach that God turns away from the broken-hearted. Scripture is plain that “a broken and a contrite heart, O God, thou wilt not despise” (Psalm 51:17) and that the Lord is near to those of a contrite spirit (Psalm 34:18). The problem at Kadesh lay in the nature of the tears. They were tears of grief over defeat and loss, of mortification at what their disobedience had cost them. They wept over the consequence, not over the sin. Their weeping sought a reversal of the sentence, the very thing God had sworn not to grant.\n\nThe Lord did not withdraw his pardon. He had already forgiven the nation in response to Moses’ intercession, sparing it from destruction (Numbers 14:20). What he would not do was revoke the oath that the unbelieving generation would die in the wilderness. Forgiveness and consequences are not the same. David was forgiven for his sin with Bathsheba, yet the child died and the sword did not depart from his house (2 Samuel 12:13-14). God may forgive the sin and still allow its fruit to be reaped.\n\nHebrews warns of Esau, who “found no place of repentance, though he sought it carefully with tears” (Hebrews 12:17). He wept for the lost blessing, but the decision he had made could not be undone. Esau’s tears, like Israel’s at Kadesh, mourned a lost opportunity rather than a broken relationship with God.\n\nThe lesson for every believer is not despair but urgency. “To day if ye will hear his voice, harden not your hearts” (Hebrews 3:15). God’s offers of grace come with a “today.” The time to respond is when he speaks, not after the door has closed. Yet the next generation, standing before Moses, could hear these words and still choose to trust. For them the door was open.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתָּשֻׁבוּ וַתִּבְכּוּ (vattashuvu vattivku) — and ye returned and wept",
+          "explanation": "Shuv, “to return,” is also the great Old Testament word for repentance (Hosea 14:1; Joel 2:12-13). Here it describes only a physical return to camp. Bakah is to weep. Joel calls for weeping joined to a true turning of heart: “rend your heart, and not your garments.”",
+          "scriptureReferences": [
+            "Joel 2:12-13",
+            "Hosea 14:1"
+          ]
+        },
+        {
+          "term": "וְלֹא הֶאֱזִין אֲלֵיכֶם (velo’ he’ezin ’aleikhem) — nor give ear unto you",
+          "explanation": "’Azan, from ’ozen, “ear,” means to listen attentively. The Psalms often plead “give ear, O LORD” (Psalm 5:1; 17:1). Isaiah 1:15 shows God refusing to hear the prayers of those whose hands are full of blood, until they wash and turn from evil (Isaiah 1:16-18).",
+          "scriptureReferences": [
+            "Psalm 17:1",
+            "Isaiah 1:15-18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 1:46",
+      "bibleText": "So ye abode in Kadesh many days, according unto the days that ye abode there.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:1-3",
+        "Deuteronomy 2:14",
+        "Numbers 20:1",
+        "Psalm 90:7-10",
+        "2 Peter 3:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“So ye abode in Kadesh many days, according unto the days that ye abode there.” The chapter closes with a deliberately vague phrase. Literally it reads, “you stayed in Kadesh many days, like the days you stayed.” The repetition is a Hebrew way of leaving a period undefined: as long as it was, that is how long it was. Moses does not care to give the precise number, and his hearers know the story well enough.\n\nThe ambiguity has prompted different readings. Some take “many days” as a lengthy stay at Kadesh after the defeat, before the turn toward the Red Sea; others take it as covering much of the wandering, during which Kadesh served as a base camp. Deuteronomy 2:14 states that thirty-eight years passed from the departure from Kadesh-barnea until the crossing of the brook Zered, “until all the generation of the men of war were wasted out from among the host.” Numbers 20:1 places Israel at Kadesh again in the first month of the fortieth year, when Miriam died. The wilderness years likely included both movement around the region of Seir (2:1) and returns to the oasis.\n\nWhatever the exact chronology, the verse marks a long stillness. The nation that had been on the march with the cloud overhead now waited. The book of Numbers records few events from those years, and Deuteronomy compresses them into a single line. They were years of burial, as one by one the generation that refused the land died in the desert. Psalm 90, which bears the title “A Prayer of Moses,” may reflect something of that season: “we are consumed by thine anger … we spend our years as a tale that is told” (Psalm 90:7, 9).\n\nYet the long wait was not wasted. During those years God fed his people with manna, preserved their clothing, and raised up a new generation that would be ready to trust (8:2-4). The chapter ends in the wilderness, but chapter 2 begins with a command to turn northward. God’s purpose had been delayed, not defeated. The same God who said “ye have dwelt long enough in this mount” at Horeb (1:6) would say at the end of the wanderings, “Ye have compassed this mountain long enough: turn you northward” (2:3). His promise outlasts the failures of his people.\n\nFor believers today the verse stands as both warning and hope. Unbelief can lengthen the journey and leave a life circling in the wilderness. But the God who waited for a new generation still waits patiently, “not willing that any should perish, but that all should come to repentance” (2 Peter 3:9).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָמִים רַבִּים (yamim rabbim) — many days",
+          "explanation": "The phrase indicates an extended but unspecified time, ranging from weeks to years depending on context (Genesis 37:34; 1 Kings 2:38). Its repetition in 2:1, “we compassed mount Seir many days,” links the stay at Kadesh with the long circling that followed. The years were counted in Deuteronomy 2:14: thirty-eight.",
+          "scriptureReferences": [
+            "Deuteronomy 2:1",
+            "Deuteronomy 2:14",
+            "Genesis 37:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Numbers 13:1-33",
+    "Numbers 14:1-45",
+    "Exodus 18:13-26",
+    "Hebrews 3:7-19",
+    "1 Corinthians 10:1-12",
+    "Psalm 95:7-11",
+    "Hebrews 4:1-2"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Deuteronomy 1:31",
+      "relatedText": "Isaiah 63:9",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 1:32",
+      "relatedText": "Hebrews 3:17-19",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 1:17",
+      "relatedText": "James 2:1-4",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What turned an eleven-day journey into a forty-year detour, and could the same thing happen to us?",
+    "mainPoint": "God had given the land, guided the way, and carried his people like a son, yet they refused to trust him; unbelief, not giants, kept them out, and presumption could not repair what faith had refused.",
+    "keyVerses": [
+      "Deuteronomy 1:8",
+      "Deuteronomy 1:21",
+      "Deuteronomy 1:31-32",
+      "Deuteronomy 1:36"
+    ],
+    "importantTerms": [
+      "Horeb",
+      "Kadesh-barnea",
+      "possess",
+      "murmured",
+      "wholly followed",
+      "presumptuously"
+    ],
+    "discussionQuestions": [
+      "Why does Moses begin his farewell sermons with a story of failure rather than a list of laws?",
+      "What do verses 16-17 teach about the character of the God whose judgment the judges represented?",
+      "How could the people hear that the land was good and still conclude that the Lord hated them?",
+      "What does the picture of a father carrying his son (v. 31) reveal about the wilderness years?",
+      "Why was the attack of verses 41-44 sin, when it looked like obedience to the original command?"
+    ],
+    "commonMisunderstandings": [
+      "Sending spies was not wrong in itself; the sin lay in refusing to act on God’s word after the report confirmed that the land was good.",
+      "The confession “We have sinned” (v. 41) was not repentance, because it led to further disobedience rather than submission to what God now commanded.",
+      "God’s refusal to hear their weeping (v. 45) does not mean he rejects every penitent; it exposes tears that sought to escape consequences rather than return to him.",
+      "The children’s entry into the land does not mean they were sinless; they were not yet accountable for the decision that their parents made."
+    ],
+    "emphasis": "Keep the Lord’s faithfulness at the centre: he had multiplied Israel, given the land, gone before them, and carried them, so their refusal was a refusal of proven love.",
+    "closingAppeal": "The God who carried Israel through the wilderness now offers a better rest in Christ; today, while it is called today, hear his voice and follow him wholly."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "Saving faith trusts God’s promise and acts on it; unbelief is not a weakness to be excused but rebellion against a proven, loving God.",
+    "keyBibleTexts": [
+      "Deuteronomy 1:32",
+      "Hebrews 3:18-19",
+      "Hebrews 4:1-2",
+      "John 3:16"
+    ],
+    "flow": [
+      "God freely promised and gave Israel a good land, and he carried them toward it like a father.",
+      "At the border the people judged by giants and walls instead of by God’s word, and refused to enter.",
+      "Their unbelief was rebellion, and it shut them out of the rest God offered.",
+      "Hebrews applies the story to everyone who hears the gospel: God’s rest in Christ is entered by faith.",
+      "Today God calls you to trust his Son and follow him wholly, as Caleb did."
+    ],
+    "simpleIllustrations": [
+      "A family stands at the gate of a house deeded to them, keys in hand, and turns away because the neighbours look large; the gift was real, but they never lived in it.",
+      "A child carried across a flooded field does not doubt the arms that hold him; Israel had been carried for months and still doubted."
+    ],
+    "appealQuestion": "Will you stop measuring your obstacles and begin trusting the God who has already carried you this far?",
+    "cautions": [
+      "Do not present the land promise as a political claim for today; the New Testament points it toward the inheritance of the redeemed in Christ.",
+      "Do not use the conquest language to justify violence; Israel’s wars belonged to a unique theocratic and judicial setting under God’s direct command.",
+      "Do not suggest that one failure seals a person’s fate; the chapter warns against unbelief while the next generation shows God’s mercy continuing."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where am I standing at a border God has opened, measuring giants instead of trusting his word?",
+    "Have I ever accused God of ill will when he was carrying me through the wilderness?",
+    "Do I judge others without favour or fear, remembering that judgment belongs to God?",
+    "Is my sorrow over sin a turning to God, or only regret over what it has cost me?",
+    "What would it look like for me to follow the Lord wholly, as Caleb did?"
+  ],
+  "sources": []
+}

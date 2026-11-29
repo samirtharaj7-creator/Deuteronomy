@@ -1,0 +1,1269 @@
+{
+  "chapterNumber": 21,
+  "title": "Justice from Field to Household",
+  "summary": "Moses requires accountability for unsolved bloodshed, protects vulnerable people in family decisions, and limits the shame of an executed offender.",
+  "historicalContext": "Israel stands on the plains of Moab, preparing to occupy the land the Lord promised to its fathers. Moses addresses conditions that will arise once towns, fields, family estates, and local courts replace the camp’s more concentrated life. The preceding chapter regulated warfare; this one begins with a corpse in the open country and then considers a captive brought home from battle. A household head could hold great power over a foreign woman, an unfavored wife’s son, and a child accused of rebellion. Elders, judges, and priests therefore have defined public duties, while the Lord’s law limits private preference and retaliation. These provisions belong to Israel’s ancient covenant society, where land, worship, and civil judgment were joined. Their particular penalties and wartime conditions must be read in that setting, while their concern for life, dignity, and truthful judgment remains clear.",
+  "literaryContext": "Five cases form the chapter: an unsolved killing (verses 1-9), a captive woman taken as wife (verses 10-14), the firstborn of an unfavored wife (verses 15-17), a persistently rebellious son (verses 18-21), and prompt burial after execution (verses 22-23). The opening and closing cases both concern bodies and the purity of the land. Between them, Moses moves from a warrior’s desire to a father’s preference and then to the limits of parental authority. Each case places an obligation on those with power or knowledge: regional officials investigate, local elders pray, a husband restrains his desire, a father honors the firstborn, and a city judges a grave family charge. The laws continue the call to pursue righteousness in 16:20 and prepare for the further household and neighbor provisions of chapters 22-25. Paul’s use of the final verse in Galatians 3:13 brings the chapter’s concern with curse and redemption into the light of Christ’s cross.",
+  "themes": [
+    "The sanctity of life amid unresolved bloodshed",
+    "Communal responsibility and divine mercy",
+    "Dignity for a captive woman",
+    "Inheritance protected from favoritism",
+    "Public judgment beyond parental power",
+    "Burial, curse, and Christ’s redemption"
+  ],
+  "outline": [
+    {
+      "range": "21:1-9",
+      "title": "An Unsolved Killing in the Land",
+      "summary": "Officials assign the nearest town responsibility for a public rite, truthful declaration, and plea for mercy over innocent blood."
+    },
+    {
+      "range": "21:10-14",
+      "title": "The Captive Woman’s Protection",
+      "summary": "A warrior must allow mourning before marriage and may neither sell nor enslave the woman if he later releases her."
+    },
+    {
+      "range": "21:15-17",
+      "title": "The Firstborn’s Right",
+      "summary": "A father may not use preference for one wife to deprive the actual firstborn of his double portion."
+    },
+    {
+      "range": "21:18-21",
+      "title": "A Rebellious Son Before the City",
+      "summary": "Both parents bring a persistently rebellious son to the elders, placing a grave charge under public authority."
+    },
+    {
+      "range": "21:22-23",
+      "title": "Burial Before Nightfall",
+      "summary": "A displayed offender’s body must be buried the same day, a command Paul later applies to Christ bearing the curse."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Deuteronomy 21:1",
+      "bibleText": "If one be found slain in the land which the LORD thy God giveth thee to possess it, lying in the field, and it be not known who hath slain him:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 4:10",
+        "Genesis 9:6",
+        "Numbers 35:33",
+        "Deuteronomy 19:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A body lies in an open field, and nobody knows who struck the blow. Moses begins with the victim rather than the offender. In a land given by the Lord, even a death without a known culprit demands public attention. The solitude of the field might have allowed a town to dismiss the matter as someone else’s loss. The law refuses that escape: discovery of the slain person sets a process in motion. Moses does not wait for a confession or a lucky discovery before acting. The finding of the body opens the case, so whoever comes upon such a scene shares the duty to make it known. Silence would let the death sink back into the soil unremembered.\n\nThe words “not known” describe the limit of human knowledge, not the absence of a crime. Earlier instructions distinguish accidental killing from deliberate murder and provide refuge from premature vengeance (19:1-13). Here there is no identified person whose motive can be tested. Israel must neither invent a culprit nor leave shed blood unanswered.\n\nThe victim’s name, kin, and social standing are unspecified, so the claim of life itself governs the case. Genesis says the blood of Abel cried from the ground; Numbers says bloodshed pollutes the land where the Lord dwells among His people.\n\nThe field belongs to the promised inheritance. Its gift character makes careless treatment of a human life especially grave. God, who gave the land, also made human beings in His image (Genesis 9:6). That conviction continues to matter when evidence fails and a community cannot complete a prosecution. The chapter will show officials acting openly and praying for mercy, while leaving the unknown killer’s personal guilt with God. No death becomes morally invisible simply because the facts remain hidden from human eyes.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָלָל (chalal) — one slain",
+          "explanation": "Here the term points to a person struck down, with the killer unknown. The law begins from the fallen body and its claim on the surrounding community, rather than treating the absence of a suspect as permission for indifference.",
+          "scriptureReferences": [
+            "Deuteronomy 21:8",
+            "Numbers 35:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:2",
+      "bibleText": "Then thy elders and thy judges shall come forth, and they shall measure unto the cities which are round about him that is slain:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 16:18-20",
+        "Deuteronomy 19:11-13",
+        "Numbers 35:33",
+        "Proverbs 18:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The response begins with “elders and judges,” not a bereaved family seeking vengeance. These officers come out to the place of death and measure to the surrounding towns. The measuring supplies a visible, impartial way of assigning the next duty. Distance does not prove that the murderer lived in the nearest town. The law does not turn geography into a verdict. It identifies the community that must represent Israel in the rite when an offender cannot be brought to judgment. Their participation carries forward Moses’ command to appoint judges who decide justly and refuse partiality (16:18-20). The officials measure a physical distance in order to settle a moral responsibility.\n\nEvidence is insufficient for an accusation, yet the town nearest the victim must acknowledge that human life has been lost within its reach. The rite calls the community to take the wound seriously, to cooperate with a just process, and to ask God to remove the bloodguilt that no court can otherwise resolve. The Lord’s law guards both sides: the dead are remembered, and the living are protected against unsupported blame.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַזְּקֵנִים (hazzeqenim) — the elders",
+          "explanation": "The word names recognized community leaders who act on behalf of the town. In this case they join judges in a public determination of which city must carry out the prescribed response; their role is representative, not proof that they committed the killing.",
+          "scriptureReferences": [
+            "Deuteronomy 19:12",
+            "Deuteronomy 21:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:3",
+      "bibleText": "And it shall be, that the city which is next unto the slain man, even the elders of that city shall take an heifer, which hath not been wrought with, and which hath not drawn in the yoke;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 19:2",
+        "Deuteronomy 21:8",
+        "Deuteronomy 16:20",
+        "Genesis 9:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Once the nearest city is determined, its elders provide an unworked heifer. The change from regional officials to local elders makes the assignment concrete. A particular community supplies an animal and performs a rite on behalf of Israel. The heifer has never drawn a yoke or been used for labor, marking it as set apart from ordinary farm service.\n\nThe text does not explain every feature of the animal. An unused heifer also appears in the purification law of Numbers 19:2, yet the procedures and purposes there differ. Here no altar is named, no priest slaughters the animal as an offering, and its blood is not applied to a sanctuary. The heifer belongs to a solemn public response to an unresolved death, with its precise symbolic relation to the victim or murderer left unstated.\n\nThe cost of the animal falls on the town whose elders must act. That cost shows that care for the loss of life may demand something from people who did not wield the weapon. The Lord’s concern for justice extends beyond punishment after a conviction. When a crime remains unsolved, He still commands a community to acknowledge it and seek cleansing. As the account moves toward the prayer in verse 8, the heifer’s selection begins a process that ends in appeal to the God who redeemed Israel. Human officials can obey the instructions; only He can grant the mercy they request.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֶגְלָה (eglah) — heifer",
+          "explanation": "A young female bovine is selected for this unusual rite. Its lack of prior labor distinguishes it from ordinary work animals, but the passage does not say that its death substitutes for the unknown murderer or settles that person’s guilt.",
+          "scriptureReferences": [
+            "Numbers 19:2",
+            "Deuteronomy 21:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:4",
+      "bibleText": "And the elders of that city shall bring down the heifer unto a rough valley, which is neither eared nor sown, and shall strike off the heifer's neck there in the valley:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 35:33",
+        "Deuteronomy 21:6-8",
+        "Genesis 4:10",
+        "Psalm 26:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The elders take the heifer to a valley described as “rough” in the KJV. The Hebrew points especially to a watercourse with running water, and the location has neither been plowed nor planted. This is a place outside ordinary cultivation, suitable for the action and for washing hands in the next verse. The law chooses its setting as carefully as it chooses the animal. What has happened in a field cannot simply be absorbed into everyday agricultural work. Choosing untilled ground also keeps the act away from the fields that feed the town, so the grim scene leaves no mark on its harvest.\n\nThere the elders break the heifer’s neck. No altar, priestly blood rite, or burning is mentioned. The action is severe, and the passage offers no full account of its symbolism. It may vividly mark the gravity of the unsolved killing, but a reader should hesitate to assign every detail a fixed meaning.\n\nThe prayer that follows gives the clearest explanation of the rite’s purpose: Israel seeks release from the burden of innocent blood. The animal’s death does not erase the murderer’s responsibility if that person is later found.\n\nThe contrast with ordinary worship keeps attention on the crime and the community. This is a public response to blood shed in a land that belongs to the Lord, not a reusable way to excuse hidden violence. Numbers 35:33 forbids treating murder as something purchasable with a ransom. Nor may a ceremony replace honest pursuit of justice. The appointed action and spoken appeal belong together. Israel acts as instructed because God has provided a way for a town to confess its limits and implore His mercy without claiming to know what remains concealed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחַל אֵיתָן (nachal etan) — a perennial watercourse",
+          "explanation": "The expression describes the valley to which the heifer is brought; the following restrictions add that it has not been plowed or sown. Its water also fits the handwashing that follows. “Rough valley” should not make the reader overlook the watercourse.",
+          "scriptureReferences": [
+            "Deuteronomy 21:6",
+            "Amos 5:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:5",
+      "bibleText": "And the priests the sons of Levi shall come near; for them the LORD thy God hath chosen to minister unto him, and to bless in the name of the LORD; and by their word shall every controversy and every stroke be tried:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 17:8-13",
+        "Deuteronomy 10:8",
+        "Numbers 6:23-27",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The priests step into a ceremony chiefly carried out by elders. Moses pauses to identify their calling: the Lord chose Levi’s sons to minister before Him, to bless in His name, and to give authoritative decisions in disputes and assaults. “Every controversy and every stroke” connects this episode with the wider system of judgment. Priests had a role when matters proved too difficult for local courts (17:8-13). Their task here is not spelled out beyond coming near. The text does not say they select the heifer, break its neck, or pronounce the elders innocent. Their appearance nonetheless ensures that the community’s response to violence occurs under God’s order.\n\nThe blessing ministry mentioned in the middle of this homicide case is striking. Israel’s blessing depends on living truthfully before the Lord who hates the shedding of innocent blood. The priests can witness an honest plea, support faithful obedience to the law, and keep the people mindful that God Himself judges what no human investigation can uncover. Jesus, the greater High Priest, likewise ministers before God while dealing with real sin rather than dismissing it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רִיב (riv) — dispute",
+          "explanation": "The term can name a legal controversy requiring a decision. Alongside “stroke,” it recalls the priests’ public judicial responsibilities. Their presence in this case anchors the elders’ declaration in the Lord’s established order of judgment.",
+          "scriptureReferences": [
+            "Deuteronomy 17:8",
+            "Deuteronomy 21:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:6",
+      "bibleText": "And all the elders of that city, that are next unto the slain man, shall wash their hands over the heifer that is beheaded in the valley:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 26:6",
+        "Psalm 73:13",
+        "Matthew 27:24",
+        "Deuteronomy 21:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "All the elders of the nearest city wash their hands over the dead heifer. The action involves the whole body of representatives, so the town does not rely on one official’s private claim. Washing hands in this setting declares a distance between their own actions and the bloodshed; it does not produce evidence about who killed the victim.\n\nScripture elsewhere uses clean hands as an image of innocence (Psalm 26:6; 73:13). Yet an outward washing can be dishonest. Pilate washed his hands before the crowd and then handed Jesus over to be crucified (Matthew 27:24-26). In Deuteronomy, the elders must be able to say truthfully that they neither shed the blood nor witnessed the act. The ritual is joined to a solemn declaration before priests and to prayer, not offered as a substitute for truth.\n\nTheir washed hands cannot identify the guilty or cleanse a dishonest heart. They show that those administering the rite do not claim to have committed the crime, even while they accept a communal duty concerning its effects. The distinction is important: shared responsibility for seeking justice and mercy must never become an indiscriminate accusation against people for an act they did not perform. God searches the heart beneath the public gesture.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רָחַץ (rachats) — to wash",
+          "explanation": "The verb describes the elders’ physical handwashing, which prepares for their spoken denial of involvement. In biblical usage washing can accompany a claim of innocence, but the truth of that claim must rest on conduct rather than the gesture itself.",
+          "scriptureReferences": [
+            "Psalm 26:6",
+            "Matthew 27:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:7",
+      "bibleText": "And they shall answer and say, Our hands have not shed this blood, neither have our eyes seen it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 19:10",
+        "Deuteronomy 19:15",
+        "Psalm 26:6",
+        "Genesis 4:9-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The elders now give words to their washed hands: “Our hands have not shed this blood, neither have our eyes seen it.” The declaration denies both participation and eyewitness knowledge. It is carefully limited. They do not say that no one in their town is guilty, that the investigation is finished forever, or that the victim’s death no longer matters. They speak only about what they can truthfully attest before the Lord.\n\nThe formula protects the integrity of judgment. A community ought not confess a murder it did not commit simply to bring a ceremony to its end; neither may it conceal a known offender beneath a declaration of ignorance. The law for witnesses requires a matter to be established by adequate testimony (19:15-21). Here the lack of such testimony bars a conviction, while the public words require officials to examine their own knowledge. Their oathlike speech stands under God’s scrutiny even when no human eye saw the assault.\n\nThe claim follows an act performed in front of the priests. The combination of gesture, witnesses, and spoken testimony makes denial of involvement a serious moral act rather than a convenient way to distance the town from trouble. Israel has already been commanded not to bring innocent blood upon the land through faulty judgment (19:10). The elders’ truthful limits leave room for the next sentence: a plea that God deal mercifully with a people unable to resolve the case. Those who know too little to punish a particular person still know enough to ask the Lord for cleansing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָנָה (anah) — to answer or testify",
+          "explanation": "The elders’ response is a formal declaration attached to the washing of hands. Their words identify what they know about their own conduct and sight; the verb does not turn their statement into a verdict on an unknown killer.",
+          "scriptureReferences": [
+            "Deuteronomy 19:16",
+            "Deuteronomy 21:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:8",
+      "bibleText": "Be merciful, O LORD, unto thy people Israel, whom thou hast redeemed, and lay not innocent blood unto thy people of Israel's charge. And the blood shall be forgiven them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:6",
+        "Numbers 35:33",
+        "Psalm 79:9",
+        "Hebrews 12:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The heart of the rite is an appeal: “Be merciful, O LORD, unto thy people Israel, whom thou hast redeemed.” The elders do not present the heifer as a payment large enough to balance a human life. They ask the Lord to remove the burden of innocent blood from His people. Their strongest ground is His prior redemption. Israel belongs to Him because He brought them out of bondage; His mercy created the covenant within which this grave problem must be faced.\n\nThe prayer covers a carefully defined need. The elders have denied personal involvement, yet an unresolved murder affects the community dwelling in God’s land. They ask that the bloodguilt not be laid upon Israel as a whole. The assurance, “the blood shall be forgiven them,” concerns this communal burden, not an acquittal of the person who committed the murder. If evidence later names that person, the law concerning murder still stands. God’s mercy cannot be invoked to shelter deliberate violence from justice.\n\nThe verb behind “be merciful” is the one the sanctuary laws use for atonement, and the closing clause repeats it in passive form: the blood “shall be forgiven,” or covered, for them. The cleansing arrives as the Lord’s gift in answer to prayer. No priest sprinkles blood on an altar in this rite, which keeps attention on God’s readiness to remove what the community has no power to remove for itself.\n\nRedemption gives the petition its pastoral force. At the exodus the Lord saved a people who could not free themselves; now they bring Him a moral crisis they cannot settle by themselves. The rite trains them to seek divine cleansing without pretending their own actions possess independent power. In Christ, God’s mercy reaches its fullest expression, for His blood speaks a better word than the blood that cries for judgment (Hebrews 12:24). That New Testament hope does not diminish the victim’s worth. It shows how seriously God takes bloodshed, and how generously He receives those who approach Him in truth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּפֵּר (kapper) — make atonement",
+          "explanation": "The petition asks the Lord to remove the communal bloodguilt associated with a murder whose agent cannot be found. Here God is addressed as the one who grants cleansing. The term does not imply that the unknown murderer has been declared innocent.",
+          "scriptureReferences": [
+            "Leviticus 4:20",
+            "Deuteronomy 21:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:9",
+      "bibleText": "So shalt thou put away the guilt of innocent blood from among you, when thou shalt do that which is right in the sight of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 13:5",
+        "Deuteronomy 19:19",
+        "Numbers 35:33",
+        "Micah 6:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses closes the case by returning responsibility to Israel: “So shalt thou put away the guilt of innocent blood from among you.” God grants mercy, and the community must do what is right in His sight. Neither a sincere prayer that bypasses the required public action nor a flawless procedure performed without truth answers the law’s concern. The phrase “put away” appears repeatedly in Deuteronomy where evil must be removed from Israel (13:5; 19:19). Here the offender cannot be identified, so the prescribed response addresses the community’s exposure to bloodguilt. Numbers 35:33 still bars treating a killer’s crime as discharged by another payment.\n\nThe first scene gives a vision of a covenant people who refuse to normalize an unexplained death. Doing right includes honest inquiry, impartial officials, public accountability, and dependence on mercy. These habits prepare the reader for the cases that follow, where power over captives, children, heirs, and condemned bodies must also be exercised under God’s eye.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָשָׁר (yashar) — right or upright",
+          "explanation": "The closing phrase measures Israel’s response by what is right in the Lord’s sight. The outcome depends on obeying the given procedure with truthful words and a plea for mercy, not on a town inventing certainty where evidence is lacking.",
+          "scriptureReferences": [
+            "Deuteronomy 6:18",
+            "Deuteronomy 21:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:10",
+      "bibleText": "When thou goest forth to war against thine enemies, and the LORD thy God hath delivered them into thine hands, and thou hast taken them captive,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:10-15",
+        "Deuteronomy 21:11-14",
+        "Exodus 22:21",
+        "Matthew 5:44"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The scene changes from an unknown death in the land to a woman taken in war. Moses assumes a military situation in which the Lord has given an enemy into Israel’s hand and captives have been taken. The language continues the war instructions of chapter 20, especially the allowance of captives from cities outside the peoples under the specific judgment on Canaan. That historical setting matters. The law governs Israel’s ancient covenant nation; it gives no permission for Christ’s followers to wage religious war or seize people today.\n\nVictory does not release the warrior from moral restraint. The very statement that God delivered the enemy into his hand places him under the Giver’s authority. What he can do to a captive is bounded by the Lord’s command, and the following verses turn toward a woman especially exposed to exploitation after defeat. The man’s military power and her vulnerability form the unequal situation the law addresses. The phrase “taken them captive” also carries a warning for Israel, since Moses later says that disobedience will send their own sons and daughters into captivity (28:41). The captor could one day stand where the captive now stands.\n\nThe passage should be read with its safeguards in view, not as a celebration of conquest or forced desire. Moses does not pause to discuss every wrong inherent in war captivity. He sets limits within that ancient world: marriage cannot be an immediate sexual claim, grief must be allowed, and a discarded wife must go free rather than be sold.\n\nThose limits reveal a demand for humane conduct even when an Israelite could easily hide abuse behind the language of victory. The Lord who gave Israel the land also required its people to consider the lives of those placed at their mercy.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁבִי (shevi) — captivity",
+          "explanation": "The term names those taken in a military defeat. In this case a captive woman has little power over what happens next, which is why the following commands limit the victorious man’s conduct and require him to recognize her humanity.",
+          "scriptureReferences": [
+            "Deuteronomy 20:14",
+            "Deuteronomy 21:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:11",
+      "bibleText": "And seest among the captives a beautiful woman, and hast a desire unto her, that thou wouldest have her to thy wife;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:24",
+        "Deuteronomy 21:13-14",
+        "Matthew 19:4-6",
+        "1 Peter 3:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The soldier sees a woman among the captives, finds her beautiful, and desires to take her as a wife. Moses names attraction without praising it. Desire in a victor’s heart is particularly dangerous when the person desired has lost freedom, family, and ordinary protection.\n\n“To thy wife” is a decisive boundary. The woman is not offered as spoil for immediate use. She must be brought into a household, given time to mourn, and eventually treated with the status of a wife. The text does not present captivity as a model for choosing a spouse; it curbs the conduct of a man within an ancient wartime institution. The final verse will forbid selling or enslaving her if his interest fades, showing that her life is never reducible to his desire.\n\nThe wording also asks Israel to consider what beauty means when a person stands in grief. Scripture’s account of marriage begins with a mutual human bond (Genesis 2:24), and Jesus directs His hearers back to that creation design (Matthew 19:4-6). Reading the wartime law alongside that design makes its restrictions easier to grasp: power must be checked, desire must wait, and another person’s dignity must carry weight even where the circumstances are deeply unequal.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָשַׁק (chashaq) — to desire or be attached",
+          "explanation": "The verb describes the man’s attraction to the captive woman. In this case desire has no power to cancel the waiting period or the duties of marriage; the surrounding commands govern what he may do with the feeling.",
+          "scriptureReferences": [
+            "Deuteronomy 7:7",
+            "Deuteronomy 21:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:12",
+      "bibleText": "Then thou shalt bring her home to thine house; and she shall shave her head, and pare her nails;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 10:18-19",
+        "Deuteronomy 21:13",
+        "Exodus 22:21",
+        "Numbers 20:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The man must bring the woman into his house, where she shaves her head and pares her nails. These required changes mark a transition from the condition of captivity to a new household setting. They may express mourning, a changed status, or both; the passage does not let us choose one meaning with certainty. The next verse supplies the clearest frame: her captive clothing is removed, and she receives a full month to grieve her parents.\n\nBringing her “home” also makes the man’s conduct visible. He cannot keep her as a secret possession at the edge of a camp. A wife has a place in the household, while the appearance of hair, nails, and clothing interrupts the immediate appeal of beauty that first caught his eye. The law slows him down and requires him to see someone undergoing painful change. She is still vulnerable, but his wish cannot move straight from battlefield to bed.\n\nIsrael had been taught to remember its own experience of helplessness in Egypt when dealing with outsiders (10:18-19). The captive woman is not an Israelite by birth, yet her humanity is not suspended by national difference. These actions do not erase her loss or prove that she consented to captivity. They belong to a regulation that limits a victor’s control and prepares for her acknowledged status as a wife. The pause reminds the household that grief, identity, and dignity matter before desire is satisfied.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְגִלְּחָה (vegillechah) — she shall shave",
+          "explanation": "The required shaving of the head appears with trimming the nails and changing captive clothes. The text does not state a single symbolic reason; the actions visibly precede the month of mourning and the marriage.",
+          "scriptureReferences": [
+            "Deuteronomy 21:13",
+            "Leviticus 14:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:13",
+      "bibleText": "And she shall put the raiment of her captivity from off her, and shall remain in thine house, and bewail her father and her mother a full month: and after that thou shalt go in unto her, and be her husband, and she shall be thy wife.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:29",
+        "Deuteronomy 34:8",
+        "Deuteronomy 5:16",
+        "Deuteronomy 21:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The woman lays aside the clothing in which she was captured and remains in the household for “a full month.” The change of clothing marks an outward break with the battlefield, but the month recognizes an inward loss that cannot be changed so quickly. She mourns father and mother, whether they have died or have become unreachable through captivity. Moses gives her grief a named place in the law, rather than allowing the victor’s wishes to set the pace.\n\nOnly “after that” may the man enter a marital union with her. The order matters. Sexual access is delayed until the period of mourning is complete, and the relationship is described with reciprocal status: he becomes her husband; she becomes his wife. “Go in unto her” is the usual biblical idiom for consummating a marriage, and postponing it means the man must spend a month living beside a grieving stranger, learning to regard her as more than the figure who caught his eye among the spoil.\n\nThe command does not remove the coercion of wartime captivity, and it should not be held up as an ideal account of marriage. Within that hard setting, however, the law refuses the treatment of a captive as disposable spoil. It requires time, a household place, and marriage duties.\n\nThirty days elsewhere mark public mourning after the deaths of Aaron and Moses (Numbers 20:29; Deuteronomy 34:8). Here a foreign woman is allowed comparable time for family sorrow. That shared measure is significant: a person outside Israel can still be owed room to honor her parents. The Lord’s command to remember one’s father and mother is not suspended when war has damaged another family. The next verse will protect her freedom if the marriage fails. Together, the provisions place limits on desire from beginning to end and call the man to reckon with the life he has disrupted.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֶרַח יָמִים (yerach yamim) — a full month",
+          "explanation": "The expression sets a definite period for mourning before the marriage is consummated. It gives the woman time to grieve her parents and delays the man’s claim in a situation shaped by unequal power.",
+          "scriptureReferences": [
+            "Numbers 20:29",
+            "Deuteronomy 34:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:14",
+      "bibleText": "And it shall be, if thou have no delight in her, then thou shalt let her go whither she will; but thou shalt not sell her at all for money, thou shalt not make merchandise of her, because thou hast humbled her.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 21:8",
+        "Deuteronomy 21:15-17",
+        "Leviticus 19:18",
+        "Matthew 19:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "If the man later has “no delight in her,” he must let the woman go where she wishes. The phrase puts the decision about her destination in her hands. His changing feelings cannot return her to the condition of a captive. He may neither sell her for money nor treat her as merchandise. In a passage that began with his sight and desire, the concluding command centers her freedom and forbids profit from her vulnerability.\n\nThe reason is blunt: “because thou hast humbled her.” The law does not conceal the harm that can accompany the man’s power over a woman taken in war. Even after he has given her the status of wife, he cannot later turn her history into a commercial asset. The regulation addresses a concrete injustice that would have been easy to commit in the ancient world. It does not call the original capture good or declare every unequal marriage just. It holds the stronger party answerable for how he treats a person whom war has left exposed.\n\nThis release also anticipates the next case. A husband’s affection changes, yet the rights of those affected by that change remain. The woman here must not be sold; the firstborn of an unfavored wife must not be deprived of inheritance. In both situations the Lord places a boundary around preference. Marriage is not a grant of unlimited power over another human being. Christ’s instruction to love one’s neighbor reaches even those whom society is tempted to regard as outsiders or property, and it directs His people to protect rather than exploit the vulnerable.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְשִׁלַּחְתָּהּ (veshillachtah) — you shall send her away",
+          "explanation": "The verb requires release when the man ends the relationship; the accompanying words give her freedom to go where she chooses. The prohibitions against sale and forced servitude define the release as real rather than nominal.",
+          "scriptureReferences": [
+            "Deuteronomy 24:1",
+            "Deuteronomy 21:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:15",
+      "bibleText": "If a man have two wives, one beloved, and another hated, and they have born him children, both the beloved and the hated; and if the firstborn son be hers that was hated:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:30-31",
+        "Genesis 2:24",
+        "Deuteronomy 21:16-17",
+        "Malachi 2:14-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A household with two wives, one “beloved” and the other “hated,” creates the next danger. In this setting “hated” can describe being less loved or unfavored; it need not mean violent hostility. The story of Jacob, Rachel, and Leah shows how painful such unequal affection can become (Genesis 29:30-31). Moses addresses the moment when both women have borne sons and the firstborn belongs to the less favored wife.\n\nThe law regulates an existing polygamous household without presenting it as the creation ideal. From the beginning, marriage is described as a man and woman joined as one flesh (Genesis 2:24). Here the urgent question is what happens to a child whose father loves his mother less. His inheritance must be protected by a rule that the father cannot bend to satisfy affection for the other wife. A man’s delight may shift, but the rights of a woman and her children cannot be made to rise and fall with it. The firstborn’s claim is established by his place among the sons, even when his mother lacks influence. God’s law thus reaches beyond public courts into the family, guarding those whose ordinary advocate may be weak.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׂנוּאָה (senuah) — unfavored",
+          "explanation": "The passive description contrasts with the beloved wife and marks unequal affection within a household. In this legal case the distinction matters because a father might let preference for one wife govern the inheritance of her son.",
+          "scriptureReferences": [
+            "Genesis 29:31",
+            "Deuteronomy 21:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:16",
+      "bibleText": "Then it shall be, when he maketh his sons to inherit that which he hath, that he may not make the son of the beloved firstborn before the son of the hated, which is indeed the firstborn:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:13-20",
+        "Deuteronomy 21:17",
+        "Proverbs 11:1",
+        "James 2:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The decisive test comes “when he maketh his sons to inherit.” A father who distributes his property cannot make the favored wife’s son firstborn ahead of the son who actually holds that place. The prohibition targets an act of preference that would have economic and relational consequences long after the father died. What might appear to him as a personal choice would deprive one son of an established right.\n\nThe verse does not say that the father must feel equal affection toward both wives. It says his feelings must not rewrite the order of inheritance. The firstborn of the unfavored wife is identified twice, leaving little room for a convenient fiction. An ancient household head held considerable authority, yet even at the distribution of his own estate he remained subject to the Lord’s judgment.\n\nBiblical narratives include exceptional changes in birthright, such as Jacob’s blessing of Ephraim over Manasseh (Genesis 48:13-20). This law addresses a different motive: displacing a true firstborn merely because his mother is less loved. It sets a norm of fairness against arbitrary favoritism, while the next verse states the portion due. Authority over family resources should be exercised with attention to the vulnerable, especially where personal attachment might hide injustice. God sees the son whose claim can be easily overlooked because the person closest to him holds less favor in the household.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְהַנְחִיל (lehanchil) — to cause to inherit",
+          "explanation": "The verb concerns the father’s distribution of property to his sons. His power to arrange an estate is real, but the law forbids using it to transfer firstborn status from the elder son solely to favor another wife.",
+          "scriptureReferences": [
+            "Deuteronomy 21:17",
+            "Numbers 27:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:17",
+      "bibleText": "But he shall acknowledge the son of the hated for the firstborn, by giving him a double portion of all that he hath: for he is the beginning of his strength; the right of the firstborn is his.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:22",
+        "Genesis 49:3",
+        "2 Kings 2:9",
+        "Deuteronomy 21:15-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The father must “acknowledge” the firstborn by granting him a double portion. Acknowledgment is more than a courteous word: it takes material shape in the division of the estate. If there are several sons, the property is counted in shares, with two shares assigned to the firstborn and one to each other son. The rule ties public recognition to provision for the family after the father’s death.\n\n“The beginning of his strength” describes the son’s position as the father’s first issue, not the son’s superior moral worth. The right belongs to him despite the father’s preference for the other wife. Firstborn responsibility also carried a leading role in the household, where dependents might need continuing care. The double portion therefore has a family purpose, though Moses grounds the command here in the son’s established right. An unfavored mother may gain protection from the son’s secure place, but her own worth is not measured by whether she produced the firstborn.\n\nThe Hebrew for “double portion” is literally “a mouth of two,” meaning two shares. Elisha uses the same expression when he asks Elijah for a double portion of his spirit as the older prophet is about to be taken (2 Kings 2:9). The request was for recognition as the heir who would carry the prophetic household forward, rather than for twice his master’s power.\n\nScripture records one firstborn who did lose his place, and the reason is instructive. Reuben forfeited the birthright because he defiled his father’s bed, and the privilege passed to the sons of Joseph (Genesis 49:3-4; 1 Chronicles 5:1-2). Grave sin, openly known, could cost a son his standing; a father’s shifting affection could not.\n\nScripture can use “firstborn” for rank and privilege beyond literal birth order, as when Israel is called God’s firstborn (Exodus 4:22). That broader use should not erase the concrete legal force of this command. Moses is concerned with a real estate division and a real son whose claim could be taken away. The law teaches that lawful duties are not dissolved by changing affection. In a home where love has been uneven, righteousness requires the powerful to honor a right held by someone with less favor.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּי שְׁנַיִם (pi shenayim) — a double portion",
+          "explanation": "The expression means two shares in the division of an inheritance. It does not mean that the firstborn receives twice the whole estate; his share is twice that of each other son.",
+          "scriptureReferences": [
+            "2 Kings 2:9",
+            "Deuteronomy 21:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:18",
+      "bibleText": "If a man have a stubborn and rebellious son, which will not obey the voice of his father, or the voice of his mother, and that, when they have chastened him, will not hearken unto them:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 5:16",
+        "Proverbs 23:20-22",
+        "Deuteronomy 21:19-20",
+        "Mark 7:9-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses next describes a son who is “stubborn and rebellious.” The case is framed as a settled pattern, not an isolated refusal or an ordinary quarrel between parent and child. The Hebrew pair sorer umoreh joins a sullen, turned-aside heart with open defiance, describing a fixed stance toward authority. He disregards both father and mother, and their attempts to correct him have failed. The words “when they have chastened him” show that the family has already tried discipline before taking the matter outside the home.\n\nThe commandment to honor father and mother stands behind this law (5:16). In Israel’s covenant society, persistent contempt for parental instruction threatened more than household peace; it rejected the first place where a child learned to heed God’s word. Yet the parents’ authority has limits. They cannot execute a son because they are angry, embarrassed, or disappointed. The following verses require both parents to bring the case to the elders at the city gate. The law treats such a grave allegation as a matter for communal judgment.\n\nThe description later adds profligate eating and drunkenness (verse 20), suggesting a young man whose conduct consumes resources and resists all correction, rather than a small child testing boundaries.\n\nThe severity of the ancient penalty must be faced honestly, with its particular theocratic setting in view. It does not authorize families or churches today to harm disobedient children. The continuing moral call is to take destructive rebellion seriously, to seek wise correction, and to respect the boundary between parental discipline and public judgment. Jesus upheld the duty to honor parents while exposing traditions that evade care for them (Mark 7:9-13).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סוֹרֵר וּמוֹרֶה (sorer umoreh) — stubborn and rebellious",
+          "explanation": "The paired descriptions portray persistent resistance to parental authority. The law adds that father and mother have corrected the son and he still refuses to listen, making the case more serious than a single act of disobedience.",
+          "scriptureReferences": [
+            "Deuteronomy 21:20",
+            "Psalm 78:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:19",
+      "bibleText": "Then shall his father and his mother lay hold on him, and bring him out unto the elders of his city, and unto the gate of his place;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 22:15",
+        "Ruth 4:1-2",
+        "Deuteronomy 16:18",
+        "Proverbs 31:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Both father and mother must bring the son before the elders at the gate. The mother’s participation is explicit. Her voice counts in the accusation, just as her voice counts in the obedience the son has refused. The case passes to the recognized authorities of the city, in a place where legal business was conducted openly. The gate gives this family crisis a public setting. Elders heard disputes there, and witnesses could be examined in the presence of the community (Deuteronomy 22:15; Ruth 4:1-2). The text’s stated requirements are significant: two parents present the son, and elders rather than either parent hold the authority to judge the complaint. The separation between accusation and punishment restrains private vengeance.\n\nFather and mother have disciplined the young man, yet they cannot make him listen. This ancient law belongs to Israel’s civil order and cannot be carried over as a mandate for violence. Its concern for accountable authority still warns against treating children as a parent’s property or treating serious misconduct as someone else’s problem.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁעַר (shaʿar) — gate",
+          "explanation": "The town gate was a place where elders met and public matters were heard. Bringing the son there transfers the crisis from parental control alone to the community’s recognized judgment.",
+          "scriptureReferences": [
+            "Deuteronomy 22:15",
+            "Ruth 4:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:20",
+      "bibleText": "And they shall say unto the elders of his city, This our son is stubborn and rebellious, he will not obey our voice; he is a glutton, and a drunkard.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Proverbs 23:20-22",
+        "Deuteronomy 21:18-19",
+        "Galatians 6:1",
+        "Ephesians 6:1-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The parents’ accusation repeats the son’s stubborn refusal and then names a further pattern: “he is a glutton, and a drunkard.” The words describe uncontrolled consumption and wastefulness in a person who repeatedly rejects correction. Proverbs 23:20-22 joins excessive eating and drinking with a warning to heed one’s parents, illuminating the social damage such conduct can cause.\n\nThe father and mother say “this our son.” They do not disown him to escape responsibility or conceal the bond that makes the accusation painful. Their joint statement presents the case to the elders for a decision. The text gives no basis for punishing a young person for illness, poverty, a single act of foolishness, or a parent’s personal dislike.\n\nThis difficult law holds the household accountable to truth. The cited pattern must be real, known, and grave within the covenant community. The later command to put evil away belongs to Israel’s specific civil order, where family rebellion is judged as a threat to the shared life of the nation. Christ’s people are called to patient correction and restoration where possible (Galatians 6:1), while communities must still protect those endangered by persistent destructive conduct. The passage presses leaders and parents alike to distinguish a person’s dignity from the harm of actions that cannot be ignored.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זוֹלֵל וְסֹבֵא (zolel vesove) — profligate and drunkard",
+          "explanation": "The paired terms describe wasteful excess in eating and drinking. In this legal speech they add concrete conduct to the earlier charge of persistent rebellion; they do not name ordinary appetite or a single youthful mistake.",
+          "scriptureReferences": [
+            "Proverbs 23:20-21",
+            "Deuteronomy 21:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:21",
+      "bibleText": "And all the men of his city shall stone him with stones, that he die: so shalt thou put evil away from among you; and all Israel shall hear, and fear.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 17:13",
+        "Deuteronomy 19:15-20",
+        "Matthew 28:19-20",
+        "Galatians 6:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sentence is stark: the men of the city are to stone the son, removing the evil from Israel so that others hear and fear. The act belongs to the public order of the covenant nation, not to a parent’s independent power. The parents bring the accusation, while the city bears responsibility for the verdict and its execution. The law’s severity expresses how seriously Israel was to treat a settled rejection of the moral instruction at the heart of its common life.\n\n“All Israel shall hear, and fear” is a familiar judicial conclusion in Deuteronomy (17:13; 19:20). It speaks of deterrence through public knowledge of judgment. Yet a solemn penalty does not become a license for cruelty. Other laws require careful testimony and condemn false accusation (19:15-21). This passage should be read within that wider demand for justice. It gives no warrant to attack a child, to punish disagreement with parents, or to treat troubled families as beyond compassion.\n\nThe church is not the civil nation of Israel. Jesus sends His followers to make disciples and teach His commands, not to impose ancient covenant penalties by force (Matthew 28:19-20). His encounter with sinners holds judgment and mercy together, calling for repentance and offering restoration.\n\nJesus told of a younger son who wasted his share “with riotous living,” a figure close to the wastrel of verse 20 (Luke 15:13). In the parable the father watches the road and runs to embrace him when he comes home. The story leaves the folly of rebellion fully exposed while showing the welcome that repentance finds with God. The enduring warning here is that habitual contempt for instruction can destroy a life and injure a community. Parents may labor faithfully and still face a child’s persistent refusal; they need truthful support, prayer, and wise help rather than private retaliation. The Lord’s concern for holiness must be expressed today through means appropriate to the gospel and the civil order in which His people live.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּבִעַרְתָּ (uviarta) — you shall put away",
+          "explanation": "The formula calls Israel to remove grave evil from the covenant community. Here it belongs to an ancient public judgment, not to private punishment by parents or to a mandate for Christian violence.",
+          "scriptureReferences": [
+            "Deuteronomy 13:5",
+            "Deuteronomy 19:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:22",
+      "bibleText": "And if a man have committed a sin worthy of death, and he be to be put to death, and thou hang him on a tree:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:29",
+        "Acts 5:30",
+        "1 Peter 2:24",
+        "Galatians 3:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The last case begins after a capital judgment: a man has committed an offense deserving death, has been put to death, and his body is hung on a tree. The sequence matters. The law describes exposure of a corpse after execution, not a general method of killing by hanging. Public display could warn others, yet even a condemned person’s body remains subject to the Lord’s limits in the next verse.\n\nThree steps stand behind the wording. A court first finds the man guilty of “a sin worthy of death,” the sentence is carried out, and only then is the corpse hung up where passers-by can see it. Each step rests on the one before, so display without a lawful verdict has no place here. Joshua’s treatment of the five Amorite kings follows this order: they were slain, left hanging on trees until evening, and then taken down at sunset (Joshua 10:26-27).\n\nThe connection with the rebellious son is immediate, but the wording broadens to anyone executed for a capital crime. Israel’s justice could not end in an unlimited spectacle. The same law that guarded innocent life at the beginning of the chapter will also regulate the treatment of the guilty dead. A society may rightly judge wrongdoing within its lawful authority and still be tempted to prolong shame for its own satisfaction. Moses restrains that temptation by requiring burial on the day of exposure.\n\nOther peoples of that age often left executed enemies on display for days as a warning, and Genesis tells of birds eating the flesh of Pharaoh’s baker after he was hanged (Genesis 40:19). Deuteronomy later lists an unburied corpse, food for birds and beasts, among the covenant curses (28:26). Israel’s law refuses to make that fate an ordinary instrument of public order.\n\nLater, the apostles use the language of hanging on a tree for Jesus’ crucifixion (Acts 5:30; 1 Peter 2:24). The Roman cross was an execution, differing from the postmortem display assumed here. Yet the public shame of the tree creates a real link that Paul develops in Galatians 3:13. Christ was innocent, unlike the offender imagined in this law, and bore the curse due to sinners. The connection should sharpen rather than erase the original point: Israel was commanded to acknowledge guilt through judgment while refusing endless public dishonor of the body.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תָּלָה (talah) — to hang or display",
+          "explanation": "In this case the man is first put to death and then hung on a tree, so the verb describes display of the body. New Testament writers use tree language for Jesus’ crucifixion to express the shame and curse associated with His death.",
+          "scriptureReferences": [
+            "Joshua 8:29",
+            "Acts 5:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 21:23",
+      "bibleText": "His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged is accursed of God;) that thy land be not defiled, which the LORD thy God giveth thee for an inheritance.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 8:29",
+        "Galatians 3:13-14",
+        "John 19:31",
+        "John 19:38-42"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The displayed body must be buried the same day. It may not remain on the tree overnight, because one hanged there is “accursed of God,” and prolonged exposure would defile the land the Lord gives Israel. Judgment has a limit even after death. The command prevents the community from turning a sentence into a continuing public spectacle, while preserving the holiness of the inheritance entrusted to it. Joshua’s removal of the king of Ai at evening shows the rule in practice (Joshua 8:29).\n\nThe Hebrew phrase, qilelat Elohim, can be read two ways. It may mean that the hanged man lies under God’s curse, or that leaving him exposed is an affront to God. The first sense fits the order of verse 22: he hangs because a lawful sentence has already marked him as guilty, and the tree publishes that verdict to every passer-by. The KJV takes the words in that sense, and Paul’s use of them follows the same reading.\n\nThe chapter opened with a slain body lying in a field; it closes with a body that must not be left exposed. In both scenes, the treatment of the dead matters to the Lord. The first cannot be ignored because the killer is unknown. The second cannot be abandoned because guilt has been established. Human worth does not grant immunity from justice, and a legal sentence does not erase the duty of burial.\n\nThose who watched the crucifixion drew the conclusion this verse seemed to invite. Mockers at the cross taunted that God should deliver Him now if He wanted Him (Matthew 27:43), and Isaiah had foreseen that the Servant would be esteemed “stricken, smitten of God” (Isaiah 53:4-5). The prophet adds what the onlookers could not see: He was wounded for the transgressions of others.\n\nPaul quotes this verse to explain the cross: “Christ hath redeemed us from the curse of the law, being made a curse for us” (Galatians 3:13). Jesus committed no crime; He entered the place of shame and judgment on behalf of sinners. His body was taken down and buried before the next day (John 19:31, 38-42). The gospel does not say that the law’s curse was imaginary or that human sin is trivial. It declares that the innocent Son bore what sinners could not remove, opening the way for the blessing promised to Abraham. The buried body therefore becomes, in Christ’s case, the threshold of resurrection hope, while Moses’ original command still calls Israel to honor the land through prompt burial.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קִלְלַת אֱלֹהִים (qilelat Elohim) — the curse of God",
+          "explanation": "The phrase marks the terrible shame associated with a person displayed after a capital sentence. Paul cites the law to explain how the sinless Christ bore the curse due to sinners when He died on the cross.",
+          "scriptureReferences": [
+            "Galatians 3:13",
+            "Deuteronomy 21:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 4:10",
+    "Numbers 35:33-34",
+    "Deuteronomy 16:18-20",
+    "Deuteronomy 20:10-15",
+    "Deuteronomy 5:16",
+    "Joshua 8:29",
+    "Galatians 3:13-14"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Deuteronomy 21:1-9",
+      "relatedText": "Numbers 35:33-34",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 21:15-17",
+      "relatedText": "Genesis 29:30-31",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 21:22-23",
+      "relatedText": "Galatians 3:13-14",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What should a community do when a grave wrong is certain but its author is unknown?",
+    "mainPoint": "The Lord calls His people to honor life and restrain power in public and private decisions; His mercy answers confessed limits, and Christ bears the curse sinners cannot remove.",
+    "keyVerses": [
+      "Deuteronomy 21:8",
+      "Deuteronomy 21:14",
+      "Deuteronomy 21:17",
+      "Deuteronomy 21:23"
+    ],
+    "importantTerms": [
+      "innocent blood",
+      "elders",
+      "redeemed",
+      "captive",
+      "firstborn",
+      "curse"
+    ],
+    "discussionQuestions": [
+      "Why must the nearest town respond to a killing even though no murderer can be identified?",
+      "How do the captive woman’s mourning and freedom limit the warrior’s power?",
+      "What makes the firstborn law a protection against favoritism?",
+      "Why must the parents bring their accusation to the elders instead of acting alone?",
+      "How does Paul’s use of the hanging law illuminate the cross without erasing its original setting?"
+    ],
+    "commonMisunderstandings": [
+      "The heifer rite does not acquit the unknown killer; it addresses the community’s burden when the crime cannot be solved.",
+      "The captive-woman law restrains conduct in an ancient war setting; it does not authorize coercive marriage or religious violence today.",
+      "The rebellious-son penalty belongs to Israel’s civil covenant and gives parents or churches no authority to harm children.",
+      "The law describes display after an execution, while Paul applies its language of curse to Jesus’ Roman crucifixion."
+    ],
+    "emphasis": "Trace each case through the duties of those with power, and distinguish its ancient civil procedure from the lasting call to truthful justice, protection of the vulnerable, and dependence on God’s mercy.",
+    "closingAppeal": "Bring hidden wrongs into the light, guard those whose rights are easily ignored, and trust the Redeemer who bore the curse for sinners."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God values human life, demands just treatment of the vulnerable, and redeems sinners through Christ, who bore the curse of the law on the cross.",
+    "keyBibleTexts": [
+      "Deuteronomy 21:8",
+      "Deuteronomy 21:23",
+      "Galatians 3:13-14",
+      "1 Peter 2:24"
+    ],
+    "flow": [
+      "An unresolved death still matters before the God who gave Israel its land and redeemed its people.",
+      "God’s law checks the powerful, protecting a captive woman and an unfavored son from arbitrary treatment.",
+      "Even after judgment, the body of an executed offender must be buried, showing that shame has limits.",
+      "Jesus, though innocent, bore the curse associated with the tree so sinners could receive Abraham’s promised blessing.",
+      "Receive His mercy by faith, and let gratitude take shape in truthful, protective obedience."
+    ],
+    "simpleIllustrations": [
+      "A town that leaves an unidentified victim unacknowledged has failed that person even if no court can name the killer.",
+      "An inheritance document can expose whether a parent let personal affection overrule a child’s established right.",
+      "Taking down a public notice after its lawful purpose is over illustrates why judgment must not become endless humiliation."
+    ],
+    "appealQuestion": "Will you entrust your guilt to Christ, who bore the curse for you, and allow His mercy to shape how you treat the vulnerable?",
+    "cautions": [
+      "Do not turn the ancient civil penalties or wartime rules into instructions for violence or coercion today.",
+      "Do not claim that a communal rite excuses a murderer whose guilt is later established.",
+      "Keep the first meaning of the burial law in view when explaining Paul’s use of it for the cross."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I take harm seriously even when I cannot identify or remedy every cause?",
+    "Where might my preferences allow me to overlook another person’s established rights?",
+    "Am I giving vulnerable people space to grieve and freedom from exploitation?",
+    "Do I seek accountable help when a family problem has grown beyond private correction?",
+    "Am I trusting Christ to bear my guilt and learning from Him to practice mercy with justice?"
+  ],
+  "sources": []
+}

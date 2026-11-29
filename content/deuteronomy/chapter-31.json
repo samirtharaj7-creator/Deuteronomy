@@ -1,0 +1,1724 @@
+{
+  "chapterNumber": 31,
+  "title": "A Successor, a Book, a Song",
+  "summary": "Facing death, Moses commissions Joshua, writes the law for public reading and safekeeping beside the ark, and teaches a song to witness against Israel’s coming apostasy.",
+  "historicalContext": "Moses is one hundred and twenty years old, camped with Israel in the plains of Moab across the Jordan from Jericho, after the victories over Sihon and Og. The Lord has already told him that he will die outside the land because of his failure at Meribah (Numbers 20:12), and Joshua has been designated to succeed him (Numbers 27:18-23). The covenant renewal of chapters 29-30 is complete. In the ancient Near East, treaty documents were written out, stored in a sanctuary, and read aloud at set times so that later generations would remember their obligations; witnesses were named to confirm the oath. Israel’s practice follows that outward pattern, yet the stored text is the instruction of the Lord who redeemed them, and the witnesses are a song, a book and the created order. The Levites who carried the ark, and the elders who led the tribes, receive responsibility for the written law as Israel prepares to cross into Canaan without the prophet who brought them out of Egypt.",
+  "literaryContext": "Chapter 31 opens the closing section of Deuteronomy (chapters 31-34), where the sermons give way to narrative and the book turns to Moses’ final acts: the commissioning of Joshua, the writing of the law, the Song of Moses (chapter 32), the tribal blessings (chapter 33) and his death (chapter 34). Three threads are woven together and alternate: Joshua’s installation (vv. 1-8, 14-15, 23), the written law (vv. 9-13, 24-27) and the song (vv. 16-22, 28-30). The interweaving shows that leader, book and song all answer one question: how will Israel stay faithful after Moses dies? The chapter echoes 1:38 and 3:23-28, rounding off the story begun at the start of the book, and its predictions of apostasy prepare for the song’s lawsuit against Israel. The charge “be strong and of a good courage” links forward to Joshua 1, where the same words open the next stage of Israel’s history.",
+  "themes": [
+    "The Lord goes before his people when leaders pass",
+    "Courage grounded in God’s presence",
+    "Scripture written, kept and read to all",
+    "The Ten Commandments within the ark, the book beside it",
+    "Song and law as witnesses to the covenant",
+    "God’s foreknowledge of failure and persevering grace"
+  ],
+  "outline": [
+    {
+      "range": "31:1-8",
+      "title": "The Lord Goes Over Before You",
+      "summary": "Moses announces that he will not cross the Jordan, assures Israel of the Lord’s leading, and charges Joshua publicly to be strong."
+    },
+    {
+      "range": "31:9-13",
+      "title": "The Law Written and Read",
+      "summary": "Moses writes the law, entrusts it to priests and elders, and orders it read to all Israel every seventh year at Tabernacles."
+    },
+    {
+      "range": "31:14-18",
+      "title": "Glory at the Tent and a Grim Forecast",
+      "summary": "The Lord appears in the cloud, tells Moses he will die, and foretells Israel’s idolatry and the hiding of his face."
+    },
+    {
+      "range": "31:19-23",
+      "title": "A Song for Witness and a Charge for Joshua",
+      "summary": "God gives a song to testify against coming apostasy, Moses writes and teaches it, and the Lord commissions Joshua."
+    },
+    {
+      "range": "31:24-30",
+      "title": "The Book Beside the Ark",
+      "summary": "The finished book is placed beside the ark as a witness, the elders are assembled, and Moses recites the song."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Deuteronomy 31:1",
+      "bibleText": "And Moses went and spake these words unto all Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:1",
+        "Deuteronomy 32:45",
+        "Deuteronomy 29:2",
+        "Joshua 23:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "With a single line of narrative the book changes gear. Since 29:2 Moses has been pleading, warning and setting life and death before Israel; now the narrator steps back into view and reports that Moses “went and spake these words unto all Israel.” The sermons are over, and the last chapters turn to the practical arrangements of a dying leader: a successor, a written law, a song, a blessing and a grave.\n\nThe verb “went” has puzzled readers, since Moses has not been said to go anywhere. Jewish tradition pictured him walking from tribe to tribe to break the news of his death in person. A Hebrew manuscript from Qumran and the Greek translation read a near-identical verb meaning “finished,” which would make the verse a closing formula like 32:45. Either way the point stands: the man who brought the people out of Egypt now addresses “all Israel” for the last time, and everything he says in this chapter is shaped by the knowledge that he will not cross the river with them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּלֶךְ (wayyelek) — and he went",
+          "explanation": "The ordinary verb “to go” can mark the start of a new action rather than a journey, much as English says someone “went and did” something. Read that way, it signals that Moses moved on to fresh business after the covenant appeal of chapters 29-30. The similar verb “finished” (wayekal) appears at the close of Moses’ words in 32:45, and some ancient witnesses read it here as well.",
+          "scriptureReferences": [
+            "Deuteronomy 32:45",
+            "Genesis 35:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:2",
+      "bibleText": "And he said unto them, I am an hundred and twenty years old this day; I can no more go out and come in: also the LORD hath said unto me, Thou shalt not go over this Jordan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 34:7",
+        "Numbers 27:17",
+        "Numbers 20:12",
+        "Deuteronomy 3:23-27",
+        "Acts 7:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I am an hundred and twenty years old this day.” Moses dates his age to the day, as a man who knows the hour is close. His life falls into three spans of forty years: in Pharaoh’s court (Acts 7:23), in exile tending Jethro’s flocks (Acts 7:30; Exodus 7:7), and leading Israel through the wilderness (Deuteronomy 1:3). One hundred and twenty years also echoes the limit set on human life before the Flood (Genesis 6:3). His life has reached its full measure.\n\n“I can no more go out and come in” is a Hebrew idiom for leading people in daily life and in war (Numbers 27:17; 1 Samuel 18:16). It does not describe physical collapse; 34:7 says his eye was not dim nor his natural force abated. Moses means that his term of leadership is finished. God has decided it, and Moses accepts that the work is no longer his.\n\nHe then names the hardest fact plainly: “the LORD hath said unto me, Thou shalt not go over this Jordan.” Moses had pleaded for this very thing (3:23-26), and the refusal stood because of his failure at Meribah, where he struck the rock and did not honour God before the people (Numbers 20:12). He gives no excuse and no complaint here. The leader who had so often interceded for Israel accepts the word spoken against himself.\n\nHis honesty serves the people. By telling them openly that he will not lead them across, he clears the way for them to look past him to the Lord who will go over before them (v. 3). A leader who knows the limits of his own calling and steps aside at God’s word gives his people a parting gift: he turns their trust away from himself.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לָצֵאת וְלָבוֹא (latset welavo) — to go out and to come in",
+          "explanation": "The paired verbs describe the whole round of active life, and especially the public role of a leader who goes out before the people to battle and brings them home again. Moses had prayed that Israel would have a shepherd who would “go out” and “come in” before them, and the Lord appointed Joshua (Numbers 27:17-18). David’s popularity rested on the same activity (1 Samuel 18:16). Solomon used the phrase to confess his inexperience (1 Kings 3:7).",
+          "scriptureReferences": [
+            "Numbers 27:17",
+            "1 Samuel 18:16",
+            "1 Kings 3:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:3",
+      "bibleText": "The LORD thy God, he will go over before thee, and he will destroy these nations from before thee, and thou shalt possess them: and Joshua, he shall go over before thee, as the LORD hath said.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 9:3",
+        "Deuteronomy 3:28",
+        "Exodus 13:21",
+        "Hebrews 4:8",
+        "Hebrews 6:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answers the people’s unspoken fear before he says a word about his successor. “The LORD thy God, he will go over before thee.” The Hebrew sets the subject first and repeats it with a pronoun: the Lord, he himself, is the one who crosses ahead. Israel’s security never rested finally on Moses. It rested on the God who had gone before them in the pillar of cloud and fire (Exodus 13:21) and who would go before them into Canaan as a consuming fire (Deuteronomy 9:3).\n\nThe promise has two sides. God “will destroy these nations from before thee,” and Israel “shalt possess them.” Divine action does not cancel human obedience; the people must still march, fight and settle. Then comes the human leader, and the verse uses the same emphatic pattern for him: “Joshua, he shall go over before thee.” The parallel wording shows Joshua as the Lord’s agent, carrying out at ground level what the Lord accomplishes. “As the LORD hath said” points back to 1:38 and 3:28, where the choice of Joshua had already been announced.\n\nThe name Joshua means “the LORD saves,” and its Greek form is Jesus. The writer to the Hebrews notes that Joshua led Israel into the land without bringing them into God’s final rest (Hebrews 4:8). The greater Joshua goes before his people as their forerunner (Hebrews 6:20), and his going ahead is the ground of their confidence.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֹבֵר לְפָנֶיךָ (ʿover lefaneka) — goeth over before thee",
+          "explanation": "The verb ʿavar, “to cross over,” runs through Deuteronomy as the word for crossing the Jordan into the land. Here it is used twice, first of the Lord and then of Joshua, linking the two. The same participle appears in 9:3, where the Lord passes over ahead of Israel as a devouring fire. In Joshua 3:11 the ark “passeth over before you” into the river, the visible sign of this promise.",
+          "scriptureReferences": [
+            "Deuteronomy 9:3",
+            "Joshua 3:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:4",
+      "bibleText": "And the LORD shall do unto them as he did to Sihon and to Og, kings of the Amorites, and unto the land of them, whom he destroyed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:33",
+        "Deuteronomy 3:3",
+        "Numbers 21:34",
+        "Joshua 2:10",
+        "Psalm 136:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The promise of verse 3 rests on something Israel has just seen. Sihon of Heshbon and Og of Bashan, “kings of the Amorites,” had stood in the way east of the Jordan, and both had fallen (2:31-3:11). Their lands were already being parcelled out to Reuben, Gad and half of Manasseh (3:12-17). The new generation did not need to rely on their parents’ memories of the Red Sea; they had their own recent evidence.\n\nMoses reasons from the known to the unknown. The same Lord who “did to Sihon and to Og” will act again across the river. Scripture repeatedly uses these two victories as a touchstone of God’s power (Numbers 21:34; Psalm 136:19-20), and Rahab in Jericho had heard of them and was afraid (Joshua 2:10). Remembering what God has already done is the means by which faith faces what is still ahead, and Moses asks Israel to let the past shape their courage.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִשְׁמִיד (hishmid) — destroyed",
+          "explanation": "The causative verb means to wipe out or exterminate, and it is used here of what the Lord did to the Amorite kings and their land. Deuteronomy uses the same verb for the judgment Israel itself would suffer if it turned to idolatry (4:26; 28:63). The word therefore carries a warning: the power that cleared the land could also be turned against a faithless people.",
+          "scriptureReferences": [
+            "Deuteronomy 4:26",
+            "Deuteronomy 28:63"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:5",
+      "bibleText": "And the LORD shall give them up before your face, that ye may do unto them according unto all the commandments which I have commanded you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:2",
+        "Deuteronomy 20:17-18",
+        "Genesis 15:16",
+        "2 Corinthians 10:4",
+        "Matthew 26:52"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The LORD shall give them up before your face.” Victory is the Lord’s gift; Israel will only receive what he hands over. The people are then to act “according unto all the commandments which I have commanded you.” Those commands, given in 7:1-5 and 20:16-18, required the removal of the Canaanite peoples and the destruction of their altars, pillars and carved images, so that Israel would not be drawn into their worship.\n\nThese instructions belong to a particular, limited setting. The Lord, as Judge of all the earth, had waited centuries while the iniquity of the Amorites filled up (Genesis 15:16), and the judgment fell on cultures marked by idolatry and practices such as child sacrifice (Deuteronomy 12:31). Israel acted as the instrument of that judgment under God’s direct theocratic rule, in one land and at one moment of history. The same law that sent Israel against these nations warned that Israel would be thrust out in the same way if it copied them (8:19-20).\n\nNothing here licenses violence by believers today. The commands were tied to the conquest of Canaan and were never a general rule for dealing with unbelievers. When the kingdom of God came in Christ, its servants were told to put away the sword (Matthew 26:52) and to wage a warfare that is not carnal, pulling down strongholds of thought rather than cities (2 Corinthians 10:3-5).\n\nWhat carries forward is the principle of whole-hearted obedience. Israel was to follow “all the commandments,” not a selection, and the call to complete loyalty to God’s word applies to his people in every age.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּנְתָנָם … לִפְנֵיכֶם (unetanam … lifnekem) — shall give them up before your face",
+          "explanation": "The verb “to give” makes the outcome a grant from the Lord rather than a conquest won by Israel’s strength. The same idiom of God “delivering” enemies “before” Israel appears in 7:2 and 7:23, and Joshua uses it at Jericho: “the LORD hath given you the city” (Joshua 6:16). Israel’s part is to take what has already been handed over.",
+          "scriptureReferences": [
+            "Deuteronomy 7:23",
+            "Joshua 6:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:6",
+      "bibleText": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:5",
+        "1 Chronicles 28:20",
+        "Hebrews 13:5-6",
+        "Deuteronomy 1:29-30",
+        "Matthew 28:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses turns his promise into a charge for the whole nation: “Be strong and of a good courage, fear not, nor be afraid of them.” Two positive commands and two negative ones press the point home. The generation that died in the wilderness had been told the same thing (1:21, 29) and had melted with fear at the spies’ report (1:28). Their children now stand where their parents stood, with the same choice between trust and terror.\n\nThe courage Moses asks for is not native bravery. Its ground is stated at once: “for the LORD thy God, he it is that doth go with thee.” Earlier the Lord was said to go before Israel (v. 3); now he goes with them. The God who leads the march also walks in the ranks. Strength is commanded because presence is promised.\n\nThe final pair of promises became one of the most treasured sayings in Scripture: “he will not fail thee, nor forsake thee.” The first verb pictures hands going slack, a grip relaxing; the Lord will not let go of his people. The second means to abandon or leave behind. Moses repeats the words to Joshua in verse 8, the Lord repeats them to Joshua after Moses dies (Joshua 1:5), and David passes them on to Solomon (1 Chronicles 28:20).\n\nHebrews 13:5 takes up the same promise and applies it to Christians tempted by the love of money: “I will never leave thee, nor forsake thee.” The writer treats a word first spoken on the plains of Moab as addressed directly to the church. Believers who face loss, change or the departure of trusted leaders hold the same pledge Israel held at the Jordan, and in Christ, who is with his people “alway, even unto the end of the world” (Matthew 28:20), it has found its fullest pledge.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חִזְקוּ וְאִמְצוּ (chizqu weʾimtsu) — be strong and of a good courage",
+          "explanation": "The two imperatives are near synonyms: chazaq means to be firm or strong, and ʾamats to be alert, stout or resolute. Together they form a standard charge for people facing a daunting task, repeated to Joshua (31:7, 23; Joshua 1:6-9), by Joshua to Israel (Joshua 10:25), and by David to Solomon as he began the temple (1 Chronicles 22:13). Here the plural form addresses the whole nation.",
+          "scriptureReferences": [
+            "Joshua 1:9",
+            "Joshua 10:25",
+            "1 Chronicles 22:13"
+          ]
+        },
+        {
+          "term": "לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָּ (lo yarpeka welo yaʿazveka) — he will not fail thee, nor forsake thee",
+          "explanation": "The first verb, rapah, means to let drop or loosen one’s hold, used of weak hands (Isaiah 35:3); God will not relax his grip on Israel. The second, ʿazav, means to leave or abandon. The Greek translation renders the pair with a strong double negative, which Hebrews 13:5 adapts into the emphatic promise “I will never leave thee, nor forsake thee.”",
+          "scriptureReferences": [
+            "Isaiah 35:3",
+            "Hebrews 13:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:7",
+      "bibleText": "And Moses called unto Joshua, and said unto him in the sight of all Israel, Be strong and of a good courage: for thou must go with this people unto the land which the LORD hath sworn unto their fathers to give them; and thou shalt cause them to inherit it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:18-23",
+        "Deuteronomy 3:28",
+        "Deuteronomy 1:38",
+        "Joshua 1:6",
+        "Joshua 11:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now calls Joshua forward “in the sight of all Israel.” The setting matters. Years earlier the Lord had told Moses to lay hands on Joshua before Eleazar and the congregation (Numbers 27:18-23), and to “charge Joshua, and encourage him, and strengthen him” (Deuteronomy 3:28). This public charge completes that instruction, so that the whole nation sees the transfer of leadership and no tribe can later question it.\n\nJoshua was no novice. He had led Israel’s army against Amalek (Exodus 17:9-13), served as Moses’ attendant on the mountain (Exodus 24:13), lingered at the tent of meeting (Exodus 33:11), and stood with Caleb against the faithless report of the other spies (Numbers 14:6-9). Forty years of apprenticeship had prepared him. The charge he receives repeats the words spoken to the people in verse 6, “Be strong and of a good courage,” which ties the leader’s task to the nation’s: he is to embody the trust he asks of them.\n\nHis assignment has two parts. He “must go with this people” into the land sworn to the patriarchs, and he “shalt cause them to inherit it,” dividing the territory among the tribes. Both tasks are carried out in the book of Joshua, the first in chapters 1-12 and the second in chapters 13-21. The oath to Abraham, Isaac and Jacob, rather than Joshua’s skill, guarantees the outcome; Joshua is the instrument through whom an old promise reaches its fulfilment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּנְחִילֶנָּה (tanchilennah) — thou shalt cause them to inherit it",
+          "explanation": "The causative form of nachal, “to take possession of an inheritance,” makes Joshua the one who apportions the land as a family heritage. In Israel’s thought the land was the Lord’s own possession, granted to the tribes as a lasting inheritance (Leviticus 25:23). Joshua fulfils the role when he divides the territory by lot (Joshua 14:1-2). The same verb is used of the Lord giving the nations their inheritance (Deuteronomy 32:8).",
+          "scriptureReferences": [
+            "Joshua 14:1-2",
+            "Leviticus 25:23",
+            "Deuteronomy 32:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:8",
+      "bibleText": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 1:9",
+        "Jeremiah 1:8",
+        "Isaiah 41:10",
+        "Deuteronomy 1:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives Joshua the same promise he gave the people, and in doing so he makes the new leader stand under the same grace as the least Israelite. “The LORD, he it is that doth go before thee; he will be with thee.” Joshua is to go before Israel, but the Lord goes before Joshua. The leader is himself led.\n\nThe two verbs of verse 6 return, “he will not fail thee, neither forsake thee,” and the charge ends with a fresh negative pair: “fear not, neither be dismayed.” The second verb speaks of being shattered or broken down with terror. Moses knew what discouragement could do; he had seen a whole generation turn back at Kadesh. His last word to Joshua guards against that kind of collapse.\n\nThe pattern of charge, task and promise of presence recurs when God calls servants to hard work. Jeremiah was told not to be dismayed because “I am with thee” (Jeremiah 1:8, 17-19), and Jesus sent out his disciples with the assurance “lo, I am with you alway” (Matthew 28:20). Those who carry responsibility for others are given no separate source of strength; they lean on the same presence promised to all.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְלֹא תֵחָת (welo techat) — neither be dismayed",
+          "explanation": "The verb chatat means to be shattered or broken, and so to be terrified into helplessness. It is used of bows broken in battle (1 Samuel 2:4) and of people paralysed by fear (Isaiah 51:7). Paired with “fear not,” it forbids the kind of despair that makes action impossible. The Lord repeats the pair to Joshua at Ai after the defeat that had shaken Israel (Joshua 8:1).",
+          "scriptureReferences": [
+            "Joshua 8:1",
+            "Isaiah 51:7",
+            "1 Samuel 2:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:9",
+      "bibleText": "And Moses wrote this law, and delivered it unto the priests the sons of Levi, which bare the ark of the covenant of the LORD, and unto all the elders of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:4",
+        "Deuteronomy 17:18",
+        "Deuteronomy 33:10",
+        "Romans 15:4",
+        "Joshua 1:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses wrote this law.” Deuteronomy has presented Moses mostly as a preacher; here, for the first time in this book, he appears as a writer. The spoken exposition of the covenant given on the plains of Moab is committed to a document that will outlive him. Moses had written before (Exodus 17:14; 24:4; Numbers 33:2), and now the teaching of these final addresses is set down so that it can be read, copied and preserved.\n\n“This law” translates torah, a word wider than legal code. It means instruction or teaching, and in Deuteronomy it covers Moses’ whole exposition: the history, the commandments, the statutes, the blessings and curses, and the appeals to love and obey. The written book is the instruction of a covenant Lord to the people he has redeemed.\n\nMoses entrusts the scroll to two groups. “The priests the sons of Levi, which bare the ark of the covenant” receive it as the guardians of worship and teachers of the law (33:10). “All the elders of Israel” receive it as the civil leaders of the tribes. Religious and civic leadership together become responsible for the word. Neither group owns it; both serve it.\n\nThe mention of the ark-bearers anticipates verse 26. The two tables of the covenant, written by the finger of God, already lay within the ark (10:1-5). The book Moses writes will be kept close by, linked to those tables and yet distinct from them.\n\nIn handing the written word to others, Moses provides for a time when no prophet of his stature will stand in Israel (34:10). God’s people would be governed by Scripture rather than by the memory of a great man. Paul could later say that what “was written aforetime was written for our learning” (Romans 15:4), and Peter would stress that prophecy came as holy men were moved by the Holy Spirit (2 Peter 1:21).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַתּוֹרָה הַזֹּאת (hattorah hazzot) — this law",
+          "explanation": "Torah comes from a verb meaning to point out or direct, and its basic sense is instruction. Deuteronomy uses “this law” for Moses’ exposition as a whole (1:5; 4:44), and its scope is wider than a list of rules. Later Israel extended the term to the five books of Moses, and the Psalms celebrate it as a delight and a lamp (Psalm 1:2; 119:105). The word carries the warmth of a teacher’s guidance as well as the authority of a king’s decree.",
+          "scriptureReferences": [
+            "Deuteronomy 1:5",
+            "Deuteronomy 4:44",
+            "Psalm 1:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:10",
+      "bibleText": "And Moses commanded them, saying, At the end of every seven years, in the solemnity of the year of release, in the feast of tabernacles,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 15:1-2",
+        "Leviticus 23:39-43",
+        "Deuteronomy 16:13-15",
+        "Nehemiah 8:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses fixes a date for the public reading: “At the end of every seven years, in the solemnity of the year of release, in the feast of tabernacles.” Each detail carries meaning. The seventh year was the year when debts among Israelites were cancelled (15:1-3) and the land lay fallow (Exodus 23:10-11). It was a year that declared the land and its people belonged to the Lord and that no Israelite was to be permanently crushed by poverty.\n\nReading the law in that year linked God’s word with God’s release. The people would hear the commandments while debts were being forgiven, and the grace of the covenant would be felt as well as heard. The law was given to a redeemed people, and its reading at the time of release reminded them of the God who had freed them from slavery in Egypt (15:15).\n\nThe Feast of Tabernacles was the autumn festival held after the harvest was gathered, when Israel lived for seven days in booths to recall the wilderness journey (Leviticus 23:39-43). It was a time of rejoicing (16:13-15), and it drew the largest crowds to the sanctuary. Joy, rest and remembrance thus formed the setting for hearing the word of God. When Ezra read the law at Tabernacles after the exile, the people wept and then celebrated with great gladness (Nehemiah 8:9-18).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁנַת הַשְּׁמִטָּה (shenat hashshemittah) — the year of release",
+          "explanation": "Shemittah comes from a verb meaning to let drop or let go, used in Exodus 23:11 of letting the land rest. Deuteronomy applies it to remitting debts every seventh year (15:1-2, 9). The term pictures a hand opening to release what it holds. Linking the reading of the law to this year joins God’s commands with his concern for the poor and the indebted.",
+          "scriptureReferences": [
+            "Exodus 23:11",
+            "Deuteronomy 15:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:11",
+      "bibleText": "When all Israel is come to appear before the LORD thy God in the place which he shall choose, thou shalt read this law before all Israel in their hearing.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 16:16",
+        "Joshua 8:34-35",
+        "2 Kings 23:2",
+        "1 Timothy 4:13",
+        "Revelation 1:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The reading was to take place “when all Israel is come to appear before the LORD thy God in the place which he shall choose.” The phrase looks back to the law of the central sanctuary in chapter 12 and the rule that Israel’s males appear before the Lord three times a year (16:16). At Tabernacles the nation gathered in one place, and there, in the presence of God, the book was to be heard.\n\n“Thou shalt read this law before all Israel in their hearing.” Most Israelites would never own a scroll, so the word came to them through the ear. Public reading made the covenant a shared possession, not the private knowledge of priests or scribes. Joshua carried out such a reading at Ebal (Joshua 8:34-35), Josiah read the rediscovered book to the people of Judah (2 Kings 23:2), and Ezra read from morning to midday while the people stood (Nehemiah 8:3).\n\nThe early church kept the practice. Paul told Timothy to give attention to “reading” (1 Timothy 4:13), meaning the public reading of Scripture in worship, and Revelation pronounces a blessing on the one who reads and those who hear (Revelation 1:3). God’s word is meant to be heard together by his people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּאָזְנֵיהֶם (beʾozneyhem) — in their hearing",
+          "explanation": "Literally “in their ears.” The phrase stresses that the words were to reach every listener directly and audibly. It recurs at the end of this chapter, where Moses speaks the song “in the ears of all the congregation” (31:30), and in Josiah’s reading (2 Kings 23:2). Hearing in Hebrew thought includes heeding, so to read into the ears was to call for a response.",
+          "scriptureReferences": [
+            "Deuteronomy 31:30",
+            "2 Kings 23:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:12",
+      "bibleText": "Gather the people together, men, and women, and children, and thy stranger that is within thy gates, that they may hear, and that they may learn, and fear the LORD your God, and observe to do all the words of this law:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:10",
+        "Deuteronomy 17:19",
+        "Joshua 8:35",
+        "Nehemiah 8:2-3",
+        "Proverbs 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Gather the people together, men, and women, and children, and thy stranger that is within thy gates.” The list is deliberately inclusive. The festival law required the attendance of males (16:16), but the reading of the covenant was for everyone. Women heard the law for themselves. Children were brought along to listen. The resident foreigner, who lived among Israel without belonging to its tribes, was also gathered in.\n\nThe word was not reserved for an elite. Every person whose life the covenant shaped was to hear its terms directly, and no one could later plead ignorance. The presence of the stranger shows that Israel’s God welcomed outsiders into the hearing of his word, a seed of the hope that the nations would one day seek him (Isaiah 56:6-7).\n\nThe purpose comes in a chain of verbs: “that they may hear, and that they may learn, and fear the LORD your God, and observe to do all the words of this law.” Hearing leads to learning, learning to reverence, and reverence to obedience. The same sequence appears in 4:10 at Horeb and in 17:19 for the king. Information alone was never the goal; the reading aimed at changed hearts and lives.\n\nThe “fear of the LORD” here is reverent awe joined with trust, the attitude of a people who know they stand before a holy and gracious God. It is the beginning of wisdom (Proverbs 1:7) and, in the New Testament, the setting in which believers work out their salvation while God works in them (Philippians 2:12-13).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַקְהֵל (haqhel) — gather together",
+          "explanation": "The imperative comes from the same root as qahal, “assembly” or “congregation.” To gather the people was to constitute them as the covenant assembly before God, as at Horeb, which Deuteronomy calls “the day of the assembly” (9:10; 10:4). The Greek translation often renders qahal with ekklesia, the word the New Testament uses for the church (Acts 7:38).",
+          "scriptureReferences": [
+            "Deuteronomy 4:10",
+            "Deuteronomy 9:10",
+            "Acts 7:38"
+          ]
+        },
+        {
+          "term": "גֵּר (ger) — stranger",
+          "explanation": "The ger was a resident alien, a person of non-Israelite origin living in the land, often without property or clan protection. Deuteronomy repeatedly names the stranger alongside the widow and the fatherless as people to be protected (10:18-19; 24:17). Including the ger in the reading of the law means the covenant’s instruction was open to him as well.",
+          "scriptureReferences": [
+            "Deuteronomy 10:18-19",
+            "Deuteronomy 24:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:13",
+      "bibleText": "And that their children, which have not known any thing, may hear, and learn to fear the LORD your God, as long as ye live in the land whither ye go over Jordan to possess it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 6:6-7",
+        "Judges 2:10",
+        "Psalm 78:5-7",
+        "2 Timothy 3:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses looks ahead to children “which have not known any thing,” young ones who had not seen the plagues, the sea or the mountain. Faith does not pass on by inheritance alone. Each generation must hear the word for itself and learn “to fear the LORD your God.” Reading the law every seven years meant a child would hear the whole covenant twice or more before reaching adulthood, alongside the daily teaching in the home that 6:6-9 required.\n\nThe phrase “as long as ye live in the land” ties the people’s tenure to their hearing. The covenant ran across generations, and its blessings depended on each new generation’s response. The book of Judges records what happened when a generation arose “which knew not the LORD” (Judges 2:10). Paul commended Timothy because from a child he had known the holy Scriptures, which are able to make one wise unto salvation through faith in Christ Jesus (2 Timothy 3:15).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־יָדְעוּ (lo-yadeʿu) — which have not known",
+          "explanation": "The verb yadaʿ means more than holding information; it includes personal experience and relationship. These children had not experienced the Exodus or Horeb for themselves. The same verb describes the generation after Joshua who “knew not the LORD, nor yet the works which he had done for Israel” (Judges 2:10). The reading of the law was meant to bring them into that knowledge.",
+          "scriptureReferences": [
+            "Judges 2:10",
+            "Deuteronomy 11:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:14",
+      "bibleText": "And the LORD said unto Moses, Behold, thy days approach that thou must die: call Joshua, and present yourselves in the tabernacle of the congregation, that I may give him a charge. And Moses and Joshua went, and presented themselves in the tabernacle of the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:12-13",
+        "Exodus 33:11",
+        "Numbers 27:19",
+        "Deuteronomy 31:23",
+        "2 Timothy 4:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "For the first time in the chapter the Lord himself speaks. “Behold, thy days approach that thou must die.” The announcement is blunt but not harsh. God tells Moses the truth about his death and, in the same breath, gives him one more task: “call Joshua, and present yourselves in the tabernacle of the congregation, that I may give him a charge.” Moses’ final days are spent making sure the people will be led after him.\n\nMoses had charged Joshua in public (v. 7); now the Lord will charge him directly. The human commission and the divine commission belong together. Israel needed to see Joshua installed by Moses, and Joshua needed to know that his calling came from the Lord himself. The verb “present yourselves” means to take one’s stand, the posture of servants appearing before their king for orders.\n\n“And Moses and Joshua went, and presented themselves.” Their prompt obedience is recorded without comment. Old leader and new stand side by side at the tent of meeting, the place where God had so often spoken with Moses “face to face, as a man speaketh unto his friend” (Exodus 33:11). Joshua, who as a young man had not departed from that tent, now returns to it to receive his own commission. The account resumes in verse 23, after the Lord’s words about the song.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַאֲצַוֶּנּוּ (waʾatsawwennu) — that I may give him a charge",
+          "explanation": "The verb tsawah usually means “to command,” but with a person as object it can mean to commission or appoint to an office, giving both authority and instructions. Moses had been told to “charge Joshua” (3:28), and the Lord now does so himself (31:23). David’s parting words to Solomon use the same verb (1 Kings 2:1).",
+          "scriptureReferences": [
+            "Deuteronomy 3:28",
+            "1 Kings 2:1"
+          ]
+        },
+        {
+          "term": "אֹהֶל מוֹעֵד (ʾohel moʿed) — tabernacle of the congregation",
+          "explanation": "Literally “tent of meeting” or “tent of appointment,” the place where the Lord met with Moses and the people by appointment (Exodus 29:42-43). The title is used both for the tabernacle and for the simpler tent Moses pitched outside the camp (Exodus 33:7). This is the only place Deuteronomy mentions it.",
+          "scriptureReferences": [
+            "Exodus 29:42-43",
+            "Exodus 33:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:15",
+      "bibleText": "And the LORD appeared in the tabernacle in a pillar of a cloud: and the pillar of the cloud stood over the door of the tabernacle.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 33:9-10",
+        "Exodus 40:34",
+        "Numbers 12:5",
+        "Joshua 3:7",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD appeared in the tabernacle in a pillar of a cloud.” The same cloud that had led Israel out of Egypt and settled on the tabernacle at its dedication (Exodus 40:34-38) now marks this solemn moment. The pillar stands “over the door of the tabernacle,” the place where it used to descend when the Lord spoke with Moses (Exodus 33:9-10), and where Aaron and Miriam had been summoned to hear God defend his servant (Numbers 12:5).\n\nThe visible glory confirms that what follows is God’s own act. Joshua is not chosen by Moses’ preference or by popular acclaim. The Lord is present to install him, as he would later be present at the Jordan when the ark entered the water (Joshua 3:7). The glory that rests at the door of the tent anticipates the greater dwelling of God among men in Christ, of whom John writes, “the Word was made flesh, and dwelt among us, and we beheld his glory” (John 1:14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַמּוּד עָנָן (ʿammud ʿanan) — pillar of a cloud",
+          "explanation": "The pillar was the visible sign of the Lord’s presence and guidance during the wilderness years, a cloud by day and fire by night (Exodus 13:21-22). It guarded Israel at the sea (Exodus 14:19) and descended at the door of the tent when God spoke with Moses. Psalm 99:7 recalls that the Lord “spake unto them in the cloudy pillar.”",
+          "scriptureReferences": [
+            "Exodus 13:21-22",
+            "Exodus 14:19",
+            "Psalm 99:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:16",
+      "bibleText": "And the LORD said unto Moses, Behold, thou shalt sleep with thy fathers; and this people will rise up, and go a whoring after the gods of the strangers of the land, whither they go to be among them, and will forsake me, and break my covenant which I have made with them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Kings 2:10",
+        "Daniel 12:2",
+        "Jude 1:9",
+        "Judges 2:11-13",
+        "Hosea 2:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord’s speech begins with Moses’ death and moves at once to Israel’s future. “Behold, thou shalt sleep with thy fathers.” The phrase is a common Old Testament way of describing death, used of kings and patriarchs alike (2 Samuel 7:12; 1 Kings 2:10). It speaks of death as rest, a lying down to sleep, and it fits the wider biblical picture in which the dead are unconscious, knowing nothing (Ecclesiastes 9:5), and awaiting the voice that will wake them (Daniel 12:2; John 5:28-29).\n\nFor Moses that waking came early. Jude records the dispute over his body (Jude 9), and Moses appeared with Elijah on the mount of transfiguration, talking with Jesus about his coming death in Jerusalem (Matthew 17:3; Luke 9:30-31). The man who was told here that he would sleep was later raised, a pledge of the resurrection promised to all the faithful at Christ’s return (1 Thessalonians 4:16).\n\nThe second half of the verse turns dark. “This people will rise up, and go a whoring after the gods of the strangers of the land.” The image is marital. The Lord had bound Israel to himself in covenant love, and turning to Baal and Asherah would be adultery. The fertility gods of Canaan promised rain, crops and offspring, and their worship included sexual rites, so the metaphor was close to literal.\n\nThree verbs describe the betrayal: they will rise up to go after other gods, they “will forsake me,” and they will “break my covenant which I have made with them.” The covenant is called “my covenant,” a bond God initiated and whose terms he set in grace. To break it is to tear apart a relationship God himself created.\n\nThe prediction was fulfilled within a generation of Joshua’s death (Judges 2:11-13), and the prophets used the same language of harlotry for Israel’s idolatry (Hosea 2:5; Jeremiah 3:6). God knew all this when he made the covenant, yet he made it still. That knowledge, and that persistence, belong to the story of grace that runs through the whole Bible.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֹׁכֵב עִם־אֲבֹתֶיךָ (shokev ʿim-ʾavoteka) — sleep with thy fathers",
+          "explanation": "The verb shakav means to lie down, and the idiom describes death as lying down to rest with one’s ancestors. It is used of David (1 Kings 2:10) and many later kings. Scripture pictures death as a sleep from which God will awaken his people (Daniel 12:2), and Jesus used the same image for Lazarus (John 11:11-14). Moses lay down and was later raised (Jude 9).",
+          "scriptureReferences": [
+            "1 Kings 2:10",
+            "Daniel 12:2",
+            "John 11:11-14"
+          ]
+        },
+        {
+          "term": "זָנָה (zanah) — go a whoring",
+          "explanation": "The verb means to commit fornication or act as a prostitute. Applied to Israel’s worship, it pictures idolatry as unfaithfulness to the covenant marriage with the Lord (Exodus 34:15-16). The image is developed at length by the prophets, especially Hosea and Ezekiel (Hosea 1:2; Ezekiel 16:15).",
+          "scriptureReferences": [
+            "Exodus 34:15-16",
+            "Hosea 1:2",
+            "Ezekiel 16:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:17",
+      "bibleText": "Then my anger shall be kindled against them in that day, and I will forsake them, and I will hide my face from them, and they shall be devoured, and many evils and troubles shall befall them; so that they will say in that day, Are not these evils come upon us, because our God is not among us?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 32:20",
+        "Isaiah 59:2",
+        "Judges 2:14",
+        "Isaiah 54:8",
+        "Psalm 13:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God describes his response to Israel’s betrayal in measured, terrible steps. “My anger shall be kindled against them in that day, and I will forsake them.” The verb “forsake” is the one Israel used of abandoning God in verse 16, and the one Moses denied of God in verses 6 and 8. The promise “he will not fail thee, nor forsake thee” was spoken to a faithful people; those who forsake the Lord will find themselves forsaken. The justice is exact.\n\n“I will hide my face from them.” This is the first appearance of an image that runs through the Psalms and the prophets (Psalm 13:1; Isaiah 59:2). In Israel’s world a king who turned his face away withdrew his favour, and a subject left without it was exposed to every danger. When God hides his face, his protecting hand is withdrawn, and Israel becomes prey: “they shall be devoured, and many evils and troubles shall befall them.”\n\nThen the people speak: “Are not these evils come upon us, because our God is not among us?” The words are true as far as they go. God has indeed withdrawn. Their question, though, places the problem in God’s absence and passes over their own guilt. They recognise the effect while missing the cause, which verse 18 now states. The prophets later met the same attitude in people who claimed the Lord had forsaken the earth (Ezekiel 8:12).\n\nAll of this is the curse of chapter 28 played out in history. It came to pass in the cycles of Judges, in the fall of Samaria and Jerusalem, and in the exile. Even so, the hidden face is not the last word. Deuteronomy 30:1-6 had already promised that God would gather and restore a repentant people, and Isaiah 54:8 speaks of a brief hiding followed by everlasting kindness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִסְתַּרְתִּי פָנַי (histarti panay) — I will hide my face",
+          "explanation": "The idiom describes God withdrawing his favour and protection. It is the reverse of the priestly blessing, “The LORD make his face shine upon thee” (Numbers 6:25). The psalmists plead against it (Psalm 27:9), and Isaiah explains that sin causes it (Isaiah 59:2). Ezekiel 39:23 traces the exile directly to God hiding his face because of Israel’s trespass.",
+          "scriptureReferences": [
+            "Numbers 6:25",
+            "Psalm 27:9",
+            "Ezekiel 39:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:18",
+      "bibleText": "And I will surely hide my face in that day for all the evils which they shall have wrought, in that they are turned unto other gods.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:29",
+        "2 Chronicles 7:14",
+        "Micah 3:4",
+        "Jeremiah 2:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord answers the people’s question of verse 17 before they ever ask it. “I will surely hide my face in that day for all the evils which they shall have wrought, in that they are turned unto other gods.” The disasters will not mean God is weak or absent by accident. He will have turned away deliberately, and the reason is their idolatry. The Hebrew word behind “evils which they shall have wrought” is the same one used in verse 17 for the “evils” that befall them. What they do comes back upon them: the evil they commit becomes the evil they suffer.\n\nThere is a play on the word “face.” God hides his face because Israel has turned its face toward other gods. Each party looks away from the other, and the broken relationship is shown in a picture of averted gazes. The way back is the reverse movement: when Israel seeks the Lord’s face with the whole heart, he will be found (4:29; 2 Chronicles 7:14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַסְתֵּר אַסְתִּיר (haster ʾastir) — I will surely hide",
+          "explanation": "Hebrew intensifies a verb by placing its infinitive before the finite form, here “hiding I will hide.” The construction underlines certainty and seriousness. The hiding of God’s face will not be a passing mood but a settled response to persistent idolatry, though Isaiah 8:17 shows the faithful still waiting in hope for the Lord who hides his face.",
+          "scriptureReferences": [
+            "Isaiah 8:17",
+            "Deuteronomy 31:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:19",
+      "bibleText": "Now therefore write ye this song for you, and teach it the children of Israel: put it in their mouths, that this song may be a witness for me against the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 32:1-3",
+        "Deuteronomy 32:43",
+        "Romans 15:10",
+        "Revelation 15:3",
+        "Colossians 3:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Now therefore write ye this song for you.” After predicting Israel’s apostasy, the Lord gives his answer to it, and the answer is surprising. Readers expecting a new institution or a further law find instead a song. The plural “ye” includes Joshua with Moses (compare 32:44), and the song they write is the one preserved in chapter 32.\n\nThe song is to be taught and then “put in their mouths.” Israel was to learn it by heart and sing it. Music lodges words in memory more firmly than prose; people who forget sermons remember hymns. A song sung in the fields, around the fire and at the festivals would travel with Israel into every corner of the land and down through the generations, long after Moses was gone.\n\nIts purpose is stated in legal terms: “that this song may be a witness for me against the children of Israel.” In a covenant dispute witnesses confirm what was agreed and testify when it is broken. The song would stand in court, as it were, on God’s side. When disaster came, Israel would not be able to say they had never been warned or that God had failed them. Their own lips would recite the record of his faithfulness and their ingratitude.\n\nThe song also holds out hope. Its closing lines promise that the Lord will judge his people’s enemies and “be merciful unto his land, and to his people” (32:43), a verse Paul quotes when he describes the Gentiles rejoicing with Israel in Christ (Romans 15:10). God’s witness against his people is also a witness to the mercy that outlasts their failure. Revelation pictures the redeemed singing “the song of Moses the servant of God, and the song of the Lamb” (Revelation 15:3), joining the two in one hymn of praise for God’s just and true ways.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁירָה (shirah) — song",
+          "explanation": "The feminine form of shir, “song,” is used for several great poems of Israel: the song at the sea (Exodus 15:1), the song at the well (Numbers 21:17), and David’s song of deliverance (2 Samuel 22:1). Such songs were sung and recited in worship and celebration. This one, unusually, is given in advance as a warning for a time of failure that had not yet come.",
+          "scriptureReferences": [
+            "Exodus 15:1",
+            "Numbers 21:17",
+            "2 Samuel 22:1"
+          ]
+        },
+        {
+          "term": "עֵד (ʿed) — witness",
+          "explanation": "An ʿed is one who testifies, whether a person (Deuteronomy 19:15) or an object set up as a reminder, such as the heap of stones between Jacob and Laban (Genesis 31:48) or the altar by the Jordan (Joshua 22:27). In this chapter the song, the book of the law, and heaven and earth all serve as witnesses to the covenant.",
+          "scriptureReferences": [
+            "Deuteronomy 19:15",
+            "Genesis 31:48",
+            "Joshua 22:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:20",
+      "bibleText": "For when I shall have brought them into the land which I sware unto their fathers, that floweth with milk and honey; and they shall have eaten and filled themselves, and waxen fat; then will they turn unto other gods, and serve them, and provoke me, and break my covenant.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 8:10-14",
+        "Deuteronomy 32:15",
+        "Hosea 13:6",
+        "Nehemiah 9:25-26",
+        "1 Timothy 6:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord explains why the song will be needed. Israel will enter “the land which I sware unto their fathers, that floweth with milk and honey.” God’s faithfulness will be on full display; every promise will be kept. Then comes the danger Moses had warned of in chapters 6 and 8: “they shall have eaten and filled themselves, and waxen fat.”\n\nProsperity becomes the occasion for apostasy. The full stomach forgets the hand that filled it, and gifts are credited to the gods of the land. The song itself develops this theme: “Jeshurun waxed fat, and kicked” (32:15). Hosea saw the pattern fulfilled: “they were filled, and their heart was exalted; therefore have they forgotten me” (Hosea 13:6). Abundance tests faith as surely as hardship does, and often more subtly.\n\nThe verse lists four actions: Israel will “turn unto other gods, and serve them, and provoke me, and break my covenant.” The third verb means to despise or spurn with contempt. Idolatry treats the Lord’s love as worthless. Jesus warned of the same danger when he spoke of the rich fool who laid up treasure for himself and was not rich toward God (Luke 12:19-21), and Paul cautioned believers against trusting in uncertain riches rather than in the living God (1 Timothy 6:17).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְדָשֵׁן (wedashen) — and waxen fat",
+          "explanation": "The verb dashen means to grow fat, and is used positively of rich abundance (Psalm 23:5, where the head is anointed with oil). Here it describes the complacency that comes with plenty. The song uses near synonyms for the same condition (32:15), and Jeremiah says the wicked “are waxen fat” and ignore the cause of the needy (Jeremiah 5:28).",
+          "scriptureReferences": [
+            "Deuteronomy 32:15",
+            "Jeremiah 5:28"
+          ]
+        },
+        {
+          "term": "נִאֲצוּנִי (niʾatsuni) — provoke me",
+          "explanation": "The verb naʾats means to spurn, despise or treat with contempt. It was used of those who despised the Lord at Kadesh (Numbers 14:11, 23) and recurs in the song (32:19). The KJV “provoke” captures the effect; the Hebrew stresses the contempt behind it.",
+          "scriptureReferences": [
+            "Numbers 14:11",
+            "Deuteronomy 32:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:21",
+      "bibleText": "And it shall come to pass, when many evils and troubles are befallen them, that this song shall testify against them as a witness; for it shall not be forgotten out of the mouths of their seed: for I know their imagination which they go about, even now, before I have brought them into the land which I sware.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 6:5",
+        "Genesis 8:21",
+        "Psalm 139:1-4",
+        "Romans 8:3-4",
+        "Deuteronomy 30:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "When “many evils and troubles are befallen them,” the song will rise up to testify. The verb “testify” here is literally “answer,” as a witness answers in court. When Israel cries out in distress and wonders why God has abandoned them, the song they have sung since childhood will reply, setting out God’s faithfulness and their own unfaithfulness.\n\nThe song will be able to testify because “it shall not be forgotten out of the mouths of their seed.” This is both promise and design. The Lord ensures that his witness survives in the people’s memory even when the written law is neglected. Centuries later, when Josiah’s officials found the book of the law in the temple, it came as a shock (2 Kings 22:8-13); yet the song may have lingered in the people’s mouths through those dark years.\n\nThen comes one of the most striking statements in Deuteronomy: “I know their imagination which they go about, even now, before I have brought them into the land.” God knows Israel’s heart before they ever cross the river. The word “imagination” is the one used in Genesis 6:5 and 8:21 of the evil inclination of the human heart before and after the Flood. The problem is in the people, not the covenant, and it is present already, on the plains of Moab.\n\nYet God brings them into the land anyway. He gives the covenant, the land and the song while knowing they will fail. This is grace of a high order. It points to the truth Paul unfolds in Romans 7 and 8: the law is holy, but human nature cannot keep it unaided, and only the Spirit of God working in the heart can overcome the inclination toward sin (Romans 8:3-4).\n\nDeuteronomy itself anticipates that answer. In 30:6 Moses promises that the Lord will circumcise Israel’s heart to love him. Jeremiah calls it a new covenant with the law written on the heart (Jeremiah 31:33), and Hebrews applies that promise to the ministry of Christ (Hebrews 8:10).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִצְרוֹ (yitsro) — their imagination",
+          "explanation": "The noun yetser comes from a verb meaning to form or fashion, as a potter shapes clay. It describes what the mind forms: plans, purposes and inclinations. In Genesis 6:5 and 8:21 it names the evil bent of the human heart. David prays that God will keep his people’s devotion fixed in “the imagination of the thoughts” of their heart (1 Chronicles 29:18), and 1 Chronicles 28:9 affirms that the Lord understands every one of them. Later Jewish teaching spoke of a good and an evil inclination within each person, drawing on this word.",
+          "scriptureReferences": [
+            "Genesis 6:5",
+            "1 Chronicles 28:9",
+            "1 Chronicles 29:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:22",
+      "bibleText": "Moses therefore wrote this song the same day, and taught it the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 31:19",
+        "Deuteronomy 32:44",
+        "Deuteronomy 4:5",
+        "2 Timothy 2:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Moses therefore wrote this song the same day, and taught it the children of Israel.” The narrator records Moses’ immediate obedience. He does not wait or delay; on the very day the Lord commanded, the song was written and taught. The repetition of the two verbs from verse 19, “write” and “teach,” shows him carrying out the instruction exactly. Verse 30 and 32:44 add that he recited the whole song before the assembly with Joshua, there called by his earlier name Hoshea, standing beside him. The successor learned the song alongside the people he would lead.\n\nMoses spent his last days teaching. He had taught the statutes and judgments (4:1, 5) and now he teaches a song. The pattern of faithful leadership is visible to the end: hearing God’s word, writing it down, and passing it on. Paul followed the same pattern when he urged Timothy to commit what he had heard to faithful men who could teach others also (2 Timothy 2:2).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְלַמְּדָהּ (waylammedah) — and taught it",
+          "explanation": "The intensive form of lamad, “to learn,” means to teach, literally to cause to learn. Deuteronomy uses the verb often of Moses teaching statutes (4:1, 14) and of parents teaching children (11:19). The noun talmid, “disciple,” comes from the same root in later Hebrew.",
+          "scriptureReferences": [
+            "Deuteronomy 4:14",
+            "Deuteronomy 11:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:23",
+      "bibleText": "And he gave Joshua the son of Nun a charge, and said, Be strong and of a good courage: for thou shalt bring the children of Israel into the land which I sware unto them: and I will be with thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:12",
+        "Joshua 1:5-6",
+        "Joshua 3:7",
+        "Judges 6:16",
+        "Matthew 1:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative returns to the scene at the tent of meeting (vv. 14-15), and the Lord gives Joshua his charge. The Hebrew says only “and he gave Joshua a charge,” but the words “the land which I sware unto them: and I will be with thee” show that the speaker is the Lord. This is the first time in Deuteronomy that God speaks directly to Joshua.\n\nThe charge has the same elements as Moses’ words in verses 7-8: “Be strong and of a good courage”; a task, “thou shalt bring the children of Israel into the land”; and a promise of presence, “I will be with thee.” Joshua hears from God what he had heard from Moses, now in the first person. The Lord who swore to the fathers will keep that oath through him.\n\n“I will be with thee” is the promise God gave to Isaac (Genesis 26:3), to Jacob (Genesis 28:15), to Moses at the bush (Exodus 3:12), and later to Gideon (Judges 6:16). It is the heart of every divine call. Its fullest expression is the name of Jesus, Emmanuel, “God with us” (Matthew 1:23). Joshua’s confidence rested here, and so does the confidence of everyone whom God sends.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶהְיֶה עִמָּךְ (ʾehyeh ʿimmak) — I will be with thee",
+          "explanation": "The verb ʾehyeh is the same form God used at the burning bush, “Certainly I will be with thee” (Exodus 3:12), just before revealing his name “I AM THAT I AM” (Exodus 3:14). The promise links Joshua’s commission to the name and presence of the covenant God. The Lord repeats it to Joshua after Moses’ death (Joshua 1:5).",
+          "scriptureReferences": [
+            "Exodus 3:12",
+            "Exodus 3:14",
+            "Joshua 1:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:24",
+      "bibleText": "And it came to pass, when Moses had made an end of writing the words of this law in a book, until they were finished,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 31:9",
+        "Deuteronomy 17:18",
+        "Joshua 1:8",
+        "Deuteronomy 4:2",
+        "Revelation 22:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative picks up the thread of verse 9. “When Moses had made an end of writing the words of this law in a book, until they were finished.” The phrase “until they were finished” stresses completeness. Moses did not leave the task half done or record only selected portions. The whole of his exposition was written down from beginning to end.\n\nThis is a significant moment in the history of Scripture. The law that had been spoken now exists as a complete written document, a “book” or scroll that can be carried, stored, read and copied. From this point Israel would be a people of the book. The king was to write his own copy from it (17:18), Joshua was to meditate on it day and night (Joshua 1:8), and later generations would measure their faithfulness against it (2 Kings 22:11-13).\n\nThe writing of the law as a finished whole also carries a warning stated earlier: “Ye shall not add unto the word which I command you, neither shall ye diminish ought from it” (4:2). A completed text guards the word from human tampering. The same concern appears at the close of the Bible, where Revelation warns against adding to or taking from the words of its prophecy (Revelation 22:18-19). God’s word, once given, is to be received and obeyed as it stands.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַד תֻּמָּם (ʿad tummam) — until they were finished",
+          "explanation": "The verb tamam means to be complete or come to an end. The phrase signals that nothing was left out of the written record. It reappears in verse 30, where Moses speaks the song “until they were ended,” framing this final section with two acts of completion, one written and one spoken. Joshua 3:17 uses the same verb when all Israel had “passed clean over” the Jordan.",
+          "scriptureReferences": [
+            "Deuteronomy 31:30",
+            "Joshua 3:17"
+          ]
+        },
+        {
+          "term": "סֵפֶר (sefer) — book",
+          "explanation": "A sefer was any written document, from a letter or deed to a scroll. In Deuteronomy the word is used for the king’s copy of the law (17:18) and for the “book of this law” in which the curses are written (28:58). Joshua 1:8 calls it “this book of the law,” the text that would govern Israel’s life in the land.",
+          "scriptureReferences": [
+            "Deuteronomy 17:18",
+            "Deuteronomy 28:58",
+            "Joshua 1:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:25",
+      "bibleText": "That Moses commanded the Levites, which bare the ark of the covenant of the LORD, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:15",
+        "Deuteronomy 10:8",
+        "Joshua 3:3",
+        "Deuteronomy 33:10",
+        "Malachi 2:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Moses commanded the Levites, which bare the ark of the covenant of the LORD.” The Levites of the family of Kohath were responsible for carrying the holy things, including the ark, during the wilderness journeys (Numbers 4:15). At times the priests themselves carried it, as at the crossing of the Jordan (Joshua 3:3). Here those who bear the ark are named as the custodians of the book.\n\nThe choice is fitting. The book is to be kept in the most sacred place, beside the ark that symbolised the Lord’s throne among his people. Those who served nearest the ark were the natural guardians of the written law. They were also teachers: Moses’ blessing on Levi says, “They shall teach Jacob thy judgments, and Israel thy law” (33:10). Guarding and teaching the word went together, and Malachi later rebuked priests who failed in that calling (Malachi 2:7-8).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֹשְׂאֵי אֲרוֹן (noseʾe ʾaron) — which bare the ark",
+          "explanation": "The participle of nasaʾ, “to lift” or “to carry,” describes those whose office was to carry the ark by its poles (Exodus 25:14). Deuteronomy 10:8 records that the tribe of Levi was set apart for this duty. David learned the danger of neglecting it when the ark was moved on a cart (1 Chronicles 15:2, 13).",
+          "scriptureReferences": [
+            "Exodus 25:14",
+            "Deuteronomy 10:8",
+            "1 Chronicles 15:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:26",
+      "bibleText": "Take this book of the law, and put it in the side of the ark of the covenant of the LORD your God, that it may be there for a witness against thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 10:1-5",
+        "1 Kings 8:9",
+        "Exodus 25:16",
+        "Romans 3:20",
+        "Hebrews 9:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Take this book of the law, and put it in the side of the ark of the covenant of the LORD your God.” The placement is precise. The book was to be set beside the ark, not inside it. Inside the ark lay the two tables of stone on which God himself had written the Ten Commandments (10:1-5; Exodus 25:16). Scripture later states plainly that “there was nothing in the ark save the two tables of stone, which Moses put there at Horeb” (1 Kings 8:9; 2 Chronicles 5:10).\n\nThe arrangement makes a visible distinction. The Ten Commandments were spoken by God’s own voice to the whole nation, written by his finger on stone, and placed within the ark beneath the mercy seat. They form the heart of the covenant, God’s moral law, summing up the duties of love to God and neighbour. The book Moses wrote, with its ceremonial ordinances, its civil statutes for the nation and its covenant history, was placed alongside the ark, close to the tables and yet in a separate place.\n\nThe two belong together and serve the same Lord. The book applies and expounds the principles of the Decalogue for Israel’s life as a nation in Canaan, with its sacrifices, festivals, courts and land laws. Many of its ordinances were tied to the sanctuary system and to Israel as a theocratic state, and they found their fulfilment in Christ’s sacrifice and priesthood (Hebrews 9:9-12; 10:1). The Ten Commandments, by contrast, express the abiding moral will of God, which Jesus upheld (Matthew 5:17-19) and which God writes on the hearts of his people in the new covenant (Hebrews 8:10).\n\nThe book’s role is stated sharply: “that it may be there for a witness against thee.” Like the song, the law beside the ark would stand as testimony. Its presence in the sanctuary reminded Israel of the terms they had accepted, and when they broke the covenant it would confirm the justice of God’s judgments. Paul expresses the same function of the law: “by the law is the knowledge of sin” (Romans 3:20).\n\nYet the book lay next to the ark, under the shadow of the mercy seat where atoning blood was sprinkled on the Day of Atonement (Leviticus 16:14-15). The law that witnessed against sin was kept beside the place where God provided forgiveness. In Christ, the true mercy seat (Romans 3:25), the claims of the law and the provision of grace meet.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִצַּד (mitsad) — in the side of",
+          "explanation": "The preposition combines min, “from,” with tsad, “side,” and means “at the side of” or “beside.” It does not mean “inside.” Abner sat “by Saul’s side” at the king’s table (1 Samuel 20:25), and the watchman saw people coming “by the way of the hill side” (2 Samuel 13:34), both with this expression. Ancient interpreters debated whether a shelf or box was fixed to the ark’s side, but the book was clearly kept outside the chest that held the tables, as 1 Kings 8:9 confirms.",
+          "scriptureReferences": [
+            "1 Kings 8:9",
+            "2 Samuel 13:34",
+            "1 Samuel 20:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:27",
+      "bibleText": "For I know thy rebellion, and thy stiff neck: behold, while I am yet alive with you this day, ye have been rebellious against the LORD; and how much more after my death?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 9:24",
+        "Exodus 32:9",
+        "Deuteronomy 9:6-7",
+        "Acts 7:51",
+        "Ezekiel 36:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses explains why witnesses are needed. “For I know thy rebellion, and thy stiff neck.” He speaks from forty years’ experience. He had seen the golden calf (Exodus 32), the murmuring at Taberah and Kibroth-hattaavah (Numbers 11), the refusal at Kadesh (Numbers 14), the rebellion of Korah (Numbers 16) and the sin at Baal-peor (Numbers 25). In 9:24 he had already summed it up: “Ye have been rebellious against the LORD from the day that I knew you.”\n\n“Stiff neck” pictures an ox that refuses the yoke and will not be turned by the driver’s goad. The Lord himself had used the phrase of Israel at Sinai (Exodus 32:9). Moses then argues from the lesser to the greater: “while I am yet alive with you this day, ye have been rebellious against the LORD; and how much more after my death?” If they rebelled with Moses present, praying for them and rebuking them, what will they do without him?\n\nMoses is honest about the people he loves. His realism does not end his care; it drives him to provide the law and the song so that later generations will have a witness. Stephen used the same charge in his speech before the council, calling his hearers “stiffnecked and uncircumcised in heart” (Acts 7:51). The hard heart Moses lamented is the condition that only God’s renewing grace can change (Ezekiel 36:26).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָרְפְּךָ הַקָּשֶׁה (ʿorpeka haqqasheh) — thy stiff neck",
+          "explanation": "Literally “thy hard neck.” The ʿoref is the back of the neck, and qasheh means hard or stubborn. The image comes from an ox or donkey that stiffens its neck against the yoke. The phrase first appears in God’s words about Israel at the golden calf (Exodus 32:9) and recurs in the prophets (Jeremiah 17:23).",
+          "scriptureReferences": [
+            "Exodus 32:9",
+            "Jeremiah 17:23"
+          ]
+        },
+        {
+          "term": "מֶרְיְךָ (meryeka) — thy rebellion",
+          "explanation": "The noun meri comes from marah, “to be contentious” or “to rebel,” the same verb Moses used in 9:7 and 9:24. It is the word God used of Israel in Numbers 17:10, where Aaron’s rod was kept “for a token against the rebels.” Ezekiel calls Israel “a rebellious house” using a related form (Ezekiel 2:5).",
+          "scriptureReferences": [
+            "Deuteronomy 9:24",
+            "Numbers 17:10",
+            "Ezekiel 2:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:28",
+      "bibleText": "Gather unto me all the elders of your tribes, and your officers, that I may speak these words in their ears, and call heaven and earth to record against them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:26",
+        "Deuteronomy 30:19",
+        "Deuteronomy 32:1",
+        "Isaiah 1:2",
+        "Micah 6:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Gather unto me all the elders of your tribes, and your officers.” The elders were the heads of families and tribes, and the officers were officials who helped administer justice and organise the people (1:15; 16:18). They would carry the song back to their tribes and towns, and they would be answerable for teaching it.\n\nMoses intends to “speak these words in their ears, and call heaven and earth to record against them.” He had invoked heaven and earth as witnesses twice before (4:26; 30:19). In the ancient world treaties listed gods as witnesses to the oath; Israel could call on no other gods, so the created order itself stands as witness. Heaven and earth endure from generation to generation, and they can testify long after every human witness has died.\n\nThe Song of Moses opens with exactly this summons: “Give ear, O ye heavens… and hear, O earth” (32:1). Isaiah begins his prophecy the same way (Isaiah 1:2), and Micah calls the mountains to hear the Lord’s controversy with his people (Micah 6:1-2). The whole creation is drawn into the covenant drama. Scripture later shows the same creation waiting for the revealing of the sons of God and its own release from the bondage of corruption (Romans 8:19-21).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְאָעִידָה (weʾaʿidah) — and call to record",
+          "explanation": "The causative form of ʿud, from the same root as ʿed (“witness”), means to call as a witness or to testify solemnly. Moses uses the same verb in 4:26 and 30:19 when he calls heaven and earth as witnesses. Jeremiah uses it of God “rising early and protesting” to Israel through the prophets (Jeremiah 11:7).",
+          "scriptureReferences": [
+            "Deuteronomy 4:26",
+            "Jeremiah 11:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:29",
+      "bibleText": "For I know that after my death ye will utterly corrupt yourselves, and turn aside from the way which I have commanded you; and evil will befall you in the latter days; because ye will do evil in the sight of the LORD, to provoke him to anger through the work of your hands.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:25",
+        "Deuteronomy 4:30",
+        "Deuteronomy 9:12",
+        "Judges 2:17",
+        "Jude 1:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses states his expectation without softening it: “after my death ye will utterly corrupt yourselves, and turn aside from the way which I have commanded you.” The verb “corrupt” is the one used of the golden calf, when the people “corrupted themselves” (Exodus 32:7; Deuteronomy 9:12). The fall Moses foresees is the same kind of sin, the making of idols, and verse 29 ends by naming it: provoking the Lord “through the work of your hands.”\n\n“Turn aside from the way” uses the language of a path. Deuteronomy pictures obedience as walking in the way God has marked out, neither to the right hand nor to the left (5:32-33). Apostasy is a deliberate step off the road. The book of Judges opens by noting how quickly Israel “turned quickly out of the way which their fathers walked in” (Judges 2:17).\n\n“Evil will befall you in the latter days.” The phrase “latter days” is used with some breadth in the Old Testament. Here it refers to the time to come after Moses’ death, the generations that would live in the land and experience the covenant curses. It is the same expression used in 4:30, where Moses promised that when Israel returned to the Lord “in the latter days” he would not forsake them. Later prophets used the phrase for the climax of God’s purposes in the age of the Messiah (Isaiah 2:2; Daniel 10:14).\n\nThe warning is sober but not fatalistic. Each generation still faced the choice set before them in chapter 30. The prediction showed what would happen if hearts were not changed, and the remedy had already been named: a heart circumcised by God (30:6). The New Testament sees that remedy fulfilled in Christ, who calls a people to himself from every nation and is able to keep them from falling (Jude 24).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁחֵת תַּשְׁחִתוּן (shachet tashchitun) — ye will utterly corrupt yourselves",
+          "explanation": "The infinitive placed before the finite verb intensifies it: “corrupting you will corrupt.” The verb shachat means to spoil, ruin or act corruptly, and it was used of the earth before the Flood (Genesis 6:12) and of Israel at the golden calf (Exodus 32:7). Moses warns that the same ruin will follow his death.",
+          "scriptureReferences": [
+            "Genesis 6:12",
+            "Exodus 32:7"
+          ]
+        },
+        {
+          "term": "בְּאַחֲרִית הַיָּמִים (beʾacharit hayyamim) — in the latter days",
+          "explanation": "Literally “in the end of the days.” The phrase can refer simply to the future (Genesis 49:1) or to the decisive future time when God acts to fulfil his purposes (Isaiah 2:2; Hosea 3:5). In Deuteronomy it marks the period of Israel’s life in the land when apostasy, judgment and restoration would unfold (4:30).",
+          "scriptureReferences": [
+            "Genesis 49:1",
+            "Hosea 3:5",
+            "Deuteronomy 4:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 31:30",
+      "bibleText": "And Moses spake in the ears of all the congregation of Israel the words of this song, until they were ended.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 32:44",
+        "Exodus 15:1",
+        "Romans 10:19",
+        "Hebrews 10:30"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses spake in the ears of all the congregation of Israel the words of this song, until they were ended.” The chapter closes with Moses doing what the Lord commanded in verse 19. The whole assembly hears the song, from the opening summons to heaven and earth to the final promise of mercy for the land and people.\n\nThe phrase “until they were ended” echoes verse 24, where Moses finished writing the law. Law and song are both delivered in full. Moses leaves Israel with two witnesses: a book to be read every seven years and a song to be sung continually. The one would be kept beside the ark; the other would live in the people’s mouths.\n\nThe verse introduces chapter 32. The great prophet’s final teaching takes the form of poetry, a song that would outlast him by millennia and that the New Testament would quote several times (Romans 10:19; 12:19; Hebrews 1:6; 10:30). Moses, who had sung of the Lord’s triumph at the Red Sea (Exodus 15:1), ends his ministry with a song as well.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְהַל יִשְׂרָאֵל (qehal yisraʾel) — the congregation of Israel",
+          "explanation": "The qahal is the gathered assembly of the people before the Lord. Deuteronomy uses the word for the assembly at Horeb (5:22) and for the community from which certain persons were excluded (23:1-3). Here the whole covenant community hears Moses’ last song, as it had heard the commandments at Sinai. Solomon later addresses the same assembly at the temple’s dedication (1 Kings 8:14).",
+          "scriptureReferences": [
+            "Deuteronomy 5:22",
+            "Deuteronomy 23:3",
+            "1 Kings 8:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Numbers 27:18-23",
+    "Joshua 1:5-9",
+    "Deuteronomy 10:1-5",
+    "1 Kings 8:9",
+    "Nehemiah 8:1-3",
+    "Hebrews 13:5-6",
+    "Revelation 15:3"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Deuteronomy 31:6",
+      "relatedText": "Hebrews 13:5",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 31:26",
+      "relatedText": "1 Kings 8:9",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 31:21",
+      "relatedText": "Genesis 6:5",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When a trusted leader is taken away, where does a community’s confidence go?",
+    "mainPoint": "As Moses prepares to die, the Lord secures Israel’s future through his own presence, a commissioned leader, a written word kept and read to all, and a song that will testify to his faithfulness when his people fail.",
+    "keyVerses": [
+      "Deuteronomy 31:6",
+      "Deuteronomy 31:12",
+      "Deuteronomy 31:21",
+      "Deuteronomy 31:26"
+    ],
+    "importantTerms": [
+      "be strong and of a good courage",
+      "year of release",
+      "tabernacle of the congregation",
+      "hide my face",
+      "witness (ʿed)",
+      "imagination (yetser)"
+    ],
+    "discussionQuestions": [
+      "Why does Moses speak of the Lord going before Israel before he introduces Joshua?",
+      "What does the public reading of the law to men, women, children and strangers teach about who Scripture is for?",
+      "Why would God give Israel a song rather than another law to guard against apostasy?",
+      "What is the significance of placing the book of the law beside the ark while the Ten Commandments lay inside it?",
+      "How can God know Israel will fail and still bring them into the land?"
+    ],
+    "commonMisunderstandings": [
+      "God’s foreknowledge of Israel’s apostasy did not force it; each generation still faced a real choice, and the song warned in order to call them back.",
+      "Placing the book beside the ark does not make the two equal in kind; the Ten Commandments alone were placed inside, while the book applied God’s law to Israel’s national and ceremonial life.",
+      "The commands to dispossess the Canaanites belonged to a unique, limited judgment under God’s direct rule and give no warrant for violence today."
+    ],
+    "emphasis": "Stress that Israel’s security rested on the Lord’s presence and word rather than on any human leader, and that God provided witnesses to call his people back when they strayed.",
+    "closingAppeal": "The God who promised Joshua “I will be with thee” offers the same presence in Christ; hear his word, keep it in your heart, and let him hold you when every human support is gone."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God’s written word, centred on the Ten Commandments kept within the ark, is given to all people and testifies to both his law and his faithfulness, leading sinners to the grace he provides in Christ.",
+    "keyBibleTexts": [
+      "Deuteronomy 31:6",
+      "Deuteronomy 31:26",
+      "Romans 3:20",
+      "Hebrews 8:10"
+    ],
+    "flow": [
+      "God does not abandon his people when human leaders pass; he goes before them and promises never to forsake them.",
+      "He gives his word in writing so that every person, young and old, native and stranger, can hear it.",
+      "The Ten Commandments, placed within the ark, stand as his abiding moral law, while the book beside it applied that law to Israel’s national life.",
+      "The law witnesses against our rebellion and shows our need, for the human heart is inclined to turn away.",
+      "God answers that need in Christ, who writes his law on the heart and promises to be with us always."
+    ],
+    "simpleIllustrations": [
+      "A family keeps a parent’s last letter in a safe place and reads it aloud on anniversaries; Israel kept Moses’ book beside the ark and read it every seven years.",
+      "A song learned in childhood surfaces decades later at the right moment; the Song of Moses was meant to return to Israel’s lips when they had drifted far from God."
+    ],
+    "appealQuestion": "Will you let God’s word speak to you today, admit where it witnesses against you, and trust the Saviour who has promised never to leave you?",
+    "cautions": [
+      "Present the law’s witness against sin together with the grace that answers it; do not leave hearers under condemnation alone.",
+      "Do not use the conquest commands to justify force or hostility toward anyone; explain their unique, judicial setting."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I trust the Lord who goes before me, or have I placed my confidence in a person who will one day be gone?",
+    "Am I hearing God’s word regularly with others, and am I making sure the children around me hear it too?",
+    "What songs and words are stored in my memory, and would they call me back to God if I began to drift?",
+    "Where might prosperity be making me forget the God who gave me what I have?",
+    "Do I believe that God, who knows my weaknesses better than I do, still promises never to leave me?"
+  ],
+  "sources": []
+}

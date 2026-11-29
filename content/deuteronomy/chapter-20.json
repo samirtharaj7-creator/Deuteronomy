@@ -1,0 +1,1120 @@
+{
+  "chapterNumber": 20,
+  "title": "Courage and Restraint in War",
+  "summary": "Moses grounds Israel’s battles in the Lord’s presence, protects household beginnings, distinguishes distant cities from Canaan, and preserves fruit trees during siege.",
+  "historicalContext": "Israel stands on the plains of Moab before crossing the Jordan into Canaan. The people have known the Lord’s deliverance from Egypt and the defeats of Sihon and Og, yet they will face settled towns, fortified walls, horses, and chariots. Their army is drawn from households awaiting land, harvest, and marriage rather than maintained as a permanent professional force. The Lord had promised the land to Abraham’s descendants and had delayed judgment while the iniquity of its inhabitants was not yet complete (Genesis 15:16). Moses therefore speaks about war in a defined covenant setting: Israel is to carry out God’s judgment in Canaan while observing distinct rules for more distant cities. The instructions acknowledge the harsh realities of ancient warfare, including siege, compulsory labor, and killing; they also restrain mobilization and protect food-bearing trees.",
+  "literaryContext": "Chapter 20 follows laws protecting life through cities of refuge, truthful witness, and proportionate judgment in chapter 19. It moves from the army’s approach to battle (20:1–4), through exemptions and the appointment of captains (20:5–9), to terms for distant cities (20:10–15), the special command concerning Canaan (20:16–18), and limits on cutting trees during siege (20:19–20). The priest’s assurance and the officers’ questions frame military action with covenant memory and care for households. Verse 15 is the hinge that prevents the surrender procedure from being confused with the judgment on Canaan. The next chapter continues with the treatment of a captive woman and then returns to the protection of innocent blood. Together these laws show that Israel’s conduct, even in conflict, is answerable to the Lord. The New Testament gives the church a worldwide mission of witness rather than territorial warfare.",
+  "themes": [
+    "The Lord’s presence amid fear",
+    "Covenant authority over military action",
+    "Household life protected in mobilization",
+    "Peace terms for distant cities",
+    "Canaanite judgment and the danger of idolatry",
+    "Restraint in the use of the land"
+  ],
+  "outline": [
+    {
+      "range": "20:1-4",
+      "title": "The Priest’s Call to Courage",
+      "summary": "Before battle, a priest directs Israel away from fear toward the Lord who brought them from Egypt and goes with them."
+    },
+    {
+      "range": "20:5-9",
+      "title": "Exemptions Before Captains",
+      "summary": "Officers release men with unfinished household beginnings or disabling fear, then appoint leaders over the remaining force."
+    },
+    {
+      "range": "20:10-15",
+      "title": "Terms for Distant Cities",
+      "summary": "Cities outside the Canaanite inheritance receive surrender terms; refusal and battle bring siege and a severe, limited rule for the defeated."
+    },
+    {
+      "range": "20:16-18",
+      "title": "Judgment Within the Inheritance",
+      "summary": "Canaanite cities face the distinct judgment commanded by God because their worship threatens Israel’s covenant fidelity."
+    },
+    {
+      "range": "20:19-20",
+      "title": "Fruit Trees Preserved in Siege",
+      "summary": "Israel may use nonfood timber for siege works but must spare the trees that provide food beyond the conflict."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Deuteronomy 20:1",
+      "bibleText": "When thou goest out to battle against thine enemies, and seest horses, and chariots, and a people more than thou, be not afraid of them: for the LORD thy God is with thee, which brought thee up out of the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:6-14",
+        "Deuteronomy 7:17-19",
+        "Joshua 11:4-6",
+        "Psalm 20:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses begins with what the soldiers can see: horses, chariots, and a larger army. These were real advantages in the warfare of Canaan, especially against an Israelite force accustomed to marching on foot. The command to resist fear does not ask them to misjudge the danger. It asks them to remember a greater fact: the Lord who led them out of Egypt will be with them when they cross the Jordan. Egypt had possessed the very military equipment that now troubled them, and its defeat stood in Israel’s memory as evidence that such equipment did not determine the outcome.\n\nThe assurance belongs to Israel’s appointed task under the covenant. Moses is not giving every army, ancient or modern, a promise that God will endorse its campaign. Israel must first hear what God has commanded, as the defeat at Ai will painfully demonstrate when the people act in presumption and conceal sin. The words locate courage in God’s presence rather than in the certainty of human plans.\n\nPsalm 20 later sets confidence in the Lord’s name beside reliance on chariots and horses. The pattern reaches its fullest expression in Christ, who conquered through obedience and self-giving rather than force. His followers may trust Him in overwhelming circumstances without turning this chapter into permission to fight religious wars.\n\nThe memory of Egypt is especially apt because the Lord had led Israel between sea and pursuing chariots when escape appeared impossible. The new generation has not watched that event with its own eyes, yet Moses asks it to live by the testimony handed down.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סוּס וָרֶכֶב (sus varekhev — horse and chariot)",
+          "explanation": "The pair identifies the mobile military power that made Canaanite armies formidable. Moses names an actual tactical disadvantage before recalling the Exodus; the point is trust in the Lord who overcame Egypt’s cavalry, not a denial of military reality.",
+          "scriptureReferences": [
+            "Exodus 14:9",
+            "Joshua 17:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:2",
+      "bibleText": "And it shall be, when ye are come nigh unto the battle, that the priest shall approach and speak unto the people,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:6",
+        "1 Samuel 4:3-11",
+        "2 Chronicles 13:12",
+        "Hebrews 4:14-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A priest, rather than a general, first addresses Israel as battle draws near. His appearance places the coming conflict under the Lord’s word. The army must hear a covenant message before it receives orders from its captains. Priestly speech is especially fitting for a people whose God dwells among them and whose campaigns against Canaan have been commanded for a particular time and place.\n\nThe priest approaches when the danger is near, not only at the distant moment when the army musters. His task is to bring the promise of divine presence into the hour when fear can overtake memory. The text gives him no authority to choose an enemy or declare any ambition sacred. He rehearses what the Lord has already said. Israel’s history will show why that distinction matters: carrying the ark into battle cannot compel God to bless an unfaithful people, as the defeat by the Philistines in 1 Samuel 4 reveals.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַכֹּהֵן (hakkohen — the priest)",
+          "explanation": "The definite title marks a representative of Israel’s worship who speaks before the fighting starts. His assignment is verbal and pastoral: he reminds the assembled people of the Lord’s presence. It is not a claim that priestly office can make an unjust battle holy.",
+          "scriptureReferences": [
+            "Numbers 31:6",
+            "Deuteronomy 20:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:3",
+      "bibleText": "And shall say unto them, Hear, O Israel, ye approach this day unto battle against your enemies: let not your hearts faint, fear not, and do not tremble, neither be ye terrified because of them;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 6:4",
+        "Deuteronomy 31:6",
+        "Joshua 1:9",
+        "Ephesians 6:10-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Hear, O Israel” brings the familiar summons of covenant instruction to the edge of combat. The priest addresses the soldiers as members of the same people called to love and obey the Lord in every part of life. They are “this day” approaching their enemies; the immediate sight may be alarming, but the covenant claim is present in that very moment. Moses supplies the words so that future priests can speak after his death with the force of the instruction he now gives.\n\nFour commands press against fear’s movement through the heart and body: do not faint, fear, tremble, or become terrified. Their accumulation acknowledges how thoroughly danger can seize a person. Courage here is neither a denial of vulnerability nor a boast about superior character. Verse 4 will state its ground in the Lord’s companionship and saving action.\n\nThere is also a pastoral sequence in the chapter. The priest gives assurance to the whole assembly, while officers later release anyone whose fear remains overwhelming. God’s promise does not make human weakness invisible. The community can receive encouragement and still take practical account of those unable to stand in a battle line. Scripture’s later call to believers to stand fast against spiritual evil rests likewise on the Lord’s strength, not on a demand to manufacture fearlessness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַל־יֵרַךְ לְבַבְכֶם (al-yerakh levavkhem — let not your heart faint)",
+          "explanation": "The idiom pictures a heart losing firmness under threat. It refers to courage and resolve, not physical softness. The four prohibitions together confront panic before it governs the army’s response.",
+          "scriptureReferences": [
+            "Deuteronomy 1:28",
+            "Isaiah 7:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:4",
+      "bibleText": "For the LORD your God is he that goeth with you, to fight for you against your enemies, to save you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:42-44",
+        "Deuteronomy 3:22",
+        "2 Chronicles 20:15-17",
+        "Colossians 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The reason for courage is stated positively: “the LORD your God is he that goeth with you.” Israel does not face the enemy as an abandoned nation seeking to secure its own future. The God who rescued it from Egypt now accompanies it in the task He has assigned. The verbs move from presence to action: He goes, fights, and saves. Victory is attributed to His initiative, even though Israel’s soldiers must obey His commands and enter the field.\n\nThis promise is governed by covenant faithfulness. Moses has already warned that Israel cannot prevail when it goes up after God has told it to turn back. The Lord is no instrument of national desire; His presence cannot be claimed for a war He has not authorized. That boundary is essential to reading the chapter, especially its severe instructions later on.\n\nThe Lord’s deliverance in Israel’s battles points beyond itself to His decisive victory over evil. The New Testament presents Christ’s triumph through the cross and resurrection, and calls His people to wrestle against spiritual powers with truth, faith, and the word of God. Such a connection does not turn Canaanite warfare into a pattern of Christian violence. It identifies the deeper dependence shared by both settings: salvation belongs to the Lord, and His people must follow His way.\n\nThe promise does not remove the need to ask whether Israel is following the Lord at all. The earlier generation tried to enter the land after being told to turn back and was driven away. God’s companionship is joined to obedience, and the priest’s words assume a battle that belongs to His purpose.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְהוֹשִׁיעַ אֶתְכֶם (lehoshia etekhem — to save you)",
+          "explanation": "Here the verb describes the Lord’s rescue of Israel from its military enemies. The same language can describe wider acts of deliverance; its contextual sense is victory in the authorized battle, not an unrestricted guarantee for every later army.",
+          "scriptureReferences": [
+            "Exodus 14:30",
+            "Psalm 20:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:5",
+      "bibleText": "And the officers shall speak unto the people, saying, What man is there that hath built a new house, and hath not dedicated it? let him go and return to his house, lest he die in the battle, and another man dedicate it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 24:5",
+        "Deuteronomy 28:30",
+        "Psalm 127:1",
+        "Ecclesiastes 3:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the priest’s call to courage, civil officers ask whether any man has built a new house without yet dedicating it. He may return, lest another occupy the place prepared by his labor. The first exemption reaches into ordinary domestic life. A campaign is not allowed to swallow the right to begin living in the land God is giving. The verb translated “dedicated” can indicate bringing a building into use; the verse does not require us to imagine a particular ceremony for every home.\n\nThe repeated pattern in verses 5–7—house, vineyard, marriage—shows that Israel’s strength is measured by more than the size of its army. God’s gift of land is meant to sustain households, cultivation, and family. Those goods matter enough to affect mobilization. The officer speaks before captains are appointed, so consideration for civilian life forms part of the army’s organization from the start.\n\nThe warning “lest he die” names the cost of battle without romantic language. It does not predict that an exempted man would otherwise die; it recognizes a loss that war might bring. Later covenant curses reverse this ordered hope: a person builds a house yet another lives in it. Here Moses protects the ordinary enjoyment of labor while Israel serves under God’s command. The principle carries a sober lesson for every community: public duties must be weighed with care for the people and homes they affect.\n\nA house in the land marks a change from tents in the wilderness. Its builder has begun to put down roots, and this exemption allows him to receive that new settled life. Moses does not place domestic enjoyment above every duty; he specifies a moment when service may be deferred. The provision makes the good of a household visible to the whole army.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָנַךְ (chanakh — dedicate)",
+          "explanation": "In this setting the verb concerns the first use or occupation of a newly built house. It can also describe dedicating sacred structures, but the object here is a private dwelling; the concern is that its builder should have the chance to enjoy it.",
+          "scriptureReferences": [
+            "Numbers 7:10",
+            "Deuteronomy 28:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:6",
+      "bibleText": "And what man is he that hath planted a vineyard, and hath not yet eaten of it? let him also go and return unto his house, lest he die in the battle, and another man eat of it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 19:23-25",
+        "Deuteronomy 28:30",
+        "Micah 4:4",
+        "1 Corinthians 3:6-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second exemption concerns a vineyard planted but not yet enjoyed. Vines require patient care before they yield an established harvest. A man who has spent seasons preparing the soil, planting, and tending the growth may return rather than leave its first enjoyment to another. The law sees agricultural labor as part of the promised life in Canaan, where fields and vineyards signify settled blessing after wilderness wandering.\n\nThe phrase “not yet eaten of it” directs attention to the fruit, not simply ownership. Leviticus 19:23–25 gives Israel rules for the early produce of fruit trees and for consecrating a later harvest to the Lord. Whether every detail of that statute applies to a vineyard here, both passages place the enjoyment of produce within a grateful, ordered life before God. Moses does not specify how long this exemption lasts, so it is better to leave its duration open. The planter is therefore released to receive a harvest for which he has labored, a modest but concrete sign of God’s provision.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חִלְּלוֹ (chillelo — eaten of it)",
+          "explanation": "The verb here points to beginning to use or enjoy the vineyard’s produce. Its form is unusual beside ordinary words for eating, yet the context fixes the sense: the planter has not received the fruit of his work.",
+          "scriptureReferences": [
+            "Deuteronomy 28:30",
+            "Leviticus 19:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:7",
+      "bibleText": "And what man is there that hath betrothed a wife, and hath not taken her? let him go and return unto his house, lest he die in the battle, and another man take her.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 22:23-24",
+        "Deuteronomy 24:5",
+        "Deuteronomy 28:30",
+        "Proverbs 18:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A betrothed man who has not yet taken his wife receives the third release. Betrothal in Israel was a binding commitment, though the couple had not begun married life together. His death would leave the promised union unfulfilled and the woman’s future altered by war. The law allows him to return home before the campaign begins, placing the formation of a family alongside the use of a house and the harvest of a vineyard.\n\nThe sequence moves from shelter and livelihood to a personal covenant. Each man has begun something good that is still incomplete. The officers do not ask whether these men are brave or valuable in battle; the unfinished obligations themselves matter. Deuteronomy 24:5 extends care to a newly married man, giving him a year free from public duties to bring happiness to his wife. The law therefore attends to the woman’s welfare as well as the soldier’s.\n\nIn Deuteronomy 28:30, taking another man’s betrothed wife appears among the curses of covenant disobedience. Here the possibility arises through death in war, and the exemption protects against it. Moses speaks plainly of the uncertainty of life while refusing to let military urgency override every domestic bond. God formed Israel as a covenant people to live in the land, marry, raise households, and pass on His teaching. Those ordinary purposes remain visible even when a battle must be fought.\n\nA betrothed woman would also bear the consequences if a campaign ended the proposed marriage. Her place in the reasoning is easy to overlook because the officers address the men assembled for war. The later one-year release in 24:5 makes her happiness explicit. Read together, the laws treat marriage as a shared life to be established, not an incidental reward after military success.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵרַשׂ (eras — betrothed)",
+          "explanation": "Betrothal was a recognized commitment preceding the couple’s life together. The distinction between being betrothed and taking the wife explains the exemption. Later law treats violation of a betrothal as a grave breach of an existing bond.",
+          "scriptureReferences": [
+            "Deuteronomy 22:23",
+            "Matthew 1:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:8",
+      "bibleText": "And the officers shall speak further unto the people, and they shall say, What man is there that is fearful and fainthearted? let him go and return unto his house, lest his brethren's heart faint as well as his heart.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:3",
+        "Judges 7:2-3",
+        "Deuteronomy 1:28",
+        "1 Thessalonians 5:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The officers speak again, now to the man who is “fearful and fainthearted.” He may go home, because panic can travel through the ranks. The language deliberately recalls the priest’s warning in verse 3. First the whole army hears that God goes with it; then a practical provision is made for those still unable to face the battle. Faith is encouraged, yet the law does not force a frightened man to prove his worth by remaining where his fear may endanger others.\n\nThis exemption also prevents numbers from becoming Israel’s hidden source of confidence. A smaller army that follows God’s direction is better than a larger one whose courage collapses. Gideon later sends the fearful away before confronting Midian, and the Lord reduces the force further so Israel cannot claim that its own strength saved it. The parallel does not make fear a virtue; it shows how seriously Scripture takes dependence on God rather than massed human power.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָרֵא וְרַךְ הַלֵּבָב (yare verakh hallevav — fearful and fainthearted)",
+          "explanation": "The joined expressions describe a person whose courage has failed in the face of danger. The reason for release is stated in the verse itself: such fear can weaken companions. The law makes room for this condition after the priest has offered encouragement.",
+          "scriptureReferences": [
+            "Judges 7:3",
+            "Deuteronomy 1:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:9",
+      "bibleText": "And it shall be, when the officers have made an end of speaking unto the people, that they shall make captains of the armies to lead the people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:15",
+        "Numbers 31:14",
+        "Joshua 1:10-11",
+        "1 Corinthians 14:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Only after the exemptions are announced do the officers appoint captains over the remaining people. The order is significant. The army is not first arranged by commanders and then allowed to consider individual households as an afterthought. Priestly encouragement and humane screening precede military command. Israel’s warfare, under this law, is bounded by covenant speech and the needs of the community.\n\nThe text does not specify the exact rank system or identify who makes every appointment. It does show an organized force, with recognized leaders responsible for directing those who remain. Trust in the Lord is no excuse for disorder. Moses has already arranged judges for Israel’s civil life and will soon charge Joshua with leadership after his death. In each sphere, appointed persons carry real responsibility under God’s higher authority.\n\nThis verse closes the preparation section. Fear appeared at the beginning and was addressed again in the final exemption; now the force can proceed under its captains. The form of the chapter resists two errors. Israel must not believe that strength of numbers guarantees victory, and it must not suppose that a divine promise removes the need for disciplined leadership. In the church, Christ likewise gives responsibilities for the building up of His people, though its mission and weapons are wholly different from the army described here.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׂרֵי צְבָאוֹת (sare tsevaot — captains of armies)",
+          "explanation": "The phrase denotes leaders placed over the fighting companies after the officers have finished speaking. It signals practical command within an assembled force; the verse does not prescribe a permanent military establishment.",
+          "scriptureReferences": [
+            "Numbers 31:14",
+            "2 Samuel 18:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:10",
+      "bibleText": "When thou comest nigh unto a city to fight against it, then proclaim peace unto it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:15",
+        "2 Samuel 20:18-22",
+        "Luke 10:5-6",
+        "Matthew 26:52"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses turns from assembling an army to approaching a city. Before attacking, Israel must “proclaim peace.” Verse 15 will identify the cities in view as distant from the nations occupying Israel’s inheritance. The offer is therefore part of a specific rule for campaigns outside Canaan, not a cancellation of the distinct judgment described in verses 16–18.\n\n“Peace” here means an offer of terms by which the city can open its gates and avoid siege. The next verse makes clear that surrender entails compulsory service. It would misrepresent the text to treat this as an invitation to equal friendship. Yet the command still places negotiation before bloodshed. An armed people are not free to treat every approached city as already condemned to battle. If terms are accepted, the lives of its inhabitants are spared.\n\nThe command must be read within Israel’s limited national setting. Scripture does not hand later rulers a standing right to attack distant cities after making an offer they define as peaceful. Nor does the church inherit this procedure for advancing the gospel. Jesus sends His disciples with a message of peace and instructs Peter to put away the sword. Those later texts disclose the manner of Christ’s mission, while this verse exposes a restraint within an ancient war law: the possibility of submission must be announced before the siege begins.\n\nThe command is phrased before the city’s response is known. Israel cannot assume hostility merely from seeing closed walls. A word must cross the distance between the army and the settlement first. The legal sequence limits the impulse to begin with force.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְשָׁלוֹם (leshalom — for peace)",
+          "explanation": "In the immediate context the word refers to proposed terms of surrender. Its fuller biblical range includes well-being and wholeness, but verse 11 specifies the political condition attached to this particular offer.",
+          "scriptureReferences": [
+            "Deuteronomy 20:11",
+            "2 Samuel 20:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:11",
+      "bibleText": "And it shall be, if it make thee answer of peace, and open unto thee, then it shall be, that all the people that is found therein shall be tributaries unto thee, and they shall serve thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:10",
+        "1 Kings 9:20-22",
+        "1 Kings 12:4",
+        "Ephesians 2:14-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "If the city accepts the offered peace and opens its gates, its inhabitants live. Opening the gates is the visible act of surrender: the fortified town ceases resistance and comes under Israel’s control. The condition is severe. The people become “tributaries” and serve Israel, a form of compulsory labor rather than a treaty between equals. The law spares life while leaving the conquered community subject to burdens that modern readers should name plainly.\n\nThe command provides a contrast with the outcome when the offer is rejected. No male is to be killed simply because the city was approached; the city first has an opportunity to avoid assault. This is a restraint within ancient warfare, although it does not remove the hardship of subjection. Israel’s own memory of forced work in Egypt should make any appeal to this verse for unqualified praise of coerced labor especially troubling. The instruction describes the political order of these particular campaigns; it does not institute slavery as an enduring moral ideal.\n\nSolomon later used forced labor in his building projects, and Israel’s history shows how easily kings expanded burdens on people for their own purposes. The Christian response to this text must hold its details together: surrender preserved the city’s inhabitants, yet its “peace” came with costly service. Christ’s peace is offered through reconciliation with God, and His messengers cannot impose it by taking a city gate. The difference clarifies the boundary between Israel’s national laws and the church’s mission.\n\nThe expression also exposes the difference between preserving life and restoring full liberty. A city could be saved from slaughter yet lose control over its labor. Israel’s former bondage makes that loss impossible to celebrate without qualification. The passage is best heard as a rule that limits killing in an ancient conflict while revealing how far the resulting political settlement stands from the freedom Christ grants.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לָמַס (lamas — for tribute)",
+          "explanation": "The term refers here to an imposed labor levy. The following words, “they shall serve thee,” clarify that the defeated population would owe work to Israel after opening the gates; surrender protected their lives without making them equal partners.",
+          "scriptureReferences": [
+            "1 Kings 9:21",
+            "Joshua 17:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:12",
+      "bibleText": "And if it will make no peace with thee, but will make war against thee, then thou shalt besiege it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:10-11",
+        "Deuteronomy 20:19",
+        "2 Kings 25:1-3",
+        "Luke 9:52-56"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives the alternative: the city refuses the proposed terms and makes war. Israel may then besiege it. The verse joins refusal and active hostility, so the movement from negotiation to assault is not portrayed as an automatic response to a delayed answer. The distant city has rejected the avenue by which its population could have survived under subjection.\n\nA siege enclosed a fortified settlement, restricted food and movement, and could last long enough to threaten everyone within the walls. The command is therefore grave even before the outcome in verses 13–14 is stated. Israel is given no romantic picture of a quick or painless battle. The later prohibition on destroying fruit trees addresses precisely this prolonged setting, placing a limit on what soldiers may do while trying to take the city.\n\nThe first responsibility of readers is to understand the ancient legal sequence. It belongs to Israel’s life as a nation in a particular covenant era. Jesus does not direct His disciples to besiege those who refuse His message. When a Samaritan village would not receive Him, He rebuked disciples who wanted to call down destruction and continued to another village. That scene does not erase the historical law, but it prevents its transfer into a rule for evangelism or religious coercion. God’s people today bear witness to Christ and leave judgment in His hands.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְצַרְתָּ (vetsarta — thou shalt besiege)",
+          "explanation": "The verb describes enclosing or pressing a fortified city in order to subdue it. Its practical consequences could include deprivation within the walls, which makes the following limits on siege conduct significant.",
+          "scriptureReferences": [
+            "Deuteronomy 28:52",
+            "2 Kings 25:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:13",
+      "bibleText": "And when the LORD thy God hath delivered it into thine hands, thou shalt smite every male thereof with the edge of the sword:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:15",
+        "Joshua 7:11-12",
+        "1 Kings 21:19",
+        "John 18:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The city’s fall is attributed to the Lord: He “hath delivered it into thine hands.” Even in a siege that required planning and labor, Israel was to recognize that the result lay under God’s sovereignty. The next command is harsh: every male in the defeated distant city is to be struck with the sword. The law does not soften the death of the men by giving them an abstract military label. It names a lethal outcome of continued resistance.\n\nThe scope of this instruction is defined by verses 10–15. It concerns cities outside the Canaanite inheritance that reject terms of surrender and fight Israel; it is not a general right to execute the male population of any conquered place. Verse 14 distinguishes women and children, who are spared from this killing. That difference matters, but it cannot make the act described here morally easy for a later reader.\n\nThe Lord’s giving of a city to Israel must never be turned into a claim that every victor has divine approval. Israel itself suffered defeat when it acted against His word, and its kings later faced judgment for violence and injustice. Christ’s disciples are expressly forbidden to make armed force the means of securing His kingdom. The church is called to announce the gospel and await the Lord’s judgment, while reading this severe ancient command with honesty about its cost and care about its limited setting.\n\nThe text does not tell us the age of every male or narrate the individual lives inside the walls. Its legal brevity must not be mistaken for the absence of human cost. Families would be separated and the city’s social order shattered. Naming that consequence is part of reading carefully; it also prevents a reader from borrowing the verse as a ready-made policy for conflicts of another age.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּפִי־חָרֶב (befi-charev — with the edge of the sword)",
+          "explanation": "The Hebrew idiom is literally “by the mouth of the sword.” It denotes killing by sword, not a symbolic victory. The verse’s scope must be read with the distant-city qualification in verse 15.",
+          "scriptureReferences": [
+            "Joshua 6:21",
+            "Deuteronomy 20:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:14",
+      "bibleText": "But the women, and the little ones, and the cattle, and all that is in the city, even all the spoil thereof, shalt thou take unto thyself; and thou shalt eat the spoil of thine enemies, which the LORD thy God hath given thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:35",
+        "Deuteronomy 20:20",
+        "Deuteronomy 21:10-14",
+        "1 Timothy 6:17-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The women, children, livestock, and other goods of a defeated distant city are taken as spoil. Their lives are preserved, a real difference from the judgment prescribed for Canaanite cities in verses 16–18. Yet being counted among the spoil shows how vulnerable captives were in ancient war. The text should be read without pretending that survival meant freedom or safety from every form of exploitation. The next chapter sets limits on the treatment of a captive woman, including a ban on selling her after a marriage ends.\n\nMoses says the Lord has given the spoil, directing Israel to see its material gain under God’s authority rather than as a license for unrestrained greed. Earlier, in the conquest east of the Jordan, Israel took livestock and city goods while following particular divine instructions. The chapter’s final law then protects fruit trees from needless destruction. Even in victory, soldiers were not entitled to ravage every resource at will.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁלָל (shalal — spoil)",
+          "explanation": "The noun denotes goods taken after victory; here the list also includes captive women and children. Its use reflects the wartime categories of the passage and should not be used to obscure the humanity of those who survived the city’s fall.",
+          "scriptureReferences": [
+            "Deuteronomy 2:35",
+            "Numbers 31:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:15",
+      "bibleText": "Thus shalt thou do unto all the cities which are very far off from thee, which are not of the cities of these nations.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:4-5",
+        "Deuteronomy 2:9",
+        "Deuteronomy 2:19",
+        "Matthew 28:18-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Only now does Moses state the geographical limit on the preceding procedure. The offer of peace, the possibility of forced service, and the different treatment after resistance concern cities “very far off,” outside the cities of the nations occupying the land promised to Israel. Verse 15 is the hinge of the chapter: it closes one set of instructions and prepares for the exceptional rule about Canaan in verses 16–18.\n\nThis distinction keeps the conquest command from becoming an open warrant for expansion. The Lord had named Israel’s inheritance and had also forbidden aggression against certain neighboring peoples, including Edom, Moab, and Ammon. Distance by itself is therefore no command to attack. The verse tells Israel how to treat a distant city when a campaign falls within God’s direction; it does not authorize every campaign that a ruler might desire.\n\nThe next verses are more severe because the Canaanite situation is presented as an act of divine judgment and a danger of religious corruption within the inheritance. That purpose cannot be assumed about another population simply because it follows another religion. Later Israel would itself be judged for adopting the practices it had been warned against. The church’s commission has no territorial conquest at all: it goes to all nations to teach and baptize, trusting the risen Christ’s authority rather than soldiers or siege works.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָרְחֹקֹת מִמְּךָ (harechoqot mimmecha — very far off from thee)",
+          "explanation": "The phrase distinguishes the cities governed by verses 10–14 from the Canaanite cities of the inheritance. It is a geographical qualification within this law, not a command to pursue faraway cities.",
+          "scriptureReferences": [
+            "Deuteronomy 20:16",
+            "Deuteronomy 7:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:16",
+      "bibleText": "But of the cities of these people, which the LORD thy God doth give thee for an inheritance, thou shalt save alive nothing that breatheth:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Deuteronomy 7:1-4",
+        "Joshua 6:22-25",
+        "John 18:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A sharp “But” introduces the exceptional command for the cities of the peoples living in Israel’s inheritance. The surrender terms for distant cities do not govern these places. Moses states the command in its severest form: “thou shalt save alive nothing that breatheth.” Human life is included, and the reader should not evade the weight of the words by treating them as a metaphor for private spiritual discipline.\n\nThe setting is the Lord’s grant of Canaan to Israel and His judgment on entrenched evil there. Genesis had already spoken of a long delay before the iniquity of the Amorites reached its fullness. Israel was not free to name another people as Canaanites or repeat this judgment whenever it felt endangered. The same covenant law also held Israel accountable: if Israel adopted forbidden worship, it could face destruction and exile. Judgment was never a simple claim of ethnic superiority.\n\nThe narrative of Rahab makes another point. She came to trust the Lord and was spared when Jericho fell, showing that allegiance to Him was not barred by birth. These facts do not remove the anguish of this command, but they define its stated reasons and limits. Jesus later forbade His disciples to defend His kingdom by force; His people now proclaim His mercy to every nation. Final judgment belongs to God, not to a church, state, or individual claiming to reenact Israel’s conquest.\n\nThe case of Jericho illustrates the judgment and its limits together. The city fell under the ban, yet Rahab and those gathered with her were brought out alive because she acknowledged the Lord and sheltered Israel’s messengers. The narrative does not rewrite the command into a harmless figure of speech. It shows that the Lord’s mercy could reach a person within a judged city.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא תְחַיֶּה כָּל־נְשָׁמָה (lo techayyeh kol-neshamah — save alive nothing that breatheth)",
+          "explanation": "The expression states the breadth of the Canaanite judgment in the inherited land. It concerns living persons, not merely military equipment or shrines; its severe force must be acknowledged within its limited covenant setting.",
+          "scriptureReferences": [
+            "Deuteronomy 7:2",
+            "Joshua 10:40"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:17",
+      "bibleText": "But thou shalt utterly destroy them; namely, the Hittites, and the Amorites, the Canaanites, and the Perizzites, the Hivites, and the Jebusites; as the LORD thy God hath commanded thee:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:1-2",
+        "Genesis 15:16",
+        "Joshua 2:9-13",
+        "Ephesians 6:11-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The six named peoples identify the target of the command: Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites. Deuteronomy 7 names seven, adding the Girgashites; such lists identify the inhabitants of the land rather than functioning as a universal catalogue of enemies. The phrase “as the LORD thy God hath commanded thee” grounds the action in a prior divine directive, not in the discretion of Israel’s military leaders.\n\n“Utterly destroy” renders the language of placing something under a ban devoted to God’s judgment. In this context the command entails the death of the Canaanite population. Calling it a ban does not make it less severe. The chapter distinguishes it from ordinary treatment of distant cities, and verse 18 explains its purpose: Israel is not to learn the nations’ corrupt forms of worship. The land is being prepared for covenant life under the Lord.\n\nThe command cannot be transferred to other nations, eras, or religious opponents. God had waited through generations before this judgment, and He later judged Israel for the same kinds of disobedience. Rahab’s rescue and the Gibeonites’ survival in Joshua also remind readers that the historical narrative is not a slogan about racial hostility. Christ commands His church to make disciples of all nations; the Christian’s warfare is directed against spiritual evil with spiritual armor. To read this verse faithfully requires both its full historical severity and that decisive change in commission.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַחֲרֵם תַּחֲרִימֵם (hacharem tacharimem — utterly destroy them)",
+          "explanation": "The repeated verb form intensifies the command to place the named peoples under the ban. In this passage that means destruction in the Canaanite conquest. The term should not be softened into a merely inward or symbolic action.",
+          "scriptureReferences": [
+            "Deuteronomy 7:2",
+            "Joshua 11:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:18",
+      "bibleText": "That they teach you not to do after all their abominations, which they have done unto their gods; so should ye sin against the LORD your God.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 18:21-30",
+        "Deuteronomy 12:30-31",
+        "Judges 2:11-13",
+        "1 Corinthians 10:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives the reason for the severe rule: if these inhabitants remain as teachers of their religious practices, Israel may learn to worship as they do and sin against the Lord. The danger is instruction and imitation. Earlier laws named child sacrifice, divination, and other acts associated with Canaanite worship. The concern is covenant fidelity and the protection of life from practices the Lord abhors, not an assertion that an Israelite has greater worth than a Canaanite.\n\nThe warning also places responsibility on Israel. The people cannot blame a surviving neighbor if they choose the forbidden ways. They have been taught the Lord’s commandments and must guard their own worship. Later history records that Israel did adopt other gods and suffered covenant judgment. The threatened corruption was real, and Israel’s failure shows that removing a population could never replace a faithful heart.\n\nChrist’s people face the enduring call to reject idolatry, but the church receives no command to remove idolaters by force. The gospel goes to the nations, inviting people to turn from vain worship to the living God. Paul tells believers to flee idolatry and to bring their own lives under Christ’s lordship. The movement from Israel’s territorial calling to a worldwide mission changes the means while preserving the moral seriousness of worship. This verse must therefore be heard as a warning against learning evil, within the unique judicial setting that Moses describes.\n\nThe purpose clause answers why proximity mattered. Israel would live among the cities and fields of Canaan, and worship learned from neighbors could reshape its own life within a generation. The danger was therefore not a fleeting encounter with difference. It was the adoption of practices that would violate the covenant and harm the vulnerable, especially children offered in sacrifice.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹעֲבֹת (toevot — abominations)",
+          "explanation": "The term denotes practices treated as detestable before the Lord, especially here acts done in worship of other gods. The neighboring peoples’ conduct could become a pattern taught to Israel, which is the danger the verse explicitly names.",
+          "scriptureReferences": [
+            "Deuteronomy 12:31",
+            "Deuteronomy 18:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:19",
+      "bibleText": "When thou shalt besiege a city a long time, in making war against it to take it, thou shalt not destroy the trees thereof by forcing an axe against them: for thou mayest eat of them, and thou shalt not cut them down (for the tree of the field is man's life) to employ them in the siege:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:20",
+        "Leviticus 19:23-25",
+        "Genesis 2:15",
+        "Psalm 104:14-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A long siege often tempted an army to strip the surrounding countryside for fuel, timber, or sheer punishment. Moses forbids Israel to cut down the fruit trees. They feed people during the campaign and will continue to feed those who live in the land afterward. A tree that took years to mature must not be destroyed for a momentary advantage when other timber can be used. The law protects a future harvest even while a city is under attack.\n\nThe KJV phrase “for the tree of the field is man’s life” expresses human dependence on the tree’s fruit. The Hebrew clause is compressed and has also been understood as a question: is a tree a man that it should be attacked? Either reading supports the direct command to spare food-bearing trees. The word “life” is supplied in the KJV rather than appearing as an independent Hebrew word here. The moral force of the passage rests on the explicit prohibition, not on settling every detail of that difficult clause.\n\nThe command belongs to the same chapter that authorizes severe wartime action. Its presence shows that even in a sanctioned siege, Israel must not treat all living things and future resources as expendable. God’s gift of the land carries a duty to use it with restraint. The principle extends beyond warfare: urgent human aims do not cancel care for the means by which neighbors and later generations will eat. Such care honors the Creator, who gave the earth its fruitfulness.\n\nMoses places this command at the moment when a siege may have become long and frustrating. Soldiers might see a nearby orchard as convenient wood or as a way to punish resistance. The Lord forbids both impulses where fruit trees are concerned. Restraint has its greatest significance when impatience, anger, and immediate need make destruction seem useful.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֵץ מַאֲכָל (ets maakhal — tree for food)",
+          "explanation": "The phrase in the following verse clarifies that the protected trees bear edible produce. The disputed wording about the “tree of the field” does not change the plain distinction between food trees and timber that may be cut.",
+          "scriptureReferences": [
+            "Deuteronomy 20:20",
+            "Leviticus 19:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Deuteronomy 20:20",
+      "bibleText": "Only the trees which thou knowest that they be not trees for meat, thou shalt destroy and cut them down; and thou shalt build bulwarks against the city that maketh war with thee, until it be subdued.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 20:19",
+        "Deuteronomy 28:52",
+        "Isaiah 2:4",
+        "Revelation 11:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses permits cutting trees known not to produce food. Their wood may be used for siege works against the resisting city until it falls. The permission is carefully bounded: soldiers must know the trees are not fruit-bearing, and the purpose is construction for the specified campaign. This is practical provision, not a release from the restraint imposed in verse 19.\n\nThe distinction requires judgment in the field. A tree is not disposable simply because it stands near an enemy wall. Israel must identify its use before raising the axe. Food trees sustain the present army and the future inhabitants; other trees can supply the timber needed for the siege. The law thus orders the use of resources according to necessity and lasting good. It also closes the chapter with an unexpected picture: the outcome of a city is still undecided, yet Moses is already protecting the land beyond the battle.\n\n“Until it be subdued” marks the campaign’s endpoint. There is no warrant here for endless devastation of the surrounding countryside. As Israel prepares to receive an inheritance, it must resist the destructive appetite that war can awaken. The broader lesson is one of accountable stewardship under God. His people may use what He has made for legitimate needs while preserving what sustains life. In the kingdom Christ brings, the hope reaches further: the Lord will judge the nations and end the practice of learning war.\n\nThe law does not demand that a siege proceed without materials. It distinguishes necessary use from needless loss. That distinction is more demanding than a simple ban because the soldiers must assess what each tree provides.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מָצוֹר (matsor — bulwarks)",
+          "explanation": "The noun here denotes siege works built to press a fortified city. Such structures could require timber, which explains the permission to cut nonfood trees while preserving the orchards.",
+          "scriptureReferences": [
+            "Deuteronomy 28:52",
+            "2 Kings 25:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 14:13-14",
+    "Genesis 15:16",
+    "Deuteronomy 7:1-4",
+    "Judges 7:2-3",
+    "Joshua 6:22-25",
+    "John 18:36",
+    "Ephesians 6:10-13"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Deuteronomy 20:1-4",
+      "relatedText": "Psalm 20:7-8",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 20:5-7",
+      "relatedText": "Deuteronomy 24:5",
+      "sources": []
+    },
+    {
+      "sourceText": "Deuteronomy 20:16-18",
+      "relatedText": "Deuteronomy 7:1-4",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What does Israel’s order of preparation reveal about what mattered before a battle began?",
+    "mainPoint": "The Lord’s presence, household welfare, the limits of judgment, and care for the land all govern Israel’s conduct in war.",
+    "keyVerses": [
+      "Deuteronomy 20:1",
+      "Deuteronomy 20:4",
+      "Deuteronomy 20:15",
+      "Deuteronomy 20:19"
+    ],
+    "importantTerms": [
+      "chariots",
+      "priest",
+      "dedicated house",
+      "peace terms",
+      "ban",
+      "fruit trees"
+    ],
+    "discussionQuestions": [
+      "Why does the priest address the army before its captains take charge?",
+      "How do the three household exemptions define the good that Israel is defending?",
+      "What does verse 15 clarify about the two kinds of city in this chapter?",
+      "How does verse 18 explain the Canaanite judgment without making it a general license for violence?",
+      "Why protect fruit trees during a prolonged siege?"
+    ],
+    "commonMisunderstandings": [
+      "The promise of God’s presence does not bless any campaign a nation chooses to undertake.",
+      "The peace offered to distant cities included compulsory service; it was not equal partnership.",
+      "The Canaanite command was a limited act of divine judgment and gives no church or state authority to attack religious opponents."
+    ],
+    "emphasis": "Read the chapter’s severe commands honestly within their named time, land, and covenant, and distinguish Israel’s national task from Christ’s commission to the church.",
+    "closingAppeal": "Trust the Lord in fear, protect the lives and ordinary goods entrusted to your care, and follow Christ’s peaceful mission."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The God who delivered Israel calls His people to trust His presence; Christ establishes His kingdom through His saving work and sends disciples with peace.",
+    "keyBibleTexts": [
+      "Deuteronomy 20:1",
+      "Psalm 20:7",
+      "John 18:36",
+      "Ephesians 2:14-17"
+    ],
+    "flow": [
+      "Begin with Israel’s memory of rescue from Egypt as the ground of courage.",
+      "Show how the chapter places limits on military power and protects household life.",
+      "Explain the Canaanite judgment as a specific, unrepeatable command in Israel’s history.",
+      "Present Christ’s victory and His kingdom, which does not advance by the sword.",
+      "Invite trust in the risen Lord and participation in His reconciling mission."
+    ],
+    "simpleIllustrations": [
+      "A household is built for life within it; protecting that beginning mattered even when the army needed recruits.",
+      "An orchard cut down for one siege cannot feed the next generation, so restraint serves neighbors beyond the immediate crisis."
+    ],
+    "appealQuestion": "Will you entrust your fear to Christ and serve His kingdom through faithful, peaceable witness?",
+    "cautions": [
+      "Do not claim God’s approval for a modern war from Israel’s conquest instructions.",
+      "Do not soften the deaths and coercion named in the chapter or treat captives as abstractions.",
+      "Do not turn the Canaanite judgment into permission for violence against people of another faith."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "When I face a frightening imbalance of power, which memory of God’s faithfulness steadies me?",
+    "Do I value homes, livelihoods, and families when I weigh public duties?",
+    "Where might fear spread through my words, and how can I answer it with truth and care?",
+    "Am I honest about hard biblical texts while keeping their historical limits in view?",
+    "What fruit-bearing work or resource am I tempted to sacrifice for a short-term gain?"
+  ],
+  "sources": []
+}
