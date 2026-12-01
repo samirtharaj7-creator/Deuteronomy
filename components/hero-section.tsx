@@ -25,7 +25,7 @@ const bookPlans = [
   {
     id: "deuteronomy",
     slug: "deuteronomy",
-    eyebrow: "Fifth Book of Moses · undefined Chapters",
+    eyebrow: "Fifth Book of Moses · 34 Chapters",
     title: "Deuteronomy",
     chapterCount: 34
   }
